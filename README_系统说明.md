@@ -63,6 +63,31 @@ python webui\server.py
 
 > 若目标机器没有 Python，`启动WebUI.exe` 会明确提示；需先安装 Python 3.10+ 并勾选 Add to PATH。
 
+## 0.2 版本管理（git）
+
+本目录已初始化为一个 git 仓库（分支 `main`）：
+
+- **不含任何密钥**：`deepseek_client.py` 只从环境变量 `DEEPSEEK_API_KEY` 或本机 `~/.dsh` 读取，
+  仓库里没有 key、没有 token（提交前用正则扫过 `sk-` / `ghp_` / `Bearer`，0 命中）；
+- **不含个人信息**：提交前扫描过 `C:\Users\<用户名>`、本机绝对路径等，0 命中；
+  启动器里的 Python 路径只保留 `python`（PATH）与常见安装目录；
+- **不提交可再生成的大文件**（见 `.gitignore`）：
+  - `data/cache/`（网络响应缓存，约 13 MB，重跑自动重建）
+  - `data/fulltext/`（正文抽取文本，由 step9 重新下载生成）
+  - `data/scicite_data/`（SciCite 数据集，可重新下载）
+  - `*.log`、`webui/_payloads/`、`*.zip`
+
+推送到一个新的远程仓库（GitHub / Gitee 均可）：
+
+```powershell
+cd 02_著名学者引用智能体
+git remote add origin https://github.com/<你的账号>/<仓库名>.git
+git push -u origin main
+```
+
+> 推送需要你的账号凭据（HTTPS 用 Personal Access Token，或已配置的 SSH key）。
+> 如果换机器继续开发，`git clone` 后按 §0.1 装依赖即可；缓存会按需重新生成。
+
 ---
 
 ## 1 快速开始（3 分钟）
