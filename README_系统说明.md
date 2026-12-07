@@ -90,6 +90,9 @@ git push -u origin main
 
 **本仓库的远程地址（私有）**：`https://github.com/f867187877570-rgb/citation-agent`
 
+> 账号凭据**不在仓库内**：GitHub 令牌保存在 `~/.dsh/.github_token`（DSH 凭据目录，仅当前用户可读），
+> 仓库里只有代码；`.gitignore` 也已挡掉 `.github_token`、`*.token`、`.env`。
+
 > 令牌**不要**写进 remote URL（会明文存进 `.git/config`）。可用一次性 header：
 >
 > ```powershell

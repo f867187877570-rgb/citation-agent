@@ -34,3 +34,9 @@ desktop.ini
 _srv_*.txt
 _chk*.js
 _rebuild_test.log
+
+# ---- 凭据（绝不入库）----
+.github_token
+*.token
+.env
+.env.*
