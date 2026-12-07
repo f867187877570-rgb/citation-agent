@@ -80,8 +80,12 @@ def _save_author_cache(c: dict):
 
 
 def _tokens(name: str) -> list[str]:
-    """英文按词、中文按字切分，去掉标点。"""
-    return re.findall(r"[a-z]+|[\u4e00-\u9fff]", (name or "").lower())
+    """英文按词、中文按字切分；先把 Lü / é 之类的变音符号归一成 ASCII。"""
+    import unicodedata
+    s = unicodedata.normalize("NFKD", (name or "").lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = s.replace("ü", "u").replace("ø", "o").replace("ß", "ss")
+    return re.findall(r"[a-z]+|[\u4e00-\u9fff]", s)
 
 
 def name_score(query: str, cand: str) -> int:
@@ -185,6 +189,82 @@ def openalex_by_doi(doi: str, name: str) -> dict:
     return {"affiliation": insts[0], "src": "openalex-doi", "at": time.time()}
 
 
+def pinyin_variants(name: str) -> list[str]:
+    """中文姓名 → 英文拼音写法（供 OpenAlex 检索）。
+
+    例如 陆奇 → ["Qi Lu", "Lu Qi"]；欧阳明 → ["Ming Ouyang", "Ouyang Ming", "Ming Ou Yang"]。
+    依赖 pypinyin；未安装时返回空列表，不影响其它功能。
+    """
+    cn = "".join(re.findall(r"[\u4e00-\u9fff]", name or ""))
+    if not cn:
+        return []
+    try:
+        from pypinyin import lazy_pinyin
+    except Exception:
+        return []
+    syl = [x for x in lazy_pinyin(cn) if x.strip()]
+    if not syl:
+        return []
+    compound = ("欧阳", "司马", "上官", "诸葛", "东方", "皇甫", "尉迟", "公孙", "慕容",
+                "长孙", "宇文", "司徒", "司空", "令狐", "夏侯", "轩辕", "独孤", "南宫",
+                "西门", "东郭", "百里", "呼延", "端木", "澹台", "公冶", "拓跋")
+    chars = list(cn)
+    is_compound = len(chars) >= 3 and "".join(chars[:2]) in compound
+    if is_compound:
+        surname = "".join(syl[:2])
+        given = "".join(syl[2:])
+    else:
+        surname = syl[0]
+        given = "".join(syl[1:])
+    if not given:
+        return []
+    cap = lambda x: x[:1].upper() + x[1:]
+    out = [f"{cap(given)} {cap(surname)}", f"{cap(surname)} {cap(given)}"]
+    if is_compound:                           # 复姓再给一个拆开的写法：Ming Ou Yang
+        out.append(f"{cap(given)} {cap(syl[0])} {cap(syl[1])}")
+    gsyl = syl[2:] if is_compound else syl[1:]
+    if len(gsyl) >= 2:                        # 双字名再给拆开 / 连字符写法：Fei Fei Li、Fei-Fei Li
+        g2 = " ".join(cap(x) for x in gsyl)
+        out.append(f"{g2} {cap(surname)}")
+        out.append(f"{'-'.join(cap(x) for x in gsyl)} {cap(surname)}")
+    seen, uniq = set(), []
+    for v in out:
+        if v not in seen:
+            seen.add(v)
+            uniq.append(v)
+    return uniq
+
+
+def openalex_cn(name: str) -> dict:
+    """中文姓名：转拼音后到 OpenAlex 检索同名档案，返回机构（标注为拼音匹配）。"""
+    variants = pinyin_variants(name)
+    if not variants:
+        return {}
+    insts, used = [], ""
+    for v in variants:
+        try:
+            d = _oa_get("https://api.openalex.org/authors?" + urllib.parse.urlencode(
+                {"search": v, "per-page": 10, "mailto": "citation-agent@example.com"}))
+        except Exception:
+            continue
+        for a in d.get("results") or []:
+            sc = name_score(v, a.get("display_name") or "")
+            inst = _inst_of(a)
+            if sc >= 90 and inst:
+                if inst not in insts:
+                    insts.append(inst)
+                used = used or v
+        if insts:
+            break
+    if not insts:
+        return {}
+    if len(insts) == 1:
+        return {"affiliation": insts[0], "src": "openalex-pinyin",
+                "variant": used, "at": time.time()}
+    return {"affiliation": "同名多机构（拼音 " + used + "）：" + " / ".join(insts[:3]),
+            "src": "openalex-pinyin-multi", "variant": used, "at": time.time()}
+
+
 def enrich_affiliation(name: str, doi: str = "") -> dict:
     """机构补全总入口：缓存 → DOI 核验（最可信）→ 姓名匹配。返回 {affiliation, src, confidence}。"""
     key = re.sub(r"[\s\-_.·]", "", (name or "")).lower()
@@ -197,6 +277,12 @@ def enrich_affiliation(name: str, doi: str = "") -> dict:
         info = openalex_by_doi(doi, name)          # 有 DOI 时优先，能直接落到作者条目
         if info.get("affiliation"):
             info["confidence"] = "high"
+    is_cn = bool(re.search(r"[\u4e00-\u9fff]", name or ""))
+    if not info.get("affiliation") and is_cn:
+        info = openalex_cn(name) or {}             # 中文名优先走拼音（OpenAlex 中文档案噪声大）
+        if info.get("affiliation"):
+            info["confidence"] = ("low" if info.get("src") == "openalex-pinyin-multi"
+                                  else "medium")
     if not info.get("affiliation"):
         info = openalex_author(name) or {}
         if info.get("affiliation"):
@@ -230,6 +316,23 @@ def s2_candidates(q: str) -> tuple[list[dict], str]:
             return [], "Semantic Scholar 暂时限流（429），请稍后重试或改用英文名"
         return [], f"联网检索失败：{type(e).__name__}"
 
+    # 中文名：若 S2 没给出同名的英文档案，再用拼音补检一次（李飞飞 → Fei-Fei Li）
+    via = ""
+    if re.search(r"[\u4e00-\u9fff]", q or ""):
+        def _k(n):
+            return re.sub(r"[\s\-_.·]", "", (n or "")).lower()
+        if not any(_k(a.get("name")) == _k(q) for a in raw):
+            for v in pinyin_variants(q)[:2]:
+                try:
+                    more = s2.author_search(v, limit=8)
+                except Exception:
+                    break
+                hit = [a for a in more if name_score(v, a.get("name") or "") >= 90]
+                if hit:
+                    raw = raw + hit
+                    via = v
+                    break
+
     # 去重（同一 authorId 只保留一次），并按被引数排序
     seen, rows = set(), []
     for a in raw:
@@ -246,6 +349,8 @@ def s2_candidates(q: str) -> tuple[list[dict], str]:
 
     qk = key(q)
     exact = [a for a in rows if key(a.get("name")) == qk]
+    if not exact and via:
+        exact = [a for a in rows if name_score(via, a.get("name") or "") >= 90]
     pool = exact if exact else rows[:3]
 
     out = []
@@ -279,14 +384,19 @@ def s2_candidates(q: str) -> tuple[list[dict], str]:
                         break
             except Exception:
                 pass
-        if not aff:                       # S2 没给机构 → OpenAlex（DOI 核验优先，其次姓名匹配）
+        if not aff:                       # S2 没给机构 → OpenAlex（DOI 核验优先，其次姓名/拼音匹配）
             got = enrich_affiliation(a.get("name") or "", top_doi)
             inst = got.get("affiliation") or ""
             conf = got.get("confidence") or ""
+            src = got.get("src") or ""
             if inst:
                 is_cn = bool(re.search(r"[\u4e00-\u9fff]", a.get("name") or ""))
                 if conf == "high":
                     aff = f"{inst}（据代表作 DOI 核验）"
+                elif src.startswith("openalex-pinyin"):
+                    variant = got.get("variant") or ""
+                    aff = (f"{inst}（需人工核实）" if src.endswith("-multi")
+                           else f"{inst}（按拼音 {variant} 匹配）")
                 elif conf == "low":
                     aff = f"{inst}（需人工核实）"
                 elif is_cn:
@@ -309,7 +419,12 @@ def s2_candidates(q: str) -> tuple[list[dict], str]:
         })
     if not out:
         return [], f"Semantic Scholar 未检索到「{q}」的作者档案"
-    tag = f"找到 {len(exact)} 位同名学者" if exact else "未找到完全同名的档案，以下为最接近的 3 条"
+    if exact and via:
+        tag = f"按拼音「{via}」检索到 {len(exact)} 位同名学者"
+    elif exact:
+        tag = f"找到 {len(exact)} 位同名学者"
+    else:
+        tag = "未找到完全同名的档案，以下为最接近的 3 条"
     return out, tag
 
 

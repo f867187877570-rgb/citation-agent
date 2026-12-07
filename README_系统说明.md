@@ -131,7 +131,7 @@ python make_dashboard.py
 | 项 | 要求 |
 |---|---|
 | Python | 3.10+（实测 3.13.2；不需要 conda） |
-| 第三方包 | `pymupdf`（PDF 抽取）、`pyyaml`（读配置）、`python-docx`、`python-pptx` |
+| 第三方包 | `pymupdf`（PDF 抽取）、`pyyaml`（读配置）、`python-docx`、`python-pptx`、`pypinyin`（WebUI 中文名转拼音，可选） |
 | 网络 | Semantic Scholar / Crossref / OpenCitations；正文核查还需要 arXiv、ACL Anthology |
 | 密钥 | 仅"LLM 兜底判定"与对照组实验需要，读 `$env:DEEPSEEK_API_KEY` |
 

@@ -74,11 +74,14 @@ python server.py
 
 **数据来源与缓存**：
 - 作者检索：`Semantic Scholar /author/search`（字段含 `papers.title/year/venue/citationCount/externalIds`，一次请求带回代表作与 DOI）；
+- 中文名优先走拼音：
+  - S2 直接检索中文名若没有同名英文档案，系统用 **pypinyin** 转写后再检一次（`李飞飞 → Feifei Li / Fei-Fei Li`、`张亚勤 → Yaqin Zhang / Ya-Qin Zhang`）；
+  - OpenAlex 也用拼音查机构（复姓按 `欧阳 → Ouyang`，双字名会给 `Fei Fei Li`、`Fei-Fei Li` 两种写法）；
 - 机构补全（按可信度分三级）：
   1. **DOI 核验（高）**：用代表作 DOI 查 OpenAlex 作品，从 `authorships` 里按姓名匹配拿 `institutions` → 显示「XX（据代表作 DOI 核验）」；
-  2. **姓名匹配（中）**：OpenAlex `/authors?search=` 按姓名打分匹配（完全一致 100 / 词集相同 90 / 允许一个多余词 60）→ 显示「XX（OpenAlex 同名档案）」；
+  2. **姓名/拼音匹配（中）**：OpenAlex `/authors?search=` 按姓名打分匹配 → 显示「XX（OpenAlex 同名档案）」或「XX（按拼音 Qi Lu 匹配）」；
   3. **同名多机构（低）**：同一姓名匹配到多家机构 → 显示「同名多机构：A / B / C（需人工核实）」，不硬选；
-  4. 中文名在 OpenAlex 上同名档案多，命中时只作提示：「未登记（OpenAlex 同名候选：XX）」；
+  4. 拼音也查不到时，中文名只给「未登记（OpenAlex 同名候选：XX）」提示；
 - 缓存：`webui/_author_cache.json`（只缓存查到的结果，30 天过期；已加入 `.gitignore`）；
 - 限速：S2 免费接口约 6 秒/次，首次检索 10–40 秒属正常，之后走磁盘缓存秒回。
 
