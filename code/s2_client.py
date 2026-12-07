@@ -140,7 +140,7 @@ def author(aid: str, fields: str = "name,affiliations,paperCount,citationCount,h
 
 AUTHOR_SEARCH_FIELDS = (
     "name,affiliations,homepage,paperCount,citationCount,hIndex,"
-    "papers.title,papers.year,papers.venue,papers.citationCount"
+    "papers.title,papers.year,papers.venue,papers.citationCount,papers.externalIds"
 )
 
 

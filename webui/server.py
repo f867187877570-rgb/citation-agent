@@ -23,6 +23,8 @@ import subprocess
 import sys
 import threading
 import time
+import urllib.parse
+import urllib.request
 import uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, unquote, urlparse
@@ -60,6 +62,7 @@ def cand(t: dict, runnable: bool, reason: str = "") -> dict:
 
 
 AUTHOR_CACHE = os.path.join(HERE, "_author_cache.json")
+CACHE_TTL = 30 * 24 * 3600          # 机构缓存 30 天；只缓存查到的结果，查不到不落盘
 
 
 def _load_author_cache() -> dict:
@@ -69,43 +72,139 @@ def _load_author_cache() -> dict:
         return {}
 
 
-def openalex_author(name: str) -> dict:
-    """用 OpenAlex 补机构信息（S2 的作者检索经常不返回 affiliations）。
+def _save_author_cache(c: dict):
+    try:
+        json.dump(c, open(AUTHOR_CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    except Exception:
+        pass
 
-    只接受归一化姓名完全一致的第一条结果；结果写入本地缓存，避免重复请求。
-    """
+
+def _tokens(name: str) -> list[str]:
+    """英文按词、中文按字切分，去掉标点。"""
+    return re.findall(r"[a-z]+|[\u4e00-\u9fff]", (name or "").lower())
+
+
+def name_score(query: str, cand: str) -> int:
+    """姓名匹配打分：100 完全一致；90 词集相同；60 允许一个多余词且尾词一致；否则 0。"""
+    q, c = _tokens(query), _tokens(cand)
+    if not q or not c:
+        return 0
+    if "".join(q) == "".join(c):
+        return 100
+    if len(q) == len(c):
+        ok = 0
+        for t in q:
+            if t in c or any(len(t) == 1 and x.startswith(t) for x in c) or \
+               any(len(x) == 1 and t.startswith(x) for x in c):
+                ok += 1
+        return 90 if ok == len(q) else 0
+    if abs(len(q) - len(c)) == 1 and q[-1] == c[-1]:
+        small, big = (q, c) if len(q) < len(c) else (c, q)
+        if all(any(x == t or (len(x) == 1 and t.startswith(x)) for t in big) for x in small):
+            return 60
+    return 0
+
+
+def _oa_get(url: str):
+    req = urllib.request.Request(url, headers={"User-Agent": "citation-agent/1.0"})
+    with urllib.request.urlopen(req, timeout=12) as r:
+        return json.load(r)
+
+
+def _inst_of(author_obj: dict) -> str:
+    insts = author_obj.get("last_known_institutions") or []
+    if insts:
+        return insts[0].get("display_name") or ""
+    return ""
+
+
+def openalex_author(name: str) -> dict:
+    """用 OpenAlex 补机构：姓名模糊匹配；多家同名机构时如实并列，不硬选一个。"""
     key = re.sub(r"[\s\-_.·]", "", (name or "")).lower()
     if not key:
         return {}
     cache = _load_author_cache()
-    if key in cache:
-        return cache[key]
+    hit = cache.get(key)
+    if hit and time.time() - hit.get("at", 0) < CACHE_TTL and hit.get("affiliation"):
+        return hit
+
     info = {}
     try:
-        url = ("https://api.openalex.org/authors?"
-               + urllib.parse.urlencode({"search": name, "per-page": 5,
-                                         "mailto": "citation-agent@example.com"}))
-        req = urllib.request.Request(url, headers={"User-Agent": "citation-agent/1.0"})
-        with urllib.request.urlopen(req, timeout=12) as r:
-            data = json.load(r).get("results") or []
-        for a in data:
-            if re.sub(r"[\s\-_.·]", "", (a.get("display_name") or "")).lower() != key:
-                continue
-            insts = a.get("last_known_institutions") or []
-            info = {
-                "affiliation": (insts[0].get("display_name") if insts else "") or "",
-                "works": a.get("works_count"),
-                "cited": a.get("cited_by_count"),
-                "openalex": a.get("id"),
-            }
-            break
-    except Exception:
-        info = {}
-    cache[key] = info
-    try:
-        json.dump(cache, open(AUTHOR_CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        d = _oa_get("https://api.openalex.org/authors?" + urllib.parse.urlencode(
+            {"search": name, "per-page": 25, "mailto": "citation-agent@example.com"}))
+        cands = []
+        for a in d.get("results") or []:
+            sc = name_score(name, a.get("display_name") or "")
+            inst = _inst_of(a)
+            if sc >= 60 and inst:
+                cands.append((sc, a.get("works_count") or 0, inst))
+        if cands:
+            # 先按匹配分，再按作品数排序；把不同机构并列出来
+            cands.sort(key=lambda x: (-x[0], -x[1]))
+            top = cands[0][0]
+            insts = []
+            for sc, works, inst in cands:
+                if sc < top:
+                    break
+                if inst not in insts:
+                    insts.append(inst)
+            if len(insts) == 1:
+                info = {"affiliation": insts[0], "works": cands[0][1], "src": "openalex-name"}
+            else:
+                info = {"affiliation": "同名多机构：" + " / ".join(insts[:3]),
+                        "src": "openalex-name-multi"}
     except Exception:
         pass
+
+    if info:
+        info["at"] = time.time()
+        cache[key] = info
+        _save_author_cache(cache)
+    return info
+
+
+def openalex_by_doi(doi: str, name: str) -> dict:
+    """用代表作 DOI 查 OpenAlex 作品，再从作者列表里按姓名匹配拿机构。"""
+    if not doi:
+        return {}
+    try:
+        d = _oa_get("https://api.openalex.org/works/doi:" + urllib.parse.quote(doi))
+    except Exception:
+        return {}
+    best, best_score = None, 0
+    for au in d.get("authorships") or []:
+        an = (au.get("author") or {}).get("display_name") or ""
+        sc = name_score(name, an)
+        if sc > best_score:
+            best, best_score = au, sc
+    if not best or best_score < 60:
+        return {}
+    insts = [i.get("display_name") for i in (best.get("institutions") or []) if i.get("display_name")]
+    if not insts:
+        return {}
+    return {"affiliation": insts[0], "src": "openalex-doi", "at": time.time()}
+
+
+def enrich_affiliation(name: str, doi: str = "") -> dict:
+    """机构补全总入口：缓存 → DOI 核验（最可信）→ 姓名匹配。返回 {affiliation, src, confidence}。"""
+    key = re.sub(r"[\s\-_.·]", "", (name or "")).lower()
+    cache = _load_author_cache()
+    hit = cache.get(key)
+    if hit and time.time() - hit.get("at", 0) < CACHE_TTL and hit.get("affiliation"):
+        return hit
+    info = {}
+    if doi:
+        info = openalex_by_doi(doi, name)          # 有 DOI 时优先，能直接落到作者条目
+        if info.get("affiliation"):
+            info["confidence"] = "high"
+    if not info.get("affiliation"):
+        info = openalex_author(name) or {}
+        if info.get("affiliation"):
+            info["confidence"] = ("low" if info.get("src") == "openalex-name-multi"
+                                  else "medium")
+    if info.get("affiliation"):
+        cache[key] = info
+        _save_author_cache(cache)
     return info
 
 
@@ -154,8 +253,12 @@ def s2_candidates(q: str) -> tuple[list[dict], str]:
         papers = a.get("papers") or []
         papers = [p for p in papers if p.get("title")]
         papers.sort(key=lambda p: p.get("citationCount") or 0, reverse=True)
-        top = [{"title": p.get("title"), "year": p.get("year"), "venue": p.get("venue"),
-                "cites": p.get("citationCount")} for p in papers[:3]]
+        top, top_doi = [], ""
+        for p in papers[:3]:
+            doi = ((p.get("externalIds") or {}).get("DOI") or "").lower()
+            top.append({"title": p.get("title"), "year": p.get("year"), "venue": p.get("venue"),
+                        "cites": p.get("citationCount"), "doi": doi})
+            top_doi = top_doi or doi
         if not top:                      # 搜索接口没返回 papers 时补一次
             try:
                 top = s2.author_top_papers(a["authorId"], k=3)
@@ -163,13 +266,36 @@ def s2_candidates(q: str) -> tuple[list[dict], str]:
                 top = []
         aff = "；".join([x for x in (a.get("affiliations") or []) if x]) or ""
         extra = ""
-        if not aff:                       # S2 没给机构 → 用 OpenAlex 补
-            oa = openalex_author(a.get("name") or "")
-            if oa.get("affiliation"):
-                aff = oa["affiliation"]
-                extra = f"（OpenAlex：{oa.get('works')} 篇 / {oa.get('cited')} 次引用）"
+        if not aff and not top_doi:
+            # 代表作没带 DOI 时，再翻一次该档案的论文列表找一个 DOI，供 OpenAlex 反查
+            try:
+                ps = s2.author_papers(a["authorId"], limit=20,
+                                      fields="title,year,externalIds,citationCount")
+                ps.sort(key=lambda p: p.get("citationCount") or 0, reverse=True)
+                for p in ps:
+                    d = ((p.get("externalIds") or {}).get("DOI") or "").lower()
+                    if d:
+                        top_doi = d
+                        break
+            except Exception:
+                pass
+        if not aff:                       # S2 没给机构 → OpenAlex（DOI 核验优先，其次姓名匹配）
+            got = enrich_affiliation(a.get("name") or "", top_doi)
+            inst = got.get("affiliation") or ""
+            conf = got.get("confidence") or ""
+            if inst:
+                is_cn = bool(re.search(r"[\u4e00-\u9fff]", a.get("name") or ""))
+                if conf == "high":
+                    aff = f"{inst}（据代表作 DOI 核验）"
+                elif conf == "low":
+                    aff = f"{inst}（需人工核实）"
+                elif is_cn:
+                    # 中文名在 OpenAlex 上同名档案很多，只作候选提示，不当作已确认机构
+                    aff = f"未登记（OpenAlex 同名候选：{inst}）"
+                else:
+                    aff = f"{inst}（OpenAlex 同名档案）"
         if not aff:
-            aff = "（机构未登记）"
+            aff = "（S2/OpenAlex 未登记机构）"
         out.append({
             "id": f"s2:{a['authorId']}", "name_cn": "", "name_en": a.get("name"),
             "affiliation": aff, "homepage": a.get("homepage") or "",
