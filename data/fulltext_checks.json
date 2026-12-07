@@ -1,0 +1,3418 @@
+[
+ {
+  "work": "W1",
+  "work_title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+  "work_doi": "10.1016/j.csl.2009.04.001",
+  "citing_paper_id": "3a835cc957139f9caf0b9ec93b0d1889f4ac2857",
+  "citing_doi": "10.1145/3209978.3210011",
+  "citing_title": "Response Ranking with Deep Matching Networks and External Knowledge in Information-seeking Conversation Systems",
+  "citing_year": 2018,
+  "citing_authors": [
+   {
+    "id": "49576068",
+    "name": "Liu Yang"
+   },
+   {
+    "id": "2642333",
+    "name": "Minghui Qiu"
+   },
+   {
+    "id": "51051670",
+    "name": "Chen Qu"
+   },
+   {
+    "id": "1777025",
+    "name": "J. Guo"
+   },
+   {
+    "id": "1739818",
+    "name": "Yongfeng Zhang"
+   },
+   {
+    "id": "144456145",
+    "name": "W. Bruce Croft"
+   },
+   {
+    "id": "2078113",
+    "name": "Jun Huang"
+   },
+   {
+    "id": "2765043",
+    "name": "Hai-Qing Chen"
+   }
+  ],
+  "contexts": [
+   "There is some research on task oriented conversations [2, 35, 44], where there is a clear goal to be achieved through conversations between the human and the agent."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/1805.00188",
+  "arxiv_id": "1805.00188",
+  "fetch_url": "https://arxiv.org/pdf/1805.00188",
+  "status": "checked",
+  "match": "exact",
+  "page": 1,
+  "section": "18 Association for Computing Machinery",
+  "quote": "There is some research on task oriented conversations [2, 35, 44], where there is a clear goal to be achieved through conversations between the human and the agent.",
+  "window": "There is some research on task oriented conversations [2, 35, 44], where there is a clear goal to be achieved through conversations between the human and the agent.",
+  "text_file": "fulltext/3a835cc957139f9caf0b9ec93b0d1889f4ac2857.txt",
+  "sentence": "There is some research on task oriented conversations [2, 35, 44], where there is a clear goal to be achieved through conversations between the human and the agent.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[44] [44] S. Young, M. Gašić, S. Keizer, F. Mairesse, J. Schatzmann, B. Thomson, and K. Yu. 2010. The Hidden Information State Model: A Practical Framework for POMDP"
+ },
+ {
+  "work": "W1",
+  "work_title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+  "work_doi": "10.1016/j.csl.2009.04.001",
+  "citing_paper_id": "a6401e102c03a441992b3e45f7b63eec09d4b89d",
+  "citing_doi": "10.1145/3166054.3166058",
+  "citing_title": "A Survey on Dialogue Systems: Recent Advances and New Frontiers",
+  "citing_year": 2017,
+  "citing_authors": [
+   {
+    "id": "2957953",
+    "name": "Hongshen Chen"
+   },
+   {
+    "id": "1390612725",
+    "name": "Xiaorui Liu"
+   },
+   {
+    "id": "50559722",
+    "name": "Da-Wei Yin"
+   },
+   {
+    "id": "1736632",
+    "name": "Ji-Liang Tang"
+   }
+  ],
+  "contexts": [
+   "A statistical dialog system maintains a distribution over multiple hypotheses of the true dialog state, facing with noisy conditions and ambiguity [104]."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/1711.01731",
+  "arxiv_id": "1711.01731",
+  "fetch_url": "https://arxiv.org/pdf/1711.01731",
+  "status": "checked",
+  "match": "partial",
+  "page": 2,
+  "section": "2.1.2 Dialogue State Tracking Tracking dialogue states is the core",
+  "quote": "A statistical dialog system maintains a distribution over multiple hypotheses of the true dialog state, facing with noisy conditions and ambiguity [117].",
+  "window": "A statistical dialog system maintains a distribution over multiple hypotheses of the true dialog state, facing with noisy conditions and ambiguity [117].",
+  "text_file": "fulltext/a6401e102c03a441992b3e45f7b63eec09d4b89d.txt",
+  "sentence": "A statistical dialog system maintains a distribution over multiple hypotheses of the true dialog state, facing with noisy conditions and ambiguity [117].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[117] [117] S. Young, M. Gai, S. Keizer, F. Mairesse, J. Schatzmann, B. Thomson, and K. Yu. The hidden information state model: A practical framework for pomdpbased s"
+ },
+ {
+  "work": "W2",
+  "work_title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+  "work_doi": "10.1109/taslp.2016.2602884",
+  "citing_paper_id": "b06f2a7460bef1c1ef48c7c3353dbcc864727cc2",
+  "citing_doi": "10.1145/3178115",
+  "citing_title": "Deep Learning for Environmentally Robust Speech Recognition",
+  "citing_year": 2017,
+  "citing_authors": [
+   {
+    "id": "1742291",
+    "name": "Zi-Xing Zhang"
+   },
+   {
+    "id": "2244112",
+    "name": "Jürgen T. Geiger"
+   },
+   {
+    "id": "3077182",
+    "name": "J. Pohjalainen"
+   },
+   {
+    "id": "2169682",
+    "name": "Amr E. Mousa"
+   },
+   {
+    "id": "40439607",
+    "name": "Wen-Yu Jin"
+   },
+   {
+    "id": "145411696",
+    "name": "Björn Schuller"
+   }
+  ],
+  "contexts": [
+   "Compared with DBMs, the CNNs have the advantages (Qian et al. 2016): (1) they are well suited to model the local correlations in both time and frequency in speech spectrogram and (2) translational invariance, such as the frequency shift due to speaker or speaking style variations, can be more…",
+   "nals and features from noisy speech audio, or directly perform recognition of noisy speech. To this end, deep neural networks (”deep learning”) have had a central role in the recent developments [13]–[16]. Deep learning has been consistently found to be a powerful learning approach in exploiting large-scale training data to build complex and dedicated analysis systems [17], and has achieved considerab",
+   "98] (see above) [105] LSTM-RNN add.&amp;con. 2nd CHiME joint model re-training [80], [78] (see above) cascaded [101] (see above) [106] DNN add.&amp;con. 2nd CHiME end-to-end [2] CNN+DNN add. multiple [16] Very Deep CNN add.&amp;con. Aurora-4, AMI [107] DNN add.&amp;con. TIMIT, WSJ or decoding. Analogous to this approach, Yu et al. [109] used the extracted i-vector to represent the noisy environment; h",
+   "To this end, deep learning, which is mainly based on deep neural networks, has had a central role in the recent developments (Geiger et al. 2014c; Qian et al. 2016; Wöllmer et al. 2010a, 2010b).",
+   "For noisy speech recognition, a quite recent and welldeveloped framework has been reported in Qian et al. (2016), where two tasks were evaluated: the Aurora-4 task with multiple additive noise types and channel mismatch and the “AMI” meeting transcription task with significant reverberation.",
+   "convolutional layers were implemented, and each of them is followed by four fully connected layers and one softmax output layer for senone prediction. Compared with DBMs, the CNNs have the advantages [16]: 1) They are well suited to model the local correlations in both time and frequencyin speech spectrogram;and 2) Translational invariance, such as the frequency shift due to speaker or speaking style ",
+   "arallel way; the activations of the hidden layer of each network will be mutually concatenated as new inputs of its next hidden layer. A quite recent and well-developed framework has been reported in [16], where two tasks were evaluated: the Aurora-4 task with multiple additive noise types and channel mismatch, and the ‘AMI’ meeting transcription task with signiﬁcant reverberation. In this framework, "
+  ],
+  "intents": [
+   "background",
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://arxiv.org/pdf/1705.10874",
+  "arxiv_id": "1705.10874",
+  "fetch_url": "https://arxiv.org/pdf/1705.10874",
+  "status": "checked",
+  "match": "partial",
+  "page": 10,
+  "section": "",
+  "quote": "In this framework, a variety of very deep CNNs with many convolutional layers were implemented, and each of them is followed by four fully-connected layers and one softmax output layer for senone prediction.",
+  "window": "In this framework, a variety of very deep CNNs with many convolutional layers were implemented, and each of them is followed by four fully-connected layers and one softmax output layer for senone prediction.",
+  "text_file": "fulltext/b06f2a7460bef1c1ef48c7c3353dbcc864727cc2.txt",
+  "sentence": "In this framework, a variety of very deep CNNs with many convolutional layers were implemented, and each of them is followed by four fully-connected layers and one softmax output layer for senone prediction.",
+  "has_marker": false,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W1",
+  "work_title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+  "work_doi": "10.1016/j.csl.2009.04.001",
+  "citing_paper_id": "eec20bcf5670e27609377794cea016740b4b2e0b",
+  "citing_doi": "10.1016/j.neucom.2018.07.073",
+  "citing_title": "Response selection with topic clues for retrieval-based chatbots",
+  "citing_year": 2016,
+  "citing_authors": [
+   {
+    "id": "49176273",
+    "name": "Yu Wu"
+   },
+   {
+    "id": "1707275",
+    "name": "Zhou-Jun Li"
+   },
+   {
+    "id": "145717888",
+    "name": "Wei Wu"
+   },
+   {
+    "id": "143849609",
+    "name": "M. Zhou"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/1605.00090",
+  "arxiv_id": null,
+  "fetch_url": "https://arxiv.org/pdf/1605.00090",
+  "status": "checked_no_match",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": "fulltext/eec20bcf5670e27609377794cea016740b4b2e0b.txt",
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W1",
+  "work_title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+  "work_doi": "10.1016/j.csl.2009.04.001",
+  "citing_paper_id": "c8559021289f08eaf8cf2294e406bc1c6b506d19",
+  "citing_doi": "10.1007/s10462-022-10248-8",
+  "citing_title": "Recent advances in deep learning based dialogue systems: a systematic survey",
+  "citing_year": 2021,
+  "citing_authors": [
+   {
+    "id": "1486121968",
+    "name": "Jinjie Ni"
+   },
+   {
+    "id": "2061649994",
+    "name": "Tom Young"
+   },
+   {
+    "id": "1574901544",
+    "name": "Vlad Pandelea"
+   },
+   {
+    "id": "15633408",
+    "name": "Fuzhao Xue"
+   },
+   {
+    "id": "49943757",
+    "name": "E. Cambria"
+   }
+  ],
+  "contexts": [
+   "Statistical methods (Lee, 2013; Lee and Eskenazi, 2013; Ren et al., 2013; Williams, 2013, 2014) also suffer from noisy conditions and ambiguity (Young et al., 2010).",
+   ", 2013; Williams, 2013, 2014) also suffer from noisy conditions and ambiguity (Young et al., 2010)."
+  ],
+  "intents": [
+   "background",
+   "methodology"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2105.04387",
+  "arxiv_id": "2105.04387",
+  "fetch_url": "https://arxiv.org/pdf/2105.04387",
+  "status": "checked",
+  "match": "exact",
+  "page": 29,
+  "section": "28 Figure",
+  "quote": "Statistical methods (Lee, 2013; Lee and Eskenazi, 2013; Ren et al., 2013; Williams, 2013, 2014) also suffer from noisy conditions and ambiguity (Young et al., 2010).",
+  "window": "Statistical methods (Lee, 2013; Lee and Eskenazi, 2013; Ren et al., 2013; Williams, 2013, 2014) also suffer from noisy conditions and ambiguity (Young et al., 2010).",
+  "text_file": "fulltext/c8559021289f08eaf8cf2294e406bc1c6b506d19.txt",
+  "sentence": "Statistical methods (Lee, 2013; Lee and Eskenazi, 2013; Ren et al., 2013; Williams, 2013, 2014) also suffer from noisy conditions and ambiguity (Young et al., 2010).",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W1",
+  "work_title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+  "work_doi": "10.1016/j.csl.2009.04.001",
+  "citing_paper_id": "bfd97428c5663c80323ad1d79f9037db71d7baf6",
+  "citing_doi": "10.3389/frobt.2022.937825",
+  "citing_title": "Socio-conversational systems: Three challenges at the crossroads of fields",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "2049106",
+    "name": "C. Clavel"
+   },
+   {
+    "id": "1888443",
+    "name": "Matthieu Labeau"
+   },
+   {
+    "id": "145431806",
+    "name": "Justine Cassell"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://www.frontiersin.org/articles/10.3389/frobt.2022.937825/pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.frontiersin.org/articles/10.3389/frobt.2022.937825/pdf",
+  "status": "checked",
+  "match": "author_only",
+  "page": 9,
+  "section": "4.1 Inter-personal models Significant research",
+  "quote": "Regarding generation, somewhat more sophisticated systems maintain memory of the user’s goal, and attempt to generate responses over the course of several turns to satisfy the user’s goals (Young et al., 2010).",
+  "window": "Regarding generation, somewhat more sophisticated systems maintain memory of the user’s goal, and attempt to generate responses over the course of several turns to satisfy the user’s goals (Young et al., 2010).",
+  "text_file": "fulltext/bfd97428c5663c80323ad1d79f9037db71d7baf6.txt",
+  "sentence": "Regarding generation, somewhat more sophisticated systems maintain memory of the user’s goal, and attempt to generate responses over the course of several turns to satisfy the user’s goals (Young et al., 2010).",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W1",
+  "work_title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+  "work_doi": "10.1016/j.csl.2009.04.001",
+  "citing_paper_id": "12a3bb14471ea40463616c0b84072b05a8d6765d",
+  "citing_doi": "10.1162/coli_a_00345",
+  "citing_title": "A Sequential Matching Framework for Multi-Turn Response Selection in Retrieval-Based Chatbots",
+  "citing_year": 2017,
+  "citing_authors": [
+   {
+    "id": "49176273",
+    "name": "Yu Wu"
+   },
+   {
+    "id": "145717888",
+    "name": "Wei Wu"
+   },
+   {
+    "id": "1399291043",
+    "name": "Chen Xing"
+   },
+   {
+    "id": "46747953",
+    "name": "Can Xu"
+   },
+   {
+    "id": "1707275",
+    "name": "Zhou-Jun Li"
+   },
+   {
+    "id": "143849609",
+    "name": "M. Zhou"
+   }
+  ],
+  "contexts": [
+   "Dialog systems focus on helping people complete specific tasks in vertical domains (Young et al. 2010), such as flight booking, bus route enquiry, restaurant recommendation, and so forth; chatbots aim to naturally and meaningfully converse with humans on open domain topics (Ritter, Cherry, and Dolan 2011).",
+   "Dialog systems focus on helping people complete specific tasks in vertical domains (Young et al. 2010), such as flight booking, bus route enquiry, and restaurant recommendation, etc.; while chatbots aim to naturally and meaningfully converse with humans on open domain topics (Ritter, Cherry, and…"
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://www.mitpressjournals.org/doi/pdf/10.1162/coli_a_00345",
+  "arxiv_id": "1710.11344",
+  "fetch_url": "https://arxiv.org/pdf/1710.11344",
+  "status": "checked",
+  "match": "exact",
+  "page": 1,
+  "section": "",
+  "quote": "Dialog systems focus on helping people complete specific tasks in vertical domains (Young et al.",
+  "window": "Dialog systems focus on helping people complete specific tasks in vertical domains (Young et al.",
+  "text_file": "fulltext/12a3bb14471ea40463616c0b84072b05a8d6765d.txt",
+  "sentence": "Dialog systems focus on helping people complete specific tasks in vertical domains (Young et al.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W1",
+  "work_title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+  "work_doi": "10.1016/j.csl.2009.04.001",
+  "citing_paper_id": "5b172f1822d75c2da7e7a476c50028e3814594ab",
+  "citing_doi": "10.1145/3624918.3629549",
+  "citing_title": "User Simulation for Evaluating Information Access Systems",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "1680484",
+    "name": "K. Balog"
+   },
+   {
+    "id": "1736467",
+    "name": "ChengXiang Zhai"
+   }
+  ],
+  "contexts": [
+   "In dialogue systems research, simulation-based techniques have been used for dialogue policy learning [68, 79], and to a limited extent also for evaluation [27]."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3624918.3629549",
+  "arxiv_id": "2306.08550",
+  "fetch_url": "https://arxiv.org/pdf/2306.08550",
+  "status": "checked",
+  "match": "author_only",
+  "page": 29,
+  "section": "2.3 Dialogue Systems The goal of task-based dialogue systems is t",
+  "quote": "Consequently, simulation-based learning has become the predominant form of learning dialogue strategies (Schatzmann et al., 2006; Young et al., 2010).",
+  "window": "Consequently, simulation-based learning has become the predominant form of learning dialogue strategies (Schatzmann et al., 2006; Young et al., 2010).",
+  "text_file": "fulltext/5b172f1822d75c2da7e7a476c50028e3814594ab.txt",
+  "sentence": "Consequently, simulation-based learning has become the predominant form of learning dialogue strategies (Schatzmann et al., 2006; Young et al., 2010).",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W2",
+  "work_title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+  "work_doi": "10.1109/taslp.2016.2602884",
+  "citing_paper_id": "bb4c59fc93d5be6b3d85dfde9d08e3dab80db9b7",
+  "citing_doi": "10.1109/icassp48485.2024.10447929",
+  "citing_title": "Exploring Speech Recognition, Translation, and Understanding with Discrete Speech Units: A Comparative Study",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "8776560",
+    "name": "Xuan-Kai Chang"
+   },
+   {
+    "id": "2087059555",
+    "name": "Brian Yan"
+   },
+   {
+    "id": "2110459735",
+    "name": "Kwanghee Choi"
+   },
+   {
+    "id": "2241324376",
+    "name": "Jee-weon Jung"
+   },
+   {
+    "id": "2247958791",
+    "name": "Yi-Chen Lu"
+   },
+   {
+    "id": "31949212",
+    "name": "Soumi Maiti"
+   },
+   {
+    "id": "145521253",
+    "name": "Roshan Sharma"
+   },
+   {
+    "id": "1485531923",
+    "name": "Jiatong Shi"
+   },
+   {
+    "id": "2247862832",
+    "name": "Jin-Chuan Tian"
+   },
+   {
+    "id": "1746678",
+    "name": "Shinji Watanabe"
+   },
+   {
+    "id": "1471364901",
+    "name": "Yuya Fujita"
+   },
+   {
+    "id": "1816126",
+    "name": "Takashi Maekaku"
+   },
+   {
+    "id": "2248240556",
+    "name": "Peng-Cheng Guo"
+   },
+   {
+    "id": "2247967767",
+    "name": "Yao-Fei Cheng"
+   },
+   {
+    "id": "51151648",
+    "name": "Pavel Denisov"
+   },
+   {
+    "id": "2315116471",
+    "name": "Kohei Saijo"
+   },
+   {
+    "id": "1390775387",
+    "name": "Hsiu-Hsuan Wang"
+   }
+  ],
+  "contexts": [
+   "Significant progress has been made in the field of automatic speech recognition (ASR) over the past few decades, largely attributed to the evolution of deep neural networks [1, 2]."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2309.15800",
+  "arxiv_id": "2309.15800",
+  "fetch_url": "https://arxiv.org/pdf/2309.15800",
+  "status": "checked",
+  "match": "exact",
+  "page": 1,
+  "section": "",
+  "quote": "INTRODUCTION Significant progress has been made in the field of automatic speech recognition (ASR) over the past few decades, largely attributed to the evolution of deep neural networks [1, 2].",
+  "window": "INTRODUCTION Significant progress has been made in the field of automatic speech recognition (ASR) over the past few decades, largely attributed to the evolution of deep neural networks [1, 2].",
+  "text_file": "fulltext/bb4c59fc93d5be6b3d85dfde9d08e3dab80db9b7.txt",
+  "sentence": "INTRODUCTION Significant progress has been made in the field of automatic speech recognition (ASR) over the past few decades, largely attributed to the evolution of deep neural networks [1, 2].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[2] [2] Y. Qian et al., “Very deep convolutional neural networks for noise robust speech recognition,” IEEE/ACM Transactions on Audio, Speech, and Language Processi"
+ },
+ {
+  "work": "W2",
+  "work_title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+  "work_doi": "10.1109/taslp.2016.2602884",
+  "citing_paper_id": "80bb30e65c36545f7dcaae8fa9f1e66e550d4731",
+  "citing_doi": "10.1007/s10462-022-10224-2",
+  "citing_title": "A survey on deep reinforcement learning for audio-based applications",
+  "citing_year": 2021,
+  "citing_authors": [
+   {
+    "id": "24040678",
+    "name": "Siddique Latif"
+   },
+   {
+    "id": "1806041",
+    "name": "Heriberto Cuayáhuitl"
+   },
+   {
+    "id": "9552647",
+    "name": "Farrukh Pervez"
+   },
+   {
+    "id": "29434078",
+    "name": "Fahad Shamshad"
+   },
+   {
+    "id": "2044083725",
+    "name": "Hafiz Shehbaz Ali"
+   },
+   {
+    "id": "49943757",
+    "name": "E. Cambria"
+   }
+  ],
+  "contexts": [
+   "Related works combining CNNs and RNNs have been presented in ASR [38], SER [39], music classification [40], and other audio related applications [34]."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://link.springer.com/content/pdf/10.1007/s10462-022-10224-2.pdf",
+  "arxiv_id": "2101.00240",
+  "fetch_url": "https://arxiv.org/pdf/2101.00240",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "",
+  "quote": "Related works combining CNNs and RNNs have been presented in ASR [38], SER [39], music classification [40], and other audio related applications [34].",
+  "window": "Related works combining CNNs and RNNs have been presented in ASR [38], SER [39], music classification [40], and other audio related applications [34].",
+  "text_file": "fulltext/80bb30e65c36545f7dcaae8fa9f1e66e550d4731.txt",
+  "sentence": "Related works combining CNNs and RNNs have been presented in ASR [38], SER [39], music classification [40], and other audio related applications [34].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[38] [38] Y. Qian, M. Bi, T. Tan, and K. Yu, “Very deep convolutional neural networks for noise robust speech recognition,” IEEE/ACM Transactions on Audio, Speech, a"
+ },
+ {
+  "work": "W2",
+  "work_title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+  "work_doi": "10.1109/taslp.2016.2602884",
+  "citing_paper_id": "8aa3358a34a17abd0a65622aad8c85317b851af4",
+  "citing_doi": "10.1109/icassp.2017.7953077",
+  "citing_title": "Very deep convolutional networks for end-to-end speech recognition",
+  "citing_year": 2016,
+  "citing_authors": [
+   {
+    "id": "2153632494",
+    "name": "Yu Zhang"
+   },
+   {
+    "id": "144333684",
+    "name": "William Chan"
+   },
+   {
+    "id": "3111912",
+    "name": "N. Jaitly"
+   }
+  ],
+  "contexts": [
+   "Recently, very deep CNNs architectures [15] have also been shown to be successful in ASR [16, 17], using more non-linearities, but fewer parameters.",
+   "As a result, a single end-to-end model can jointly accomplish the ASR task within one single large neural network.",
+   "In this subsection, we extend on Section 3.2 and describe experiments in which we build deeper encoders by stacking convolutional layers and residual blocks in the acoustic encoder before the BLSTM. Unlike computer vision applications or truncated BPTT training in ASR, seq2seq models need to handle very long utterances (i.e., > 2000 frames).",
+   "We experimented with the Wall Street Journal (WSJ) ASR task.",
+   "The sequence-to-sequence (seq2seq) model with attention [1] has recently demonstrated a promising new direction for ASR that entirely sidesteps the complicated machinery developed for classical ASR [2, 3, 4, 5, 6].",
+   "CNNs have shown improvement over traditional fully-connected deep neural networks on many ASR tasks [14, 12], we investigate the effect of convolutional layers in seq2seq models.",
+   "While very deep CNNs have been successfully applied to ASR, recently there have been several advancements in the computer vision community on very deep CNNs [15, 18] that have not been 1.",
+   "On the WSJ ASR task, we obtained 10 .",
+   "Recently, very deep CNNs architectures [14] have also been shown to be successful in ASR [15, 16, 17], using more non-linearities, but fewer parameters.",
+   "Convolutional Neural Networks (CNNs) [9] have been successfully applied to many ASR tasks [10, 11, 12]."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://arxiv.org/pdf/1610.03022",
+  "arxiv_id": "1610.03022",
+  "fetch_url": "https://arxiv.org/pdf/1610.03022",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "12.88 Table",
+  "quote": "Going Deeper with Convolutions and Residual Connections In this subsection, we extend on Section 3.2 and describe experiments in which we build deeper encoders by stacking convolutional layers and residual blocks in the acoustic encoder before the BLSTM.",
+  "window": "Going Deeper with Convolutions and Residual Connections In this subsection, we extend on Section 3.2 and describe experiments in which we build deeper encoders by stacking convolutional layers and residual blocks in the acoustic encoder before the BLSTM.",
+  "text_file": "fulltext/8aa3358a34a17abd0a65622aad8c85317b851af4.txt",
+  "sentence": "Going Deeper with Convolutions and Residual Connections In this subsection, we extend on Section 3.2 and describe experiments in which we build deeper encoders by stacking convolutional layers and residual blocks in the acoustic encoder before the BLSTM.",
+  "has_marker": false,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W2",
+  "work_title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+  "work_doi": "10.1109/taslp.2016.2602884",
+  "citing_paper_id": "b23b0d6d71fec2255f64631bd668895a1db9099e",
+  "citing_doi": "10.1109/taslp.2022.3172632",
+  "citing_title": "Towards Robust Waveform-Based Acoustic Models",
+  "citing_year": 2021,
+  "citing_authors": [
+   {
+    "id": "2345929",
+    "name": "Dino Oglic"
+   },
+   {
+    "id": "1785845",
+    "name": "Z. Cvetković"
+   },
+   {
+    "id": "2613576",
+    "name": "Peter Sollich"
+   },
+   {
+    "id": "145086187",
+    "name": "S. Renals"
+   },
+   {
+    "id": "144923779",
+    "name": "Bin Yu"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2110.08634",
+  "arxiv_id": "2110.08634",
+  "fetch_url": "https://arxiv.org/pdf/2110.08634",
+  "status": "checked_no_match",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": "fulltext/b23b0d6d71fec2255f64631bd668895a1db9099e.txt",
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W2",
+  "work_title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+  "work_doi": "10.1109/taslp.2016.2602884",
+  "citing_paper_id": "77b86722001ce8bb1e751f54f53e7b875c7c3edc",
+  "citing_doi": "10.1145/3302506.3310398",
+  "citing_title": "Mic2Mic: using cycle-consistent generative adversarial networks to overcome microphone variability in speech systems",
+  "citing_year": 2019,
+  "citing_authors": [
+   {
+    "id": "2005305",
+    "name": "Akhil Mathur"
+   },
+   {
+    "id": "1956147",
+    "name": "Anton Isopoussu"
+   },
+   {
+    "id": "1776175",
+    "name": "F. Kawsar"
+   },
+   {
+    "id": "6755350",
+    "name": "N. Berthouze"
+   },
+   {
+    "id": "144948031",
+    "name": "N. Lane"
+   }
+  ],
+  "contexts": [
+   "Past works have looked at making audio models robust against background noise [36, 43], room reverberations [25], and speaker identities [39].",
+   "Model robustness has been a prominent topic of research in the speech community [36, 39, 43]."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2003.12425",
+  "arxiv_id": "2003.12425",
+  "fetch_url": "https://arxiv.org/pdf/2003.12425",
+  "status": "checked",
+  "match": "exact",
+  "page": 1,
+  "section": "1 INTRODUCTION Recent advances in audio-based computational mod",
+  "quote": "Past works have looked at making audio models robust against background noise [36, 43], room reverberations [25], and speaker identities [39].",
+  "window": "Past works have looked at making audio models robust against background noise [36, 43], room reverberations [25], and speaker identities [39].",
+  "text_file": "fulltext/77b86722001ce8bb1e751f54f53e7b875c7c3edc.txt",
+  "sentence": "Past works have looked at making audio models robust against background noise [36, 43], room reverberations [25], and speaker identities [39].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[36] [36] Yanmin Qian, Mengxiao Bi, Tian Tan, and Kai Yu. 2016. Very deep convolutional neural networks for noise robust speech recognition. IEEE/ACM Transactions on"
+ },
+ {
+  "work": "W2",
+  "work_title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+  "work_doi": "10.1109/taslp.2016.2602884",
+  "citing_paper_id": "2b3ba859475bfa1d60cc053eb003a448fd7549fc",
+  "citing_doi": "10.1007/s10479-021-04006-2",
+  "citing_title": "Handling of uncertainty in medical data using machine learning and probability theory techniques: a review of 30 years (1991–2020)",
+  "citing_year": 2020,
+  "citing_authors": [
+   {
+    "id": "150271813",
+    "name": "R. Alizadehsani"
+   },
+   {
+    "id": "3488756",
+    "name": "M. Roshanzamir"
+   },
+   {
+    "id": "1833049320",
+    "name": "Sadiq Hussain"
+   },
+   {
+    "id": "145434108",
+    "name": "A. Khosravi"
+   },
+   {
+    "id": "52145552",
+    "name": "A. Koohestani"
+   },
+   {
+    "id": "2565998133",
+    "name": "M. H. Zangooei"
+   },
+   {
+    "id": "7412048",
+    "name": "M. Abdar"
+   },
+   {
+    "id": "3006818",
+    "name": "A. Beykikhoshk"
+   },
+   {
+    "id": "65856946",
+    "name": "A. Shoeibi"
+   },
+   {
+    "id": "2044705",
+    "name": "A. Zare"
+   },
+   {
+    "id": "1952327",
+    "name": "M. Panahiazar"
+   },
+   {
+    "id": "1743136",
+    "name": "S. Nahavandi"
+   },
+   {
+    "id": "144055157",
+    "name": "D. Srinivasan"
+   },
+   {
+    "id": "1686506",
+    "name": "A. Atiya"
+   },
+   {
+    "id": "2238592603",
+    "name": "U. R. Acharya"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7982279/",
+  "arxiv_id": "2008.10114",
+  "fetch_url": "https://arxiv.org/pdf/2008.10114",
+  "status": "checked",
+  "match": "author_only",
+  "page": 19,
+  "section": "96 Medical Imaging Multi-modality medical images classification",
+  "quote": "It can extract information even when the data are noisy (Qian et al.",
+  "window": "It can extract information even when the data are noisy (Qian et al.",
+  "text_file": "fulltext/2b3ba859475bfa1d60cc053eb003a448fd7549fc.txt",
+  "sentence": "It can extract information even when the data are noisy (Qian et al.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W3",
+  "work_title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+  "work_doi": "10.18653/v1/2021.acl-long.198",
+  "citing_paper_id": "e9f5c61b6e5475a1c1c8460e059ce80755ced989",
+  "citing_doi": "10.1007/s41870-023-01342-3",
+  "citing_title": "A multilingual translator to SQL with database schema pruning to improve self-attention",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "2624343",
+    "name": "M. A. José"
+   },
+   {
+    "id": "70089890",
+    "name": "F. G. Cozman"
+   }
+  ],
+  "contexts": [
+   "The idea behind LGESQL (Line Graph Enhanced Text-to-SQL) [4] is to use line graphs to include local (1-hop relation) and non-local (extracted from parameter matrix) features to compute.",
+   "LGESQL + ELECTRA 0.720 0.751 [4] 9 T5-3B+PICARD 0.719 0.755 [7] 1 Introduction Transformers with the attention mechanism have led to great leaps in natural language processing (NLP) [1]."
+  ],
+  "intents": [
+   "methodology",
+   "background"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://arxiv.org/pdf/2306.14256",
+  "arxiv_id": "2306.14256",
+  "fetch_url": "https://arxiv.org/pdf/2306.14256",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "3 Currently",
+  "quote": "- The idea behind LGESQL (Line Graph Enhanced Text-to-SQL) [4] is to use line graphs to include local (1-hop relation) and non-local (extracted from parameter matrix) features to compute.",
+  "window": "- The idea behind LGESQL (Line Graph Enhanced Text-to-SQL) [4] is to use line graphs to include local (1-hop relation) and non-local (extracted from parameter matrix) features to compute.",
+  "text_file": "fulltext/e9f5c61b6e5475a1c1c8460e059ce80755ced989.txt",
+  "sentence": "- The idea behind LGESQL (Line Graph Enhanced Text-to-SQL) [4] is to use line graphs to include local (1-hop relation) and non-local (extracted from parameter matrix) features to compute.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[4] [4] Cao, R., Chen, L., Chen, Z., Zhao, Y., Zhu, S., Yu, K.: LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations. 2541–2555, ("
+ },
+ {
+  "work": "W3",
+  "work_title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+  "work_doi": "10.18653/v1/2021.acl-long.198",
+  "citing_paper_id": "8638b0dc96397d6b74b7c26f06a51f8747899004",
+  "citing_doi": "10.1109/icmla58977.2023.00125",
+  "citing_title": "SIGMA: A Dataset for Text-to-Code Semantic Parsing with Statistical Analysis",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "2266763228",
+    "name": "Saleh Almohaimeed"
+   },
+   {
+    "id": "2292303748",
+    "name": "Shenyang Liu"
+   },
+   {
+    "id": "2123955522",
+    "name": "May Alsofyani"
+   },
+   {
+    "id": "2266763226",
+    "name": "Saad Almohaimeed"
+   },
+   {
+    "id": "2286579413",
+    "name": "Liqiang Wang"
+   }
+  ],
+  "contexts": [
+   "Toevaluate the quality and diversity of this dataset, we conducted experiments using three semantic parsing models: LGESQL [3], SLSQL [9], and SmBoP [17].",
+   "The model of LGESQL [3] consists of three parts, i.e. , input, hidden, and output modules.",
+   "(3) Experiments are conducted on the dataset using three models: LGESQL [3], SLSQL [9] and SmBoP [17].",
+   "[3], SLSQL [9], and SmBoP [17]), which are popular models in the Spider [23] dataset competition.",
+   "The accuracy of LGESQL with word vectors Glove [13], LGESQL with PLM BERT [6], and LGESQL [3] with PLM ELECTRA [4] is 69.75%, 82.50%, and 83.37%, respectively."
+  ],
+  "intents": [
+   "methodology",
+   "background"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://arxiv.org/pdf/2504.04301",
+  "arxiv_id": "2504.04301",
+  "fetch_url": "https://arxiv.org/pdf/2504.04301",
+  "status": "checked",
+  "match": "exact",
+  "page": 10,
+  "section": "7 Experimental Results Table",
+  "quote": "The accuracy of LGESQL with word vectors Glove [13], LGESQL with PLM BERT [6], and LGESQL [3] with PLM ELECTRA [4] is 69.75%, 82.50%, and 83.37%, respectively.",
+  "window": "The accuracy of LGESQL with word vectors Glove [13], LGESQL with PLM BERT [6], and LGESQL [3] with PLM ELECTRA [4] is 69.75%, 82.50%, and 83.37%, respectively.",
+  "text_file": "fulltext/8638b0dc96397d6b74b7c26f06a51f8747899004.txt",
+  "sentence": "The accuracy of LGESQL with word vectors Glove [13], LGESQL with PLM BERT [6], and LGESQL [3] with PLM ELECTRA [4] is 69.75%, 82.50%, and 83.37%, respectively.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "unresolved",
+  "bib_detail": ""
+ },
+ {
+  "work": "W3",
+  "work_title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+  "work_doi": "10.18653/v1/2021.acl-long.198",
+  "citing_paper_id": "6f4086a2be5352a0812bc876578303fa735f17e6",
+  "citing_doi": "10.1145/3709719",
+  "citing_title": "Reliable Text-to-SQL with Adaptive Abstention",
+  "citing_year": 2025,
+  "citing_authors": [
+   {
+    "id": "2225092043",
+    "name": "Kai-Wen Chen"
+   },
+   {
+    "id": "2118379786",
+    "name": "Yueting Chen"
+   },
+   {
+    "id": "1721062",
+    "name": "N. Koudas"
+   },
+   {
+    "id": "145235707",
+    "name": "Xiaohui Yu"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2501.10858",
+  "arxiv_id": "2501.10858",
+  "fetch_url": "https://arxiv.org/pdf/2501.10858",
+  "status": "checked_no_match",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": "fulltext/6f4086a2be5352a0812bc876578303fa735f17e6.txt",
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W4",
+  "work_title": "Deep feature for text-dependent speaker verification",
+  "work_doi": "10.1016/j.specom.2015.07.003",
+  "citing_paper_id": "eb4143e2b3efe98774f25576288d81aafc7b13bd",
+  "citing_doi": "10.1109/icassp49660.2025.10887897",
+  "citing_title": "Explaining Speaker and Spoof Embeddings via Probing",
+  "citing_year": 2024,
+  "citing_authors": [
+   {
+    "id": "46521769",
+    "name": "Xue-Chen Liu"
+   },
+   {
+    "id": "1716857",
+    "name": "J. Yamagishi"
+   },
+   {
+    "id": "2648413",
+    "name": "Md Sahidullah"
+   },
+   {
+    "id": "2385738",
+    "name": "Tomi H. Kinnunen"
+   }
+  ],
+  "contexts": [
+   "First, adding information as auxiliary vectors has been effective in enhancing various speech processing tasks, including speech recognition [14], speaker recognition [15], and spoofing detection [7], [8]."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2412.18191",
+  "arxiv_id": "2412.18191",
+  "fetch_url": "https://arxiv.org/pdf/2412.18191",
+  "status": "checked",
+  "match": "exact",
+  "page": 1,
+  "section": "19 LA evaluation set demonstrate that spoof embeddings preserve",
+  "quote": "First, adding information as auxiliary vectors has been effective in enhancing various speech processing tasks, including speech recognition [14], speaker recognition [15], and spoofing detection [7], [8].",
+  "window": "First, adding information as auxiliary vectors has been effective in enhancing various speech processing tasks, including speech recognition [14], speaker recognition [15], and spoofing detection [7], [8].",
+  "text_file": "fulltext/eb4143e2b3efe98774f25576288d81aafc7b13bd.txt",
+  "sentence": "First, adding information as auxiliary vectors has been effective in enhancing various speech processing tasks, including speech recognition [14], speaker recognition [15], and spoofing detection [7], [8].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[15] [15] Y. Liu, Y. Qian, N. Chen, T. Fu, Y. Zhang, and K. Yu, “Deep feature for text-dependent speaker verification,” Speech Communication, vol. 73, pp. 1–13, 2015"
+ },
+ {
+  "work": "W3",
+  "work_title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+  "work_doi": "10.18653/v1/2021.acl-long.198",
+  "citing_paper_id": "293b2d0ef60d57b23f20c475db54607d77456108",
+  "citing_doi": "10.1109/ijcnn64981.2025.11228397",
+  "citing_title": "Prompt Engineering Techniques for Context-dependent Text-to-SQL in Arabic",
+  "citing_year": 2025,
+  "citing_authors": [
+   {
+    "id": "2266763228",
+    "name": "Saleh Almohaimeed"
+   },
+   {
+    "id": "2123955522",
+    "name": "May Alsofyani"
+   },
+   {
+    "id": "2266763226",
+    "name": "Saad Almohaimeed"
+   },
+   {
+    "id": "2188283429",
+    "name": "Mansour Al Ghanim"
+   },
+   {
+    "id": "2286579413",
+    "name": "Liqiang Wang"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2511.20677",
+  "arxiv_id": "2511.20677",
+  "fetch_url": "https://arxiv.org/pdf/2511.20677",
+  "status": "checked",
+  "match": "author_only",
+  "page": 9,
+  "section": "24 IEEE Congress on Evolutionary Computation",
+  "quote": "Cao et al., “LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations,” *arXiv preprint arXiv:2106.01093*, 2021.",
+  "window": "Cao et al., “LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations,” *arXiv preprint arXiv:2106.01093*, 2021.",
+  "text_file": "fulltext/293b2d0ef60d57b23f20c475db54607d77456108.txt",
+  "sentence": "Cao et al., “LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations,” *arXiv preprint arXiv:2106.01093*, 2021.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W4",
+  "work_title": "Deep feature for text-dependent speaker verification",
+  "work_doi": "10.1016/j.specom.2015.07.003",
+  "citing_paper_id": "8f633134a804c50153fe32b447eeabb3c1d95e35",
+  "citing_doi": "10.1109/taslp.2019.2915322",
+  "citing_title": "Time-Contrastive Learning Based Deep Bottleneck Features for Text-Dependent Speaker Verification",
+  "citing_year": 2017,
+  "citing_authors": [
+   {
+    "id": "2627936",
+    "name": "Achintya Kr. Sarkar"
+   },
+   {
+    "id": "1709835",
+    "name": "Zheng-Hua Tan"
+   },
+   {
+    "id": "40860114",
+    "name": "Hao Tang"
+   },
+   {
+    "id": "2927349",
+    "name": "Suwon Shon"
+   },
+   {
+    "id": "145898106",
+    "name": "James R. Glass"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://vbn.aau.dk/da/publications/09344e3e-6545-4d0f-9684-2e0e5c217594",
+  "arxiv_id": "1905.04554",
+  "fetch_url": "https://arxiv.org/pdf/1905.04554",
+  "status": "checked_no_match",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": "fulltext/8f633134a804c50153fe32b447eeabb3c1d95e35.txt",
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W4",
+  "work_title": "Deep feature for text-dependent speaker verification",
+  "work_doi": "10.1016/j.specom.2015.07.003",
+  "citing_paper_id": "90da2f5c857c8c12850af41453fe5e4a2adbaae7",
+  "citing_doi": "10.1016/j.specom.2018.02.009",
+  "citing_title": "Speaker recognition from whispered speech: A tutorial survey and an application of time-varying linear prediction",
+  "citing_year": 2018,
+  "citing_authors": [
+   {
+    "id": "18134485",
+    "name": "Ville Vestman"
+   },
+   {
+    "id": "2584531",
+    "name": "Dhananjaya N. Gowda"
+   },
+   {
+    "id": "2648413",
+    "name": "Md Sahidullah"
+   },
+   {
+    "id": "1721937",
+    "name": "P. Alku"
+   },
+   {
+    "id": "2385738",
+    "name": "Tomi H. Kinnunen"
+   }
+  ],
+  "contexts": [
+   "For these reasons, and since the present study addresses speaker recognition using short utterances, we adopt instead the classic Gaussian mixture modeluniversal background model (GMM-UBM) [19] back-end approach which, in fact, produces competitive accuracy — or even surpasses the i-vector based approach [20, 21, 22] — in the duration conditions considered in this study."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://erepo.uef.fi/bitstreams/1402696e-98a6-4612-a666-66cc0a37f280/download",
+  "arxiv_id": null,
+  "fetch_url": "https://erepo.uef.fi/bitstreams/1402696e-98a6-4612-a666-66cc0a37f280/download",
+  "status": "checked",
+  "match": "exact",
+  "page": 4,
+  "section": "",
+  "quote": "For these reasons, and since the present study addresses speaker recognition using short utterances, we adopt instead the classic Gaussian mixture modeluniversal background model (GMM-UBM) [19] back-end approach which, in fact, produces competitive accuracy — or even surpasses the i-vector based approach [20, 21, 22] — in the duration conditions considered in this study.",
+  "window": "For these reasons, and since the present study addresses speaker recognition using short utterances, we adopt instead the classic Gaussian mixture modeluniversal background model (GMM-UBM) [19] back-end approach which, in fact, produces competitive accuracy — or even surpasses the i-vector based approach [20, 21, 22] — in the duration conditions considered in this study.",
+  "text_file": "fulltext/90da2f5c857c8c12850af41453fe5e4a2adbaae7.txt",
+  "sentence": "For these reasons, and since the present study addresses speaker recognition using short utterances, we adopt instead the classic Gaussian mixture modeluniversal background model (GMM-UBM) [19] back-end approach which, in fact, produces competitive accuracy — or even surpasses the i-vector based approach [20, 21, 22] — in the duration conditions considered in this study.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[21] [21] H. Zeinali, H. Sameti, L. Burget, HMM-based phrase-independent ivector extractor for text-dependent speaker verification, IEEE/ACM Transactions on Audio, S"
+ },
+ {
+  "work": "W4",
+  "work_title": "Deep feature for text-dependent speaker verification",
+  "work_doi": "10.1016/j.specom.2015.07.003",
+  "citing_paper_id": "320ebcb10d272ae255aee486f794430c27f3b4d0",
+  "citing_doi": "10.1109/btas.2016.7791200",
+  "citing_title": "Overview of BTAS 2016 speaker anti-spoofing competition",
+  "citing_year": 2016,
+  "citing_authors": [
+   {
+    "id": "2831839",
+    "name": "P. Korshunov"
+   },
+   {
+    "id": "145607451",
+    "name": "S. Marcel"
+   },
+   {
+    "id": "4563878",
+    "name": "H. Muckenhirn"
+   },
+   {
+    "id": "3263392",
+    "name": "A. Gonçalves"
+   },
+   {
+    "id": "144057629",
+    "name": "A. G. Souza Mello"
+   },
+   {
+    "id": "2537999622",
+    "name": "R. P. Velloso Violato"
+   },
+   {
+    "id": "2705305",
+    "name": "F. Simões"
+   },
+   {
+    "id": "144545015",
+    "name": "M. U. Neto"
+   },
+   {
+    "id": "40435403",
+    "name": "M. de Assis Angeloni"
+   },
+   {
+    "id": "3006671",
+    "name": "J. Stuchi"
+   },
+   {
+    "id": "2451839",
+    "name": "H. Dinkel"
+   },
+   {
+    "id": "2118767411",
+    "name": "N. Chen"
+   },
+   {
+    "id": "2480051",
+    "name": "Y. Qian"
+   },
+   {
+    "id": "3412003",
+    "name": "D. Paul"
+   },
+   {
+    "id": "143667260",
+    "name": "G. Saha"
+   },
+   {
+    "id": "2648413",
+    "name": "Md Sahidullah"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://infoscience.epfl.ch/bitstreams/bf56b49b-7b95-4cc3-a869-c96523b75792/download",
+  "arxiv_id": null,
+  "fetch_url": "https://infoscience.epfl.ch/bitstreams/bf56b49b-7b95-4cc3-a869-c96523b75792/download",
+  "status": "checked_no_match",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": "fulltext/320ebcb10d272ae255aee486f794430c27f3b4d0.txt",
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "0362ed3f358232b0dcd2799e2c055064b6cf7556",
+  "citing_doi": "10.1109/biosig58226.2023.10345975",
+  "citing_title": "Fairness and Privacy in Voice Biometrics: A Study of Gender Influences Using wav2vec 2.0",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "2116889397",
+    "name": "Oubaïda Chouchane"
+   },
+   {
+    "id": "2067292078",
+    "name": "Michele Panariello"
+   },
+   {
+    "id": "3179061",
+    "name": "Chiara Galdi"
+   },
+   {
+    "id": "1910686",
+    "name": "M. Todisco"
+   },
+   {
+    "id": "37860402",
+    "name": "N. Evans"
+   }
+  ],
+  "contexts": [
+   "The layer is then optimized to perform speaker identification by minimizing the additive angular margin (AAM) softmax loss Ls [26]."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2308.14049",
+  "arxiv_id": "2308.14049",
+  "fetch_url": "https://arxiv.org/pdf/2308.14049",
+  "status": "checked",
+  "match": "exact",
+  "page": 2,
+  "section": "1 GV G X g",
+  "quote": "The layer is then optimized to perform speaker identification by minimizing the additive angular margin (AAM) softmax loss Ls [26].",
+  "window": "The layer is then optimized to perform speaker identification by minimizing the additive angular margin (AAM) softmax loss Ls [26].",
+  "text_file": "fulltext/0362ed3f358232b0dcd2799e2c055064b6cf7556.txt",
+  "sentence": "The layer is then optimized to perform speaker identification by minimizing the additive angular margin (AAM) softmax loss Ls [26].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[26] [26] Xiang, Xu; Wang, Shuai; Huang, Houjun; Qian, Yanmin; Yu, Kai: ”Margin matters: towards more discriminative deep neural network embeddings for speaker recog"
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "06adb2ee52dc9f259e2ad974fb684a893e6a320c",
+  "citing_doi": "10.1109/taslp.2023.3313429",
+  "citing_title": "Speaker Anonymization Using Orthogonal Householder Neural Network",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "65927608",
+    "name": "Xiao-Xiao Miao"
+   },
+   {
+    "id": "38435748",
+    "name": "Xin Wang"
+   },
+   {
+    "id": "144007942",
+    "name": "Erica Cooper"
+   },
+   {
+    "id": "1716857",
+    "name": "J. Yamagishi"
+   },
+   {
+    "id": "1890458",
+    "name": "N. Tomashenko"
+   }
+  ],
+  "contexts": [
+   "loss Lc, we first consider the widely used AAM softmax loss [54], [55]:"
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://ieeexplore.ieee.org/ielx7/6570655/6633080/10244064.pdf",
+  "arxiv_id": "2305.18823",
+  "fetch_url": "https://arxiv.org/pdf/2305.18823",
+  "status": "checked",
+  "match": "exact",
+  "page": 6,
+  "section": "3 We first decompose Eq",
+  "quote": "For the classification loss Lc, we first consider the widely used AAM softmax loss [54], [55]: Lc = LAAM-softmax = −1 N N X i=1 loge∥wyi∥·∥xi∥·cos(θyi,i+m1) Z , (12) JOURNAL OF LATEX CLASS FILES, VOL.",
+  "window": "For the classification loss Lc, we first consider the widely used AAM softmax loss [54], [55]: Lc = LAAM-softmax = −1 N N X i=1 loge∥wyi∥·∥xi∥·cos(θyi,i+m1) Z , (12) JOURNAL OF LATEX CLASS FILES, VOL.",
+  "text_file": "fulltext/06adb2ee52dc9f259e2ad974fb684a893e6a320c.txt",
+  "sentence": "For the classification loss Lc, we first consider the widely used AAM softmax loss [54], [55]: Lc = LAAM-softmax = −1 N N X i=1 loge∥wyi∥·∥xi∥·cos(θyi,i+m1) Z , (12) JOURNAL OF LATEX CLASS FILES, VOL.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[55] [55] X. Xiang, S. Wang, H. Huang, Y. Qian, and K. Yu, “Margin matters: Towards more discriminative deep neural network embeddings for speaker recognition,” in P"
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "e0a9fd6ee9b5b881760a12ececf2eaf53fa951ee",
+  "citing_doi": "10.1109/tdsc.2022.3217569",
+  "citing_title": "Cover Reproducible Steganography via Deep Generative Models",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "8780109",
+    "name": "Kejiang Chen"
+   },
+   {
+    "id": "2152781022",
+    "name": "Hang Zhou"
+   },
+   {
+    "id": "2119049495",
+    "name": "Yao-Fei Wang"
+   },
+   {
+    "id": "49141099",
+    "name": "Meng Li"
+   },
+   {
+    "id": "51027868",
+    "name": "Weiming Zhang"
+   },
+   {
+    "id": "2052212945",
+    "name": "Neng-Hai Yu"
+   }
+  ],
+  "contexts": [
+   "At ﬁrst, the speech recognition system has achieved considerable performance, such as TDNN [46] for speaker recognition and DeepSpeech [47] for text recognition."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2210.14632",
+  "arxiv_id": "2210.14632",
+  "fetch_url": "https://arxiv.org/pdf/2210.14632",
+  "status": "checked_no_match",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": "fulltext/e0a9fd6ee9b5b881760a12ececf2eaf53fa951ee.txt",
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W3",
+  "work_title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+  "work_doi": "10.18653/v1/2021.acl-long.198",
+  "citing_paper_id": "426dc741dfd4d5edd7c08b9784aa267709453eb3",
+  "citing_doi": "10.1038/s41598-026-39128-9",
+  "citing_title": "A robust natural language text-to-SQL generation framework with dynamic strategies based on LLMs",
+  "citing_year": 2026,
+  "citing_authors": [
+   {
+    "id": "2383977519",
+    "name": "Xi Su"
+   },
+   {
+    "id": "2316676931",
+    "name": "Yanggan Gu"
+   },
+   {
+    "id": "2366101523",
+    "name": "Peng Wang"
+   },
+   {
+    "id": "2362704509",
+    "name": "Wei Gu"
+   },
+   {
+    "id": "2312267913",
+    "name": "Lincheng Qi"
+   },
+   {
+    "id": "2317286264",
+    "name": "Jingwei He"
+   }
+  ],
+  "contexts": [
+   "Sequence-to-Sequence (Seq2Seq) architectures have been widely adopted for the Text2SQL task due to their ability to directly map natural language questions to structured SQL queries 33,35,36 ."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://www.nature.com/articles/s41598-026-39128-9_reference.pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.nature.com/articles/s41598-026-39128-9_reference.pdf",
+  "status": "checked",
+  "match": "partial",
+  "page": 3,
+  "section": "",
+  "quote": "Related Work Context-Aware Text2SQL Generation Methods Sequence-to-Sequence (Seq2Seq) architectures have been widely adopted for the Text2SQL task due to their ability to directly map natural language questions to structured SQL queries33,35,36.",
+  "window": "Related Work Context-Aware Text2SQL Generation Methods Sequence-to-Sequence (Seq2Seq) architectures have been widely adopted for the Text2SQL task due to their ability to directly map natural language questions to structured SQL queries33,35,36.",
+  "text_file": "fulltext/426dc741dfd4d5edd7c08b9784aa267709453eb3.txt",
+  "sentence": "Related Work Context-Aware Text2SQL Generation Methods Sequence-to-Sequence (Seq2Seq) architectures have been widely adopted for the Text2SQL task due to their ability to directly map natural language questions to structured SQL queries33,35,36.",
+  "has_marker": false,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "c12799d7043f0d53f09e2a22d3146da2400cf616",
+  "citing_doi": "10.1109/taslp.2023.3331949",
+  "citing_title": "Self-Supervised Learning With Cluster-Aware-DINO for High-Performance Robust Speaker Verification",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "2118914313",
+    "name": "Bing Han"
+   },
+   {
+    "id": "48355030",
+    "name": "Zheng-Yang Chen"
+   },
+   {
+    "id": "2480051",
+    "name": "Y. Qian"
+   }
+  ],
+  "contexts": [
+   "AAM can enforce larger gaps between the nearest speakers and is widely adopted in speaker recognition tasks.",
+   "Asaresult,weusethe “hard”labels(i.e.the arg max of the model’s output distribution p clean ) to optimize the p aug using AAM softmax.",
+   "Our DLG introduces this dynamical loss-gate threshold τ 1 into the speaker classiﬁcation loss function ArcMargin Softmax (AAM) [48] to select the data and only these retained data with losses under the threshold are used to update the parameters of the network. where Z = e s (cos( θ yi,i + m )) + =1 ,j (cid:7) = i e s (cos( θ yi,i )) , θ j,i is the angle between the column vector W j and speaker embedding e i,aug of the augmented segment.",
+   "We then optimize these instances using AAM softmax, as deﬁned in (9).",
+   "τ1 into the speaker classification loss function ArcMargin Softmax (AAM) [45] to select the data and only these retained data with losses under the threshold are used to update the parameters of the network."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://arxiv.org/pdf/2304.05754",
+  "arxiv_id": "2304.05754",
+  "fetch_url": "https://arxiv.org/pdf/2304.05754",
+  "status": "checked",
+  "match": "exact",
+  "page": 5,
+  "section": "",
+  "quote": "Our DLG introduces this dynamical loss-gate threshold τ1 into the speaker classification loss function ArcMargin Softmax (AAM) [45] to select the data and only these retained data with losses under the threshold are used to update the parameters of the network.",
+  "window": "Our DLG introduces this dynamical loss-gate threshold τ1 into the speaker classification loss function ArcMargin Softmax (AAM) [45] to select the data and only these retained data with losses under the threshold are used to update the parameters of the network.",
+  "text_file": "fulltext/c12799d7043f0d53f09e2a22d3146da2400cf616.txt",
+  "sentence": "Our DLG introduces this dynamical loss-gate threshold τ1 into the speaker classification loss function ArcMargin Softmax (AAM) [45] to select the data and only these retained data with losses under the threshold are used to update the parameters of the network.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[45] [45] X. Xiang, S. Wang, H. Huang, Y. Qian, and K. Yu, “Margin matters: Towards more discriminative deep neural network embeddings for speaker recognition,” in P"
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "b8ed11d5819c30fef280f2b0947bff5bfc9e37a8",
+  "citing_doi": "10.1109/waspaa66052.2025.11230960",
+  "citing_title": "Task-Specific Audio Coding for Machines: Machine-Learned Latent Features Are Codes for That Machine",
+  "citing_year": 2025,
+  "citing_authors": [
+   {
+    "id": "2341714420",
+    "name": "Anastasia Kuznetsova"
+   },
+   {
+    "id": "3348559",
+    "name": "Inseon Jang"
+   },
+   {
+    "id": "2056948504",
+    "name": "Wootaek Lim"
+   },
+   {
+    "id": "2278502966",
+    "name": "Minje Kim"
+   }
+  ],
+  "contexts": [
+   "The main objective is the additive angular margin softmax loss [36] accompanied by the codebook loss regularizer as in Eq."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2507.12701",
+  "arxiv_id": "2507.12701",
+  "fetch_url": "https://arxiv.org/pdf/2507.12701",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "00 BPE subwords",
+  "quote": "The main objective is the additive angular margin softmax loss [36] accompanied by the codebook loss regularizer as in Eq.",
+  "window": "The main objective is the additive angular margin softmax loss [36] accompanied by the codebook loss regularizer as in Eq.",
+  "text_file": "fulltext/b8ed11d5819c30fef280f2b0947bff5bfc9e37a8.txt",
+  "sentence": "The main objective is the additive angular margin softmax loss [36] accompanied by the codebook loss regularizer as in Eq.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[36] [36] X. Xiang, S. Wang, H. Huang, Y. Qian, and K. Yu, “Margin matters: Towards more discriminative deep neural network embeddings for speaker recognition,” in 2"
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "0b61bff8320e5fc0d59478e8141dc0d1d8cd3398",
+  "citing_doi": "10.1109/tro.2025.3577022",
+  "citing_title": "Constraint-Guided Online Data Selection for Scalable Data-Driven Safety Filters in Uncertain Robotic Systems",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "2149218929",
+    "name": "J. Choi"
+   },
+   {
+    "id": "33437867",
+    "name": "Fernando Castañeda"
+   },
+   {
+    "id": "2152004637",
+    "name": "Wonsuhk Jung"
+   },
+   {
+    "id": "4848974",
+    "name": "Bi-Ke Zhang"
+   },
+   {
+    "id": "1693894",
+    "name": "C. Tomlin"
+   },
+   {
+    "id": "144116765",
+    "name": "Koushil Sreenath"
+   }
+  ],
+  "contexts": [
+   "Yu et al. [74] proposed to use the kernel distance [75], [76], which is the Euclidean distance in the kernel feature space."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2311.13824",
+  "arxiv_id": "2311.13824",
+  "fetch_url": "https://arxiv.org/pdf/2311.13824",
+  "status": "checked_no_match",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": "fulltext/0b61bff8320e5fc0d59478e8141dc0d1d8cd3398.txt",
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "5054e9051fcb6a04cb9127109e15fe5a6a4fcaf7",
+  "citing_doi": "10.3389/fnbot.2019.00096",
+  "citing_title": "Open-Environment Robotic Acoustic Perception for Object Recognition",
+  "citing_year": 2019,
+  "citing_authors": [
+   {
+    "id": "1921905415",
+    "name": "Shaowei Jin"
+   },
+   {
+    "id": "145433219",
+    "name": "Hua-Ping Liu"
+   },
+   {
+    "id": "46270352",
+    "name": "Bo-Wen Wang"
+   },
+   {
+    "id": "143823065",
+    "name": "F. Sun"
+   }
+  ],
+  "contexts": [
+   "…neighbor algorithm (KNN), the support vector machine algorithm (SVM) of radial basis kernel function (Chang and Lin, 2011), the sparse representation classiﬁcation algorithm (SRC) (Patel et al., 2011; Pillai et al., 2011), and the kernel k nearest neighbor algorithm (Kernel-KNN) (Yu et al., 2002).",
+   "To solve this problem, kernel function can be introduced into the k nearest neighbor algorithm to improve the recognition eﬀect of the nearest neighbor algorithm (Yu et al., 2002)."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://www.frontiersin.org/articles/10.3389/fnbot.2019.00096/pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.frontiersin.org/articles/10.3389/fnbot.2019.00096/pdf",
+  "status": "checked",
+  "match": "exact",
+  "page": 4,
+  "section": "96 Jin et al",
+  "quote": "To solve this problem, kernel function can be introduced into the k nearest neighbor algorithm to improve the recognition eﬀect of the nearest neighbor algorithm (Yu et al., 2002).",
+  "window": "To solve this problem, kernel function can be introduced into the k nearest neighbor algorithm to improve the recognition eﬀect of the nearest neighbor algorithm (Yu et al., 2002).",
+  "text_file": "fulltext/5054e9051fcb6a04cb9127109e15fe5a6a4fcaf7.txt",
+  "sentence": "To solve this problem, kernel function can be introduced into the k nearest neighbor algorithm to improve the recognition eﬀect of the nearest neighbor algorithm (Yu et al., 2002).",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W4",
+  "work_title": "Deep feature for text-dependent speaker verification",
+  "work_doi": "10.1016/j.specom.2015.07.003",
+  "citing_paper_id": "5b005b40db43a3903b911c43fc7a9afc07f1d40d",
+  "citing_doi": "10.1186/s13636-019-0166-8",
+  "citing_title": "Introducing phonetic information to speaker embedding for speaker verification",
+  "citing_year": 2019,
+  "citing_authors": [
+   {
+    "id": "1691635",
+    "name": "Yi Liu"
+   },
+   {
+    "id": "2109334690",
+    "name": "Liang He"
+   },
+   {
+    "id": "48210927",
+    "name": "Jia Liu"
+   },
+   {
+    "id": "38201392",
+    "name": "Michael T. Johnson"
+   }
+  ],
+  "contexts": [
+   "In [38], phonetically-related classification was considered as a parallel task to the speaker classification network."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://asmp-eurasipjournals.springeropen.com/counter/pdf/10.1186/s13636-019-0166-8",
+  "arxiv_id": null,
+  "fetch_url": "https://asmp-eurasipjournals.springeropen.com/counter/pdf/10.1186/s13636-019-0166-8",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "19 Page",
+  "quote": "In [38], phonetically-related classification was considered as a parallel task to the speaker classification network.",
+  "window": "In [38], phonetically-related classification was considered as a parallel task to the speaker classification network.",
+  "text_file": "fulltext/5b005b40db43a3903b911c43fc7a9afc07f1d40d.txt",
+  "sentence": "In [38], phonetically-related classification was considered as a parallel task to the speaker classification network.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "unresolved",
+  "bib_detail": ""
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "ade11aedb4a797744e66b1b7ce628f5acaef0513",
+  "citing_doi": "10.1016/j.cviu.2014.04.005",
+  "citing_title": "Capturing relative motion and finding modes for action recognition in the wild",
+  "citing_year": 2014,
+  "citing_authors": [
+   {
+    "id": "2058516",
+    "name": "O. Oshin"
+   },
+   {
+    "id": "2059735197",
+    "name": "A. Gilbert"
+   },
+   {
+    "id": "145398628",
+    "name": "R. Bowden"
+   }
+  ],
+  "contexts": [
+   "[34] show that the kernel nearest neighbour in the RBF kernel space degenerates to conventional nearest neighbour."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12138619630002346/13140283140002346",
+  "arxiv_id": null,
+  "fetch_url": "https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12138619630002346/13140283140002346",
+  "status": "checked",
+  "match": "exact",
+  "page": 18,
+  "section": "",
+  "quote": "Yu et al [34] show that the kernel nearest neighbour in the RBF kernel space degenerates to conventional nearest neighbour.",
+  "window": "Yu et al [34] show that the kernel nearest neighbour in the RBF kernel space degenerates to conventional nearest neighbour.",
+  "text_file": "fulltext/ade11aedb4a797744e66b1b7ce628f5acaef0513.txt",
+  "sentence": "Yu et al [34] show that the kernel nearest neighbour in the RBF kernel space degenerates to conventional nearest neighbour.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_reflist",
+  "bib_detail": ""
+ },
+ {
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "c6da066c7c4056d4c55465fede5af73076c62e49",
+  "citing_doi": "10.1145/3485447.3512074",
+  "citing_title": "Similarity-based Multi-Domain Dialogue State Tracking with Copy Mechanisms for Task-based Virtual Personal Assistants",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "2072304",
+    "name": "Jarana Manotumruksa"
+   },
+   {
+    "id": "145269114",
+    "name": "Jeffrey Dalton"
+   },
+   {
+    "id": "1811015",
+    "name": "E. Meij"
+   },
+   {
+    "id": "49724730",
+    "name": "E. Yilmaz"
+   }
+  ],
+  "contexts": [
+   "However, the models proposed in [1, 2] are not efficient because they must predict the dialogue state at every previous turn from scratch.",
+   "Recent works[1, 2, 7, 11] focus on the span-based approach to address the out-of-vocabulary problem for unseen-slot values as well as generalisation issues of previously proposed ontology-based DST models.",
+   "[2] propose a schema-guided model that exploits graph attention networks to learn the hidden slot-slot relations from the pre-defined schema and predicts the dialogue state from utterances and learned schema graphs.",
+   "The diverse DST models proposed in previous literature can be categorised into two main types: the ontology-based [15, 21, 23, 24] and span-based models [1, 2, 7, 11, 13, 16, 19].",
+   "SST [2] is a schema-guided model that exploits graph attention networks to learn the slot-slot relationships from the utterances and pre-defined schema graph."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://eprints.gla.ac.uk/265931/1/265931.pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://eprints.gla.ac.uk/265931/1/265931.pdf",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "2 RELATED WORK The diverse DST models proposed in previous lite",
+  "quote": "Recent works[1, 2, 7, 11] focus on the span-based approach to address the out-of-vocabulary problem for unseen-slot values as well as generalisation issues of previously proposed ontology-based DST models.",
+  "window": "Recent works[1, 2, 7, 11] focus on the span-based approach to address the out-of-vocabulary problem for unseen-slot values as well as generalisation issues of previously proposed ontology-based DST models.",
+  "text_file": "fulltext/c6da066c7c4056d4c55465fede5af73076c62e49.txt",
+  "sentence": "Recent works[1, 2, 7, 11] focus on the span-based approach to address the out-of-vocabulary problem for unseen-slot values as well as generalisation issues of previously proposed ontology-based DST models.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[2] [2] Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020. SchemaGuided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks.. In"
+ },
+ {
+  "work": "W3",
+  "work_title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+  "work_doi": "10.18653/v1/2021.acl-long.198",
+  "citing_paper_id": "d54558526e7cf553d424447fee4217ae71ae9559",
+  "citing_doi": "10.1038/s41598-025-04890-9",
+  "citing_title": "Redefining text-to-SQL metrics by incorporating semantic and structural similarity",
+  "citing_year": 2025,
+  "citing_authors": [
+   {
+    "id": "2295626475",
+    "name": "Giovanni Pinna"
+   },
+   {
+    "id": "2326605209",
+    "name": "Yuriy Perezhohin"
+   },
+   {
+    "id": "1740428",
+    "name": "L. Manzoni"
+   },
+   {
+    "id": "1883851",
+    "name": "M. Castelli"
+   },
+   {
+    "id": "143976922",
+    "name": "A. de Lorenzo"
+   }
+  ],
+  "contexts": [
+   "To overcome these constraints, Wang et al. 13 and Cao et al. 14 used graph neural networks (GNNs) to represent database schemas as graphs, allowing a more structured handling of complex schema relationships."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://www.nature.com/articles/s41598-025-04890-9.pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.nature.com/articles/s41598-025-04890-9.pdf",
+  "status": "checked",
+  "match": "exact",
+  "page": 2,
+  "section": "",
+  "quote": "To overcome these constraints, Wang et al.13 and Cao et al.14 used graph neural networks (GNNs) to represent database schemas as graphs, allowing a more structured handling of complex schema relationships.",
+  "window": "To overcome these constraints, Wang et al.13 and Cao et al.14 used graph neural networks (GNNs) to represent database schemas as graphs, allowing a more structured handling of complex schema relationships.",
+  "text_file": "fulltext/d54558526e7cf553d424447fee4217ae71ae9559.txt",
+  "sentence": "To overcome these constraints, Wang et al.13 and Cao et al.14 used graph neural networks (GNNs) to represent database schemas as graphs, allowing a more structured handling of complex schema relationships.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "adeb40e09de7dfc0126017164e6f49808af560a8",
+  "citing_doi": "10.1145/3442381.3449939",
+  "citing_title": "Slot Self-Attentive Dialogue State Tracking",
+  "citing_year": 2021,
+  "citing_authors": [
+   {
+    "id": "5399284",
+    "name": "Fang-Hua Ye"
+   },
+   {
+    "id": "2072304",
+    "name": "Jarana Manotumruksa"
+   },
+   {
+    "id": "150271064",
+    "name": "Qiang Zhang"
+   },
+   {
+    "id": "2153701276",
+    "name": "Sheng-Hui Li"
+   },
+   {
+    "id": "49724730",
+    "name": "E. Yilmaz"
+   }
+  ],
+  "contexts": [
+   "Specifically, CSFN-DST [60] and SST [6] construct a schema graph to capture the dependencies of different slots.",
+   "We compare our model STAR with the following state-of-the-art DST approaches: • SST: SST [6] first constructs a schema graph and then utilizes a graph attention network (GAT) [47] to fuse information from dialogue utterances and the schema graph.",
+   "Although the state-of-the-art DST methods have achieved good performance, most of them predict the value of each slot separately, failing to consider the correlations among slots [6, 22].",
+   "We notice that several approaches [6, 22, 60] have tried to model the relevance among slots to a certain degree.",
+   "In the literature, we notice that several DST approaches [6, 22, 60] have tried to model the correlations among slots to a certain degree.",
+   "SST achieves the best performance when only the previous turn dialogue history is considered [6]."
+  ],
+  "intents": [
+   "background",
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://doi.org/10.1145/3442381.3449939",
+  "arxiv_id": "2101.09374",
+  "fetch_url": "https://arxiv.org/pdf/2101.09374",
+  "status": "checked",
+  "match": "exact",
+  "page": 6,
+  "section": "5.2 Comparison Methods",
+  "quote": "5.2 Comparison Methods We compare our model STAR with the following state-of-the-art DST approaches: • SST: SST [6] first constructs a schema graph and then utilizes a graph attention network (GAT) [47] to fuse information from dialogue utterances and the schema graph.",
+  "window": "5.2 Comparison Methods We compare our model STAR with the following state-of-the-art DST approaches: • SST: SST [6] first constructs a schema graph and then utilizes a graph attention network (GAT) [47] to fuse information from dialogue utterances and the schema graph.",
+  "text_file": "fulltext/adeb40e09de7dfc0126017164e6f49808af560a8.txt",
+  "sentence": "5.2 Comparison Methods We compare our model STAR with the following state-of-the-art DST approaches: • SST: SST [6] first constructs a schema graph and then utilizes a graph attention network (GAT) [47] to fuse information from dialogue utterances and the schema graph.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[6] [6] Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020. SchemaGuided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks.. In"
+ },
+ {
+  "work": "W2",
+  "work_title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+  "work_doi": "10.1109/taslp.2016.2602884",
+  "citing_paper_id": "688a3cc1f20edd511ba956aabcbc931ebe19cd83",
+  "citing_doi": "10.1088/2515-7647/ab437b",
+  "citing_title": "Fibre-optic based particle sensing via deep learning",
+  "citing_year": 2019,
+  "citing_authors": [
+   {
+    "id": "1404736108",
+    "name": "J. Grant-Jacob"
+   },
+   {
+    "id": "145353401",
+    "name": "S. Jain"
+   },
+   {
+    "id": "153432471",
+    "name": "Yun-Hui Xie"
+   },
+   {
+    "id": "51984254",
+    "name": "Benita Scout Mackay"
+   },
+   {
+    "id": "145268059",
+    "name": "M. McDonnell"
+   },
+   {
+    "id": "38772791",
+    "name": "M. Praeger"
+   },
+   {
+    "id": "4119154",
+    "name": "M. Loxham"
+   },
+   {
+    "id": "48918275",
+    "name": "D. Richardson"
+   },
+   {
+    "id": "46467123",
+    "name": "R. Eason"
+   },
+   {
+    "id": "49481866",
+    "name": "B. Mills"
+   }
+  ],
+  "contexts": [
+   "These types of networks have been implemented in real-time [23] and have been used in areas such as speech recognition [29], facial recognition [30], smile detection [31], video classification [32] and for identifying the songs of different birds [33,34]."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://iopscience.iop.org/article/10.1088/2515-7647/ab437b/pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://iopscience.iop.org/article/10.1088/2515-7647/ab437b/pdf",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "19 The Author",
+  "quote": "These types of networks have been implemented in real-time [23] and have been used in areas such as speech recognition [29], facial recognition [30], smile detection [31], video classification [32] and for identifying the songs of different birds [33, 34].",
+  "window": "These types of networks have been implemented in real-time [23] and have been used in areas such as speech recognition [29], facial recognition [30], smile detection [31], video classification [32] and for identifying the songs of different birds [33, 34].",
+  "text_file": "fulltext/688a3cc1f20edd511ba956aabcbc931ebe19cd83.txt",
+  "sentence": "These types of networks have been implemented in real-time [23] and have been used in areas such as speech recognition [29], facial recognition [30], smile detection [31], video classification [32] and for identifying the songs of different birds [33, 34].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[29] [29] Qian Y, Bi M, Tan T and Yu K 2016 Very deep convolutional neural networks for noise robust speech recognition IEEE/ACM Trans. Audio, Speech, Lang. Process."
+ },
+ {
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "b5e6884c1ad9a378d6f3ec39834d1964130377d1",
+  "citing_doi": "10.1109/ickg63256.2024.00030",
+  "citing_title": "Beyond Ontology in Dialogue State Tracking for Goal-Oriented Chatbot",
+  "citing_year": 2024,
+  "citing_authors": [
+   {
+    "id": "2328341169",
+    "name": "Sejin Lee"
+   },
+   {
+    "id": "2323531422",
+    "name": "Dongha Kim"
+   },
+   {
+    "id": "2329320307",
+    "name": "Min Song"
+   }
+  ],
+  "contexts": [
+   "[48] developed a multi-domain dialogue state tracker using GAT-based schema graphs, and [49] proposed Dialogue State Tracking with Question Answering using bidirectional attention flow."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2410.22767",
+  "arxiv_id": "2410.22767",
+  "fetch_url": "https://arxiv.org/pdf/2410.22767",
+  "status": "checked",
+  "match": "exact",
+  "page": 6,
+  "section": "97 Four-shot",
+  "quote": "[48] developed a multi-domain dialogue state tracker using GAT-based schema graphs, and [49] proposed Dialogue State Tracking with Question Answering using bidirectional attention flow.",
+  "window": "[48] developed a multi-domain dialogue state tracker using GAT-based schema graphs, and [49] proposed Dialogue State Tracking with Question Answering using bidirectional attention flow.",
+  "text_file": "fulltext/b5e6884c1ad9a378d6f3ec39834d1964130377d1.txt",
+  "sentence": "[48] developed a multi-domain dialogue state tracker using GAT-based schema graphs, and [49] proposed Dialogue State Tracking with Question Answering using bidirectional attention flow.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[48] [48] L. Chen, B. Lv, C. Wang, S. Zhu, B. Tan, and K. Yu, “Schema-guided multi-domain dialogue state tracking with graph attention neural networks,” in Proceedin"
+ },
+ {
+  "work": "W8",
+  "work_title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+  "work_doi": "10.1109/tasl.2010.2076805",
+  "citing_paper_id": "5f19a9d01eefe9e721d3d28467415e49b839e8e3",
+  "citing_doi": "10.1109/icassp49660.2025.10887783",
+  "citing_title": "Description-Based Controllable Text-to-Speech With Cross-Lingual Voice Control",
+  "citing_year": 2024,
+  "citing_authors": [
+   {
+    "id": "47146577",
+    "name": "Ryuichi Yamamoto"
+   },
+   {
+    "id": "1389975830",
+    "name": "Yuma Shirahata"
+   },
+   {
+    "id": "2151858194",
+    "name": "Masaya Kawamura"
+   },
+   {
+    "id": "2940047",
+    "name": "Kentaro Tachibana"
+   }
+  ],
+  "contexts": [
+   "In practice, F 0 is converted to continuous log-F 0 and voiced/unvoiced flags (V/UV) [20]."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2409.17452",
+  "arxiv_id": "2409.17452",
+  "fetch_url": "https://arxiv.org/pdf/2409.17452",
+  "status": "checked",
+  "match": "author_only",
+  "page": 5,
+  "section": "",
+  "quote": "Yu and S.",
+  "window": "Yu and S.",
+  "text_file": "fulltext/5f19a9d01eefe9e721d3d28467415e49b839e8e3.txt",
+  "sentence": "Yu and S.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "no_marker",
+  "bib_detail": ""
+ },
+ {
+  "work": "W8",
+  "work_title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+  "work_doi": "10.1109/tasl.2010.2076805",
+  "citing_paper_id": "0bde0e179200097e9c7863a0fb3ea3cb49090fcd",
+  "citing_doi": "10.1109/icassp48485.2024.10448173",
+  "citing_title": "PromptTTS++: Controlling Speaker Identity in Prompt-Based Text-To-Speech Using Natural Language Descriptions",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "2336951807",
+    "name": "Reo Shimizu"
+   },
+   {
+    "id": "47146577",
+    "name": "Ryuichi Yamamoto"
+   },
+   {
+    "id": "2151858194",
+    "name": "Masaya Kawamura"
+   },
+   {
+    "id": "1389975830",
+    "name": "Yuma Shirahata"
+   },
+   {
+    "id": "1701762",
+    "name": "Hironori Doi"
+   },
+   {
+    "id": "2212530",
+    "name": "Tatsuya Komatsu"
+   },
+   {
+    "id": "2940047",
+    "name": "Kentaro Tachibana"
+   }
+  ],
+  "contexts": [
+   "We used WORLD [26] to compute continuous log-F 0 and V/UV [27]."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2309.08140",
+  "arxiv_id": "2309.08140",
+  "fetch_url": "https://arxiv.org/pdf/2309.08140",
+  "status": "checked",
+  "match": "partial",
+  "page": 3,
+  "section": "56 English speakers",
+  "quote": "We used WORLD [26] to compute continuous log-F0 and V/UV [27].",
+  "window": "We used WORLD [26] to compute continuous log-F0 and V/UV [27].",
+  "text_file": "fulltext/0bde0e179200097e9c7863a0fb3ea3cb49090fcd.txt",
+  "sentence": "We used WORLD [26] to compute continuous log-F0 and V/UV [27].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[27] [27] K. Yu and S. Young, “Continuous F0 modeling for HMM based statistical parametric speech synthesis,” IEEE Trans. on Audio, Speech, and Lang. Process., vol. "
+ },
+ {
+  "work": "W8",
+  "work_title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+  "work_doi": "10.1109/tasl.2010.2076805",
+  "citing_paper_id": "0d8ed5fc490f06f69e6059e6b8059bece83319d1",
+  "citing_doi": "10.1109/icassp49357.2023.10096239",
+  "citing_title": "NNSVS: A Neural Network-Based Singing Voice Synthesis Toolkit",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "47146577",
+    "name": "Ryuichi Yamamoto"
+   },
+   {
+    "id": "2101807814",
+    "name": "Reo Yoneyama"
+   },
+   {
+    "id": "1726559",
+    "name": "T. Toda"
+   }
+  ],
+  "contexts": [
+   "Furthermore, F0 is converted into a continuous log-scale F0 (log-F0) [28] and voiced/unvoiced flags (VUVs) for the ease of modeling."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2210.15987",
+  "arxiv_id": "2210.15987",
+  "fetch_url": "https://arxiv.org/pdf/2210.15987",
+  "status": "checked",
+  "match": "exact",
+  "page": 2,
+  "section": "23 Frame-level score features Time-lag model Post-process Note-l",
+  "quote": "Furthermore, F0 is converted into a continuous log-scale F0 (log-F0) [28] and voiced/unvoiced flags (VUVs) for the ease of modeling.",
+  "window": "Furthermore, F0 is converted into a continuous log-scale F0 (log-F0) [28] and voiced/unvoiced flags (VUVs) for the ease of modeling.",
+  "text_file": "fulltext/0d8ed5fc490f06f69e6059e6b8059bece83319d1.txt",
+  "sentence": "Furthermore, F0 is converted into a continuous log-scale F0 (log-F0) [28] and voiced/unvoiced flags (VUVs) for the ease of modeling.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[28] [28] K. Yu and S. Young, “Continuous F0 modeling for HMM based statistical parametric speech synthesis,” IEEE Trans. on Audio, Speech, and Lang. Process., vol. "
+ },
+ {
+  "work": "W8",
+  "work_title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+  "work_doi": "10.1109/tasl.2010.2076805",
+  "citing_paper_id": "93e461a6d325c6976c6658e5bc452848934f8404",
+  "citing_doi": "10.1109/icassp49357.2023.10096480",
+  "citing_title": "Period VITS: Variational Inference with Explicit Pitch Modeling for End-To-End Emotional Speech Synthesis",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "1389975830",
+    "name": "Yuma Shirahata"
+   },
+   {
+    "id": "47146577",
+    "name": "Ryuichi Yamamoto"
+   },
+   {
+    "id": "37826449",
+    "name": "Eunwoo Song"
+   },
+   {
+    "id": "2098866402",
+    "name": "Ryo Terashima"
+   },
+   {
+    "id": "2125028067",
+    "name": "Jae-Min Kim"
+   },
+   {
+    "id": "2940047",
+    "name": "Kentaro Tachibana"
+   }
+  ],
+  "contexts": [
+   "We also extracted continuous log F0 and voicing flags using the improved time-frequency trajectory excitation vocoder [23, 24]."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2210.15964",
+  "arxiv_id": "2210.15964",
+  "fetch_url": "https://arxiv.org/pdf/2210.15964",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "",
+  "quote": "We also extracted continuous log F0 and voicing flags using the improved time-frequency trajectory excitation vocoder [23, 24].",
+  "window": "We also extracted continuous log F0 and voicing flags using the improved time-frequency trajectory excitation vocoder [23, 24].",
+  "text_file": "fulltext/93e461a6d325c6976c6658e5bc452848934f8404.txt",
+  "sentence": "We also extracted continuous log F0 and voicing flags using the improved time-frequency trajectory excitation vocoder [23, 24].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[23] [23] K. Yu and S. Young, “Continuous F0 modeling for HMM based statistical parametric speech synthesis,” IEEE Trans. on Audio, Speech, and Lang. Process., vol. "
+ },
+ {
+  "work": "W8",
+  "work_title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+  "work_doi": "10.1109/tasl.2010.2076805",
+  "citing_paper_id": "3c65ebf62fb64265bf917824fde6443a0efadbd3",
+  "citing_doi": "10.1109/icassp.2015.7178904",
+  "citing_title": "A multi-level representation of f0 using the continuous wavelet transform and the Discrete Cosine Transform",
+  "citing_year": 2015,
+  "citing_authors": [
+   {
+    "id": "38569871",
+    "name": "M. Ribeiro"
+   },
+   {
+    "id": "144318214",
+    "name": "R. Clark"
+   }
+  ],
+  "contexts": [
+   "This representation decomposes the f0 signal using the CWT and compactly represents each wavelet scale at a linguistically-motivated level using the DCT.\nResults show that for an expressive audiobook dataset, this representation performs better than traditional short-term approaches such as the MSD-HMM or the CF-HMM.",
+   "Therefore, even though prosody is thought to be suprasegmental, the acoustic properties through which it is manifested are influenced both at a supra-segmental level, with long-term dependencies, and at a segmental-level, with shortterm dependencies\nHowever, standard techniques in statistical parametric speech synthesis are still focused on short-term approaches, such as Multi-Space Distribution HMMs (MSD-HMM) [7] or Continuous F0 HMMs (CF-HMM) [8].",
+   "However, standard techniques in statistical parametric speech synthesis are still focused on short-term approaches, such as Multi-Space Distribution HMMs (MSD-HMM) [7] or Continuous F0 HMMs (CF-HMM) [8].",
+   "CF-HMM Continuous-F0 HMM using the interpolated f0 signal. f0 is modeled in a single data stream with joint dynamic features."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://www.pure.ed.ac.uk/ws/files/57836585/ribeiro_and_clark_icassp15.pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.pure.ed.ac.uk/ws/files/57836585/ribeiro_and_clark_icassp15.pdf",
+  "status": "checked",
+  "match": "exact",
+  "page": 2,
+  "section": "0 USING THE CONTINUOUS WAVELET TRANSFORM AND THE DISCRETE COSIN",
+  "quote": "Therefore, even though prosody is thought to be suprasegmental, the acoustic properties through which it is manifested are influenced both at a supra-segmental level, with long-term dependencies, and at a segmental-level, with shortterm dependencies However, standard techniques in statistical parametric speech synthesis are still focused on short-term approaches, such as Multi-Space Distribution H",
+  "window": "Therefore, even though prosody is thought to be suprasegmental, the acoustic properties through which it is manifested are influenced both at a supra-segmental level, with long-term dependencies, and at a segmental-level, with shortterm dependencies However, standard techniques in statistical parametric speech synthesis are still focused on short-term approaches, such as Multi-Space Distribution HMMs (MSD-HMM) [7] or Continuous F0 HMMs (CF-HMM) [8].",
+  "text_file": "fulltext/3c65ebf62fb64265bf917824fde6443a0efadbd3.txt",
+  "sentence": "Therefore, even though prosody is thought to be suprasegmental, the acoustic properties through which it is manifested are influenced both at a supra-segmental level, with long-term dependencies, and at a segmental-level, with shortterm dependencies However, standard techniques in statistical parametric speech synthesis are still focused on short-term approaches, such as Multi-Space Distribution HMMs (MSD-HMM) [7] or Continuous F0 HMMs (CF-HMM) [8].",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[8] [8] Kai Yu and Steve Young, “Continuous f0 modeling for hmm based statistical parametric speech synthesis,” Audio, Speech, and Language Processing, IEEE Transac"
+ },
+ {
+  "work": "W8",
+  "work_title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+  "work_doi": "10.1109/tasl.2010.2076805",
+  "citing_paper_id": "38c2d28c69f301a60bfc0ec5b98107c69853c929",
+  "citing_doi": "10.1109/icassp49357.2023.10095298",
+  "citing_title": "Source-Filter HiFi-GAN: Fast and Pitch Controllable High-Fidelity Neural Vocoder",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "2101807814",
+    "name": "Reo Yoneyama"
+   },
+   {
+    "id": "72500919",
+    "name": "Yi-Chiao Wu"
+   },
+   {
+    "id": "1726559",
+    "name": "T. Toda"
+   }
+  ],
+  "contexts": [
+   "Specifically, we used one-dimensional continuous F0 (cF0) [30], one-dimensional voiced/unvoiced binary flags"
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://arxiv.org/pdf/2210.15533",
+  "arxiv_id": "2210.15533",
+  "fetch_url": "https://arxiv.org/pdf/2210.15533",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "",
+  "quote": "Specifically, we used one-dimensional continuous F0 (cF0) [30], one-dimensional voiced/unvoiced binary flags 1https://chomeyama.github.io/SiFiGAN-Demo (v/uv), 40-dimensional mel-generalized cepstral coefficients (mgc), and three-dimensional band aperiodicity (bap).",
+  "window": "Specifically, we used one-dimensional continuous F0 (cF0) [30], one-dimensional voiced/unvoiced binary flags 1https://chomeyama.github.io/SiFiGAN-Demo (v/uv), 40-dimensional mel-generalized cepstral coefficients (mgc), and three-dimensional band aperiodicity (bap).",
+  "text_file": "fulltext/38c2d28c69f301a60bfc0ec5b98107c69853c929.txt",
+  "sentence": "Specifically, we used one-dimensional continuous F0 (cF0) [30], one-dimensional voiced/unvoiced binary flags 1https://chomeyama.github.io/SiFiGAN-Demo (v/uv), 40-dimensional mel-generalized cepstral coefficients (mgc), and three-dimensional band aperiodicity (bap).",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "match",
+  "bib_detail": "[30] [30] K. Yu and S. Young, “Continuous F0 modeling for HMM based statistical parametric speech synthesis,” IEEE Trans. on Audio, Speech, and Lang. Process., vol. "
+ },
+ {
+  "work": "W3",
+  "work_title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+  "work_doi": "10.18653/v1/2021.acl-long.198",
+  "citing_paper_id": "83738266f31548f95705be101e340215ccab6f5d",
+  "citing_doi": "10.4108/eetsis.10499",
+  "citing_title": "KADP-SQL: Knowledge-Augmented Generation and Dual-Path Validation in Text-to-SQL",
+  "citing_year": 2026,
+  "citing_authors": [
+   {
+    "id": "2384329505",
+    "name": "Jun Peng"
+   },
+   {
+    "id": "2313592108",
+    "name": "Jinguo You"
+   },
+   {
+    "id": "2313595090",
+    "name": "Xiang Li"
+   },
+   {
+    "id": "8847780",
+    "name": "Jiaman Ding"
+   },
+   {
+    "id": "50493144",
+    "name": "Lian-Yin Jia"
+   }
+  ],
+  "contexts": [
+   "SchemaGraphSQL [37] and LGESQL [38] store schemas in a graph database and retrieve relevant sub-schemas from it."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://publications.eai.eu/index.php/sis/article/download/10499/3888",
+  "arxiv_id": null,
+  "fetch_url": "https://publications.eai.eu/index.php/sis/article/download/10499/3888",
+  "status": "checked",
+  "match": "exact",
+  "page": 3,
+  "section": "2 EAI Endorsed Transactions on Scalable Information Systems",
+  "quote": "SchemaGraphSQL [37] and LGESQL [38] store schemas in a graph database and retrieve relevant sub-schemas from it.",
+  "window": "SchemaGraphSQL [37] and LGESQL [38] store schemas in a graph database and retrieve relevant sub-schemas from it.",
+  "text_file": "fulltext/83738266f31548f95705be101e340215ccab6f5d.txt",
+  "sentence": "SchemaGraphSQL [37] and LGESQL [38] store schemas in a graph database and retrieve relevant sub-schemas from it.",
+  "has_marker": true,
+  "refined": "ok",
+  "bib_check": "mismatch",
+  "bib_detail": "句中出现 ['37', '38']，但对应条目均非被引论文"
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "b0fa6e1b7d223d169ac6f2f1a8ab9d6573bf6d10",
+  "citing_doi": "10.1038/s41467-022-33760-5",
+  "citing_title": "A predictive computational platform for optimizing the design of bioartificial pancreas devices",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "144424308",
+    "name": "A. U. Ernst"
+   },
+   {
+    "id": "2127116165",
+    "name": "Long-Hai Wang"
+   },
+   {
+    "id": "35722770",
+    "name": "S. Worland"
+   },
+   {
+    "id": "1432807908",
+    "name": "B. Marfil-Garza"
+   },
+   {
+    "id": "2108250627",
+    "name": "Xi Wang"
+   },
+   {
+    "id": "1950362603",
+    "name": "Wanjun Liu"
+   },
+   {
+    "id": "11649192",
+    "name": "Alan Chiu"
+   },
+   {
+    "id": "145677286",
+    "name": "T. Kin"
+   },
+   {
+    "id": "1401374021",
+    "name": "D. O'Gorman"
+   },
+   {
+    "id": "29799067",
+    "name": "S. Steinschneider"
+   },
+   {
+    "id": "48024466",
+    "name": "A. Datta"
+   },
+   {
+    "id": "6176360",
+    "name": "K. Papas"
+   },
+   {
+    "id": "2480029186",
+    "name": "A. M. James Shapiro"
+   },
+   {
+    "id": "3219477",
+    "name": "Ming-Lin Ma"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://www.nature.com/articles/s41467-022-33760-5.pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.nature.com/articles/s41467-022-33760-5.pdf",
+  "status": "checked_no_match",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": "fulltext/b0fa6e1b7d223d169ac6f2f1a8ab9d6573bf6d10.txt",
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W1",
+  "work_title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+  "work_doi": "10.1016/j.csl.2009.04.001",
+  "citing_paper_id": "a8dd4219745c5f3b840bb09ab882a574823161bb",
+  "citing_doi": "10.1111/cogs.12290",
+  "citing_title": "Faster Teaching via POMDP Planning",
+  "citing_year": 2016,
+  "citing_authors": [
+   {
+    "id": "1875900",
+    "name": "Anna N. Rafferty"
+   },
+   {
+    "id": "2563117",
+    "name": "Emma Brunskill"
+   },
+   {
+    "id": "1799860",
+    "name": "T. Griffiths"
+   },
+   {
+    "id": "3210220",
+    "name": "Patrick Shafto"
+   }
+  ],
+  "contexts": [
+   "…including robotics (e.g., Kurniawati, Hsu, & Lee, 2008; Pineau, Montemerlo, Pollack, Roy, & Thrun, 2003), healthcare (e.g., Hoey, Poupart, Boutilier, & Mihailidis, 2005; Hu, Lovejoy, & Shafer, 1996), and dialogue systems (e.g., Atrash & Pineau, 2006; Roy, Pineau, & Thrun, 2000; Young et al., 2010)."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cogs.12290",
+  "arxiv_id": null,
+  "fetch_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cogs.12290",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "689ec1fd3c93ad938610182360e292c833f757ec",
+  "citing_doi": "10.1109/taslp.2023.3260711",
+  "citing_title": "Attentive Training: A New Training Framework for Speech Enhancement",
+  "citing_year": 2023,
+  "citing_authors": [
+   {
+    "id": "144707709",
+    "name": "Ashutosh Pandey"
+   },
+   {
+    "id": "38053687",
+    "name": "D. Wang"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602021/pdf/nihms-1890721.pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602021/pdf/nihms-1890721.pdf",
+  "status": "download_failed",
+  "error": "not_pdf(1817B)",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W4",
+  "work_title": "Deep feature for text-dependent speaker verification",
+  "work_doi": "10.1016/j.specom.2015.07.003",
+  "citing_paper_id": "05a00150a06d043bbccf245d3e42f441702117f2",
+  "citing_doi": "10.1109/taslp.2016.2598308",
+  "citing_title": "Neural Network Based Multi-Factor Aware Joint Training for Robust Speech Recognition",
+  "citing_year": 2016,
+  "citing_authors": [
+   {
+    "id": "2480051",
+    "name": "Y. Qian"
+   },
+   {
+    "id": "144359290",
+    "name": "Tian Tan"
+   },
+   {
+    "id": "144580027",
+    "name": "Dong Yu"
+   }
+  ],
+  "contexts": [
+   "Our work is inspired by the previous works which have used DNNs to extract speaker representation and have achieved good performance on both speaker [29], [30] and speech recognition [31]–[34]."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": false,
+  "oa_pdf": "https://doi.org/10.1109/taslp.2016.2598308",
+  "arxiv_id": null,
+  "fetch_url": "https://doi.org/10.1109/taslp.2016.2598308",
+  "status": "download_failed",
+  "error": "not_pdf(0B)",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W4",
+  "work_title": "Deep feature for text-dependent speaker verification",
+  "work_doi": "10.1016/j.specom.2015.07.003",
+  "citing_paper_id": "e173c9eec69291439472a49e4822aa1ad4bfa7c1",
+  "citing_doi": "10.4018/ijcini.20210401.oa7",
+  "citing_title": "Hybrid PSO-ANFIS for Speaker Recognition",
+  "citing_year": 2021,
+  "citing_authors": [
+   {
+    "id": "71260105",
+    "name": "Samiya Silarbi"
+   },
+   {
+    "id": "2074877",
+    "name": "Redouane Tlemsani"
+   },
+   {
+    "id": "72406630",
+    "name": "Abderrahmane Bendahmane"
+   }
+  ],
+  "contexts": [
+   "They achieved using mobile channel recording, at around 97.8% recognition rate with an EER equal to 1.98%. various types of deep features for text-dependent speaker verification are presented (Liu, Qian, Chen, Fu, Zhang & Yu, 2015)."
+  ],
+  "intents": [],
+  "is_influential": true,
+  "oa_pdf": "https://doi.org/10.4018/ijcini.20210401.oa7",
+  "arxiv_id": null,
+  "fetch_url": "https://doi.org/10.4018/ijcini.20210401.oa7",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "29c28f0d2f93ce124049654bd5d6ec6e842fc9b7",
+  "citing_doi": "10.3390/s26030998",
+  "citing_title": "Multi-Target Tracking with Collaborative Roadside Units Under Foggy Conditions",
+  "citing_year": 2026,
+  "citing_authors": [
+   {
+    "id": "47177655",
+    "name": "Tao Shi"
+   },
+   {
+    "id": "153315957",
+    "name": "Xuan Wang"
+   },
+   {
+    "id": "2259183284",
+    "name": "Wei Jiang"
+   },
+   {
+    "id": "2409706588",
+    "name": "Xiansheng Huang"
+   },
+   {
+    "id": "2062111",
+    "name": "Ming Cen"
+   },
+   {
+    "id": "2409874352",
+    "name": "S. Cao"
+   },
+   {
+    "id": "2338970086",
+    "name": "Hao Zhou"
+   }
+  ],
+  "contexts": [
+   "Probabilistic methods include Nearest Neighbor (NN) [22], Probabilistic Data Association (PDA) [23], and JPDA [24], with the latter suffering from combinatorial complexity."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://www.mdpi.com/1424-8220/26/3/998/pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/1424-8220/26/3/998/pdf",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "7077abd270d84944570be80e5bc319d11745a5b9",
+  "citing_doi": "10.3390/bioengineering12030310",
+  "citing_title": "CBR-Net: A Multisensory Emotional Electroencephalography (EEG)-Based Personal Identification Model with Olfactory-Enhanced Video Stimulation",
+  "citing_year": 2025,
+  "citing_authors": [
+   {
+    "id": "2048019664",
+    "name": "Rui Ouyang"
+   },
+   {
+    "id": "2280506023",
+    "name": "Minchao Wu"
+   },
+   {
+    "id": "2320736607",
+    "name": "Zhao Lv"
+   },
+   {
+    "id": "2154713229",
+    "name": "Xiao-Pei Wu"
+   }
+  ],
+  "contexts": [
+   "For classification, commonly used machine learning methods include k-nearest neighbors (KNN) [16], linear discriminant analysis (LDA) [17], and support vector machines (SVM), etc."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://doi.org/10.3390/bioengineering12030310",
+  "arxiv_id": null,
+  "fetch_url": "https://doi.org/10.3390/bioengineering12030310",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "e1c20cf11395b1d50cb37c6fdd346e4592ed1860",
+  "citing_doi": "10.1016/j.autcon.2025.106509",
+  "citing_title": "From comparison to integration: A workflow evaluation of 3D Gaussian splatting and LiDAR point cloud for modern architectural heritage",
+  "citing_year": 2025,
+  "citing_authors": [
+   {
+    "id": "2348355482",
+    "name": "Ying-Wen Yu"
+   },
+   {
+    "id": "2212203",
+    "name": "E. Verbree"
+   },
+   {
+    "id": "2249219617",
+    "name": "P. V. van Oosterom"
+   },
+   {
+    "id": "72359744",
+    "name": "U. Pottgiesser"
+   },
+   {
+    "id": "2380575119",
+    "name": "Yu-Yang Peng"
+   },
+   {
+    "id": "51198615",
+    "name": "Florent Poux"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://doi.org/10.1016/j.autcon.2025.106509",
+  "arxiv_id": null,
+  "fetch_url": "https://doi.org/10.1016/j.autcon.2025.106509",
+  "status": "download_failed",
+  "error": "not_pdf(2750B)",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "21175f33da102d421917242e7d2a28ce7fe6ac56",
+  "citing_doi": "10.1162/tacl_a_00399",
+  "citing_title": "Soloist: Building Task Bots at Scale with Transfer Learning and Machine Teaching",
+  "citing_year": 2021,
+  "citing_authors": [
+   {
+    "id": "1780690",
+    "name": "Baolin Peng"
+   },
+   {
+    "id": "2109737569",
+    "name": "Chun-Yuan Li"
+   },
+   {
+    "id": "2887412",
+    "name": "Jin-Chao Li"
+   },
+   {
+    "id": "2829958",
+    "name": "Shahin Shayandeh"
+   },
+   {
+    "id": "145417002",
+    "name": "Lars Liden"
+   },
+   {
+    "id": "48441311",
+    "name": "Jian-Feng Gao"
+   }
+  ],
+  "contexts": [
+   "Following the evaluation protocol in the DSTC8 track 1 challenge (Kim et al., 2019 (Zhong et al., 2018) 35.57 – GCE (Nouri and Hosseini-Asl, 2018) 36.27 – FJST (Eric et al., 2020) 40.20 38.00 HyST (Goel et al., 2019) 44.24 – SUMBT (Lee et al., 2019a) 46.65 – TOD-BERT (Wu et al., 2020a) – 48.00 Neural Reading (Gao et al., 2019b) 41.10 – TRADE (Wu et al., 2019a) 48.62 45.60 COMER (Ren et al., 2019) 48.79 – NADST (Le et al., 2020) 50.52 49.04 DSTQA (Zhou and Small, 2019) 51.44 51.17 SOM-DST (Kim et al., 2020) 51.38 52.57 DST-Picklist (Zhang et al., 2020a) 53.30 – MinTL (Lin et al., 2020) 52.10 53.62 SST (Chen et al., 2020) 51.17 55.23 Tripy (Heck et al., 2020 to converse with S OLOIST to achieve the goal and judge the overall dialog experience at the end of a session using four metrics.",
+   "…Small, 2019) 51.44 51.17 SOM-DST (Kim et al., 2020) 51.38 52.57 DST-Picklist (Zhang et al., 2020a) 53.30 – MinTL (Lin et al., 2020) 52.10 53.62 SST (Chen et al., 2020) 51.17 55.23 Tripy (Heck et al., 2020 to converse with S OLOIST to achieve the goal and judge the overall dialog experience at the…"
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://doi.org/10.1162/tacl_a_00399",
+  "arxiv_id": null,
+  "fetch_url": "https://doi.org/10.1162/tacl_a_00399",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "3cd6d11ae5d685964efb43685a93c0b16f151e8c",
+  "citing_doi": "10.1162/tacl_a_00384",
+  "citing_title": "Dialogue State Tracking with Incremental Reasoning",
+  "citing_year": 2021,
+  "citing_authors": [
+   {
+    "id": "2053831159",
+    "name": "Li-Zi Liao"
+   },
+   {
+    "id": "2106218324",
+    "name": "L. Long"
+   },
+   {
+    "id": "2109267019",
+    "name": "Yun-Shan Ma"
+   },
+   {
+    "id": "39165620",
+    "name": "Wenqiang Lei"
+   },
+   {
+    "id": "143779329",
+    "name": "Tat-seng Chua"
+   }
+  ],
+  "contexts": [
+   "SST (Chen et al., 2020): It leverages a graph attention matching network to fuse information from utterances and schema graphs.",
+   "Based on results in Table 1, the methods such as DST-Picklist and SST perform better than our method.",
+   "Generally speaking, such methods take the previous turn’s belief state and the current turn utterances as input to generate new dialogue state (Chao and Lane, 2019; Kim et al., 2020; Chen et al., 2020).",
+   "According to the comparisons of baselines, the superior performance of SST, SOM and ReDSTs validate this design."
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00384/1923739/tacl_a_00384.pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00384/1923739/tacl_a_00384.pdf",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "1e26f13c0ed5ba89bad2ea63c5b687a0f2869143",
+  "citing_doi": "10.1109/tcds.2021.3086565",
+  "citing_title": "Dialogue Management in Conversational Systems: A Review of Approaches, Challenges, and Opportunities",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "3452537",
+    "name": "Hayet Brabra"
+   },
+   {
+    "id": "144791489",
+    "name": "Marcos Báez"
+   },
+   {
+    "id": "1734279",
+    "name": "B. Benatallah"
+   },
+   {
+    "id": "1762930",
+    "name": "Walid Gaaloul"
+   },
+   {
+    "id": "1737698626",
+    "name": "Sara Bouguelia"
+   },
+   {
+    "id": "27333372",
+    "name": "Shayan Zamanirad"
+   }
+  ],
+  "contexts": [
+   "The above DST approaches can fall into two categories: Pre-deﬁned ontology-based [39], [40], [41], [42], [43], [44], [45], [46], [47], [48], [49], [52] and Open-vocabulary candidate-generation [50], [54], [53], [51].",
+   "More recent DL models [52], [53] adopted graph neural networks with attention mechanisms to incorporate slot relations (e.g., similarity, co-occurrence) in DST, as a solution to alleviate the data sparsity problem.",
+   "In [52], the authors introduced graph attention matching networks that encode the slot relation graph and user/system utterances, and output slot representation vectors."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://hal.science/hal-03626466",
+  "arxiv_id": null,
+  "fetch_url": "https://hal.science/hal-03626466",
+  "status": "download_failed",
+  "error": "not_pdf(12550B)",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "4e44b808b9aee458cd0ad94f987563dd76b6271a",
+  "citing_doi": "10.1109/ictai66417.2025.00172",
+  "citing_title": "Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing",
+  "citing_year": 2025,
+  "citing_authors": [
+   {
+    "id": "2399056991",
+    "name": "Mohcine Manssouri"
+   },
+   {
+    "id": "1737698626",
+    "name": "Sara Bouguelia"
+   },
+   {
+    "id": "2946314",
+    "name": "M. Bentaha"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://hal.science/hal-05565676v1/document",
+  "arxiv_id": null,
+  "fetch_url": "https://hal.science/hal-05565676v1/document",
+  "status": "download_failed",
+  "error": "not_pdf(12551B)",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "3631e72dea2d0caed86ffa14770863187b5c879e",
+  "citing_doi": "10.3390/app121910154",
+  "citing_title": "Global–Local Self-Attention Based Transformer for Speaker Verification",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "2187480332",
+    "name": "Fei Xie"
+   },
+   {
+    "id": "2181885373",
+    "name": "Dalong Zhang"
+   },
+   {
+    "id": "7531470",
+    "name": "Cheng-Ming Liu"
+   }
+  ],
+  "contexts": [
+   "All models were trained with AAM-softmax [31,32], with a margin of 0.2 and softmax prescaling of 30."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://www.mdpi.com/2076-3417/12/19/10154/pdf?version=1665381484",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/2076-3417/12/19/10154/pdf?version=1665381484",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W8",
+  "work_title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+  "work_doi": "10.1109/tasl.2010.2076805",
+  "citing_paper_id": "2d813eddfed4da1596432c428b6629bc0d3b000a",
+  "citing_doi": "10.1007/978-3-030-16841-4_20",
+  "citing_title": "\\(F_{0}\\) Modeling Using DNN for Arabic Parametric Speech Synthesis",
+  "citing_year": 2019,
+  "citing_authors": [
+   {
+    "id": "71562223",
+    "name": "Imene Zangar"
+   },
+   {
+    "id": "3462274",
+    "name": "Z. Mnasri"
+   },
+   {
+    "id": "2727709",
+    "name": "Vincent Colotte"
+   },
+   {
+    "id": "1735696",
+    "name": "D. Jouvet"
+   }
+  ],
+  "contexts": [
+   "Actually FFE is the percentage of frames for which an error is made, either according to the V DE or GPE criteria: The objective evaluation consists in comparing the performance of DNN modeling to state-of-art models, i.e. HMM model as used in HTS [7], DNN model as used in MERLIN [6] (cf. Table 3).",
+   "In Table 3, the results show that using Dense-LSTM and Dense-BLSTM to model respectively F 0 and voicing decision label, leads to better performance compared to state of the art models, i.e. HMM model as used in HTS [7], DNN model as used in [6].",
+   "In this work, F0 was first interpolated in the unvoiced regions to provide continuous F0 values as set by [16]; then log(F0)",
+   "Results show that in comparison to the baseline HMM model, used in HTS [16], the accuracy of voicing decision label prediction is nearly the same, whereas F0 prediction RMSE was lower for all DNN architectures, but without a significant difference between the different architectures, all varying between 15 to 16 Hz.",
+   "In a second approach, DNN were used to predict raw prosodic parameters, that were injected to HTS models.",
+   "This phenomenon has been related in subjective tests of HTS vs. unit selection synthesis, where the latter technique was preferred [15], though it is older.",
+   "Results show that in comparison to the baseline HMM model, used in HTS [16], the accuracy of voicing decision label prediction is nearly the same, whereas F 0 prediction RMSE was lower for all DNN architectures, but without a signiﬁcant diﬀerence between the diﬀerent architectures, all varying between 15 to 16 Hz.",
+   "It should be emphasized that the acoustic parameters are generated from HTS or MERLIN using the original duration to compare the original and predicted vector F 0 .",
+   "This model relies on the same set of features as HTS.",
+   "In addition to the standard HTS model input features set [24], classically used for parametric speech synthesis, two Arabic speciﬁc features, namely vowel quantity and gemination were added.",
+   "It should be noted that in all these architectures, the standard features set of HTS system [24] was used.",
+   "In HTS system, the prosodic parameters, including duration and F 0 were originally modeled using HMM.",
+   "Parametric speech synthesis was originally designed using HMM models in HTS (HMM-based text-to-speech synthesis) system [7], including many updates regarding the use of multi space probability distributions (MSD) [12], and the hidden semi-markov models [13]."
+  ],
+  "intents": [],
+  "is_influential": true,
+  "oa_pdf": "https://hal.inria.fr/hal-02177496/file/conference_INNSBDDL2019.pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://hal.inria.fr/hal-02177496/file/conference_INNSBDDL2019.pdf",
+  "status": "download_failed",
+  "error": "not_pdf(12551B)",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "965e9744f624228b2a4c0668e59b3c7ae4eaaa73",
+  "citing_doi": "10.1016/j.knosys.2024.112754",
+  "citing_title": "Multi-domain dialogue state tracking via dual dynamic graph with hierarchical slot selector",
+  "citing_year": 2024,
+  "citing_authors": [
+   {
+    "id": "2087062447",
+    "name": "Y. Gong"
+   },
+   {
+    "id": "2109538073",
+    "name": "Hee-Min Kim"
+   },
+   {
+    "id": "2332712491",
+    "name": "Seokju Hwang"
+   },
+   {
+    "id": "2145183135",
+    "name": "Donghyun Kim"
+   },
+   {
+    "id": "2145186158",
+    "name": "Kyong-Ho Lee"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://doi.org/10.2139/ssrn.4822921",
+  "arxiv_id": null,
+  "fetch_url": "https://doi.org/10.2139/ssrn.4822921",
+  "status": "download_failed",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "f6061cea6f39e32a4913375713e151d66c8f8ea1",
+  "citing_doi": "10.3390/a19010037",
+  "citing_title": "A Survey of Six Classical Classifiers, Including Algorithms, Methodological Characteristics, Foundational Variants, and Recent Advances",
+  "citing_year": 2026,
+  "citing_authors": [
+   {
+    "id": "2397375219",
+    "name": "A. Alshammari"
+   },
+   {
+    "id": "2352525756",
+    "name": "G. Bencsik"
+   },
+   {
+    "id": "2402765703",
+    "name": "A. Ali"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W8",
+  "work_title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+  "work_doi": "10.1109/tasl.2010.2076805",
+  "citing_paper_id": "80f9373647b89c29ab1a466f012f62e7516ac263",
+  "citing_doi": "10.23919/eusipco.2017.8081485",
+  "citing_title": "Pitch prediction from Mel-generalized cepstrum — a computationally efficient pitch modeling approach for speech synthesis",
+  "citing_year": 2017,
+  "citing_authors": [
+   {
+    "id": "2491379407",
+    "name": "M. V. Achuth Rao"
+   },
+   {
+    "id": "1754043",
+    "name": "P. Ghosh"
+   }
+  ],
+  "contexts": [
+   "MGC F0-model in contrast to the HTS F0-model [18] is shown in Table II.",
+   "utterances are selected randomly as the training set and 132 utterances are used for testing [18].",
+   "In the MOS test, after listening to each test sample, the listeners were asked to assign the sample with a naturalness score in a five-point scale – 1-bad, 2-poor, 3-fair, 4-good, 5-excellent [18]."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://zenodo.org/record/1159656",
+  "arxiv_id": null,
+  "fetch_url": "https://zenodo.org/record/1159656",
+  "status": "download_failed",
+  "error": "not_pdf(64100B)",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "983dbd7f8eaad9ef02ee3053bfc9b3c59333dfe9",
+  "citing_doi": "10.3390/app14031064",
+  "citing_title": "A Simple Unsupervised Knowledge-Free Domain Adaptation for Speaker Recognition",
+  "citing_year": 2024,
+  "citing_authors": [
+   {
+    "id": "2204751038",
+    "name": "Wan Lin"
+   },
+   {
+    "id": "2111916558",
+    "name": "Lan-Tian Li"
+   },
+   {
+    "id": "2257134424",
+    "name": "Dong Wang"
+   }
+  ],
+  "contexts": [
+   "The additive angular margin softmax (AAM-Softmax) [51] was employed to discriminate speakers, with a margin value of 0.2 and a scale factor of 30."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://www.mdpi.com/2076-3417/14/3/1064/pdf?version=1706270407",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/2076-3417/14/3/1064/pdf?version=1706270407",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W4",
+  "work_title": "Deep feature for text-dependent speaker verification",
+  "work_doi": "10.1016/j.specom.2015.07.003",
+  "citing_paper_id": "c43b065a8d5b6bd152c05ddac64b8d08ca2bc988",
+  "citing_doi": "10.3390/s20236784",
+  "citing_title": "Bidirectional Attention for Text-Dependent Speaker Verification",
+  "citing_year": 2020,
+  "citing_authors": [
+   {
+    "id": "2087230428",
+    "name": "Xin Fang"
+   },
+   {
+    "id": "145596124",
+    "name": "Tian Gao"
+   },
+   {
+    "id": "2055449535",
+    "name": "Liang Zou"
+   },
+   {
+    "id": "1749989",
+    "name": "Zhenhua Ling"
+   }
+  ],
+  "contexts": [
+   "At the last stage, a probabilistic linear discriminant analysis (PLDA) or a simple cosine distance is usually employed to calculate the similarity between the representations of enrollment and evaluation utterances [10].",
+   "Liu et al. investigated four types of deep learning models for extracting deep features, which were further analyzed via an i-vector-based framework [10].",
+   "Deep neural networks (DNN) are employed to either extract frame-level speech features or replace the traditional GMM-UBM for partitioning the feature space [10].",
+   "Compared with the i-vector based on traditional spectral features (e.g., MFCC), the outputs from the hidden layer of various deep models, referred to as a d-vector, tend to provide better performance in TDSV [3,10,25]."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://www.mdpi.com/1424-8220/20/23/6784/pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/1424-8220/20/23/6784/pdf",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W3",
+  "work_title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+  "work_doi": "10.18653/v1/2021.acl-long.198",
+  "citing_paper_id": "aeaf7936aa6c16580244cb4f315b3387d0d6a7e2",
+  "citing_doi": "10.3390/electronics14193910",
+  "citing_title": "Nabil: A Text-to-SQL Model Based on Brain-Inspired Computing Techniques and Large Language Modeling",
+  "citing_year": 2025,
+  "citing_authors": [
+   {
+    "id": "2190851129",
+    "name": "Feng Zhou"
+   },
+   {
+    "id": "2122826267",
+    "name": "Shi-Jing Hu"
+   },
+   {
+    "id": "2314423014",
+    "name": "Xiao-Zheng Du"
+   },
+   {
+    "id": "2313601276",
+    "name": "Nan Li"
+   },
+   {
+    "id": "2144115902",
+    "name": "Tong-Ming Zhou"
+   },
+   {
+    "id": "2213333284",
+    "name": "Yanni Zhao"
+   },
+   {
+    "id": "2383616248",
+    "name": "Si-Tong Shang"
+   },
+   {
+    "id": "2056682000",
+    "name": "Xufeng Ling"
+   },
+   {
+    "id": "2330599804",
+    "name": "Huai-Zhong Zhu"
+   }
+  ],
+  "contexts": [
+   "Cao, R. et al. utilized the Spider dataset to enhance the accuracy of heterogeneous graph encoding in Text-to-SQL tasks [8], proposing a line graph enhanced Text-to-SQL (LGESQL) model and a graph pruning task that improves the discriminative ability of the encoder."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://www.mdpi.com/2079-9292/14/19/3910/pdf?version=1759246965",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/2079-9292/14/19/3910/pdf?version=1759246965",
+  "status": "download_failed",
+  "error": "RemoteDisconnected: Remote end closed connection without response",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ }
+]

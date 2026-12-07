@@ -1,0 +1,142 @@
+{
+ "W1|50219f7a8cb2bb008dc4d0396abdeda1d1ddd438": {
+  "role": "background",
+  "evidence": "the results of the use of AI for specialised translation or even fiction (He et al., 2024; ...)",
+  "reason": "仅在罗列相关文献以交代AI用于翻译的背景，未说明采用、扩展或评价该工作。"
+ },
+ "W1|da3976cb73c5f3ad8e88580307dca9c3563ee2a2": {
+  "role": "background",
+  "evidence": "23 67 generated translations (He et al., 2024; Hendy et al., 2023; Jiao et al., 2023; Peng et al., 2023; Vilar et al., 2023; Wang et al., 2023; Yamada, 2024).",
+  "reason": "该片段仅将包括被引论文在内的多项工作并列作为生成翻译的来源罗列，属于背景性引用，未体现采用、扩展、复用资源或对比评价。"
+ },
+ "W1|3a835cc957139f9caf0b9ec93b0d1889f4ac2857": {
+  "role": "background",
+  "evidence": "There is some research on task oriented conversations [2, 35, 44]",
+  "reason": "仅将引用文献作为任务型对话相关工作的背景罗列，未说明采用其方法或作基线。"
+ },
+ "W1|a6401e102c03a441992b3e45f7b63eec09d4b89d": {
+  "role": "background",
+  "evidence": "A statistical dialog system maintains a distribution over multiple hypotheses of the true dialog state",
+  "reason": "该片段仅作为背景介绍统计对话系统维护对话状态分布的一般性描述，未表明采用、扩展或对比该被引工作。"
+ },
+ "W1|bfd97428c5663c80323ad1d79f9037db71d7baf6": {
+  "role": "background",
+  "evidence": "somewhat more sophisticated systems maintain memory of the user’s goal, and attempt to generate responses over the course of several turns to satisfy the user’s goals (Young et al., 2010)",
+  "reason": "仅作为相关工作举例交代已有系统能力，未采用或评价其方法。"
+ },
+ "W1|12a3bb14471ea40463616c0b84072b05a8d6765d": {
+  "role": "background",
+  "evidence": "Dialog systems focus on helping people complete specific tasks in vertical domains (Young et al.",
+  "reason": "仅作为对话系统背景的文献罗列引用，未涉及方法采用、扩展或对比。"
+ },
+ "W1|5b172f1822d75c2da7e7a476c50028e3814594ab": {
+  "role": "background",
+  "evidence": "simulation-based learning has become the predominant form of learning dialogue strategies (Schatzmann et al., 2006; Young et al., 2010)",
+  "reason": "仅作为相关工作罗列引用，说明基于模拟的学习已成为主流，未采用或评价其方法。"
+ },
+ "W2|bb4c59fc93d5be6b3d85dfde9d08e3dab80db9b7": {
+  "role": "background",
+  "evidence": "largely attributed to the evolution of deep neural networks [1, 2]",
+  "reason": "该片段仅将引用论文作为深度神经网络发展的背景文献罗列，未涉及具体方法采用或评价。"
+ },
+ "W2|80bb30e65c36545f7dcaae8fa9f1e66e550d4731": {
+  "role": "background",
+  "evidence": "Related works combining CNNs and RNNs have been presented in ASR [38], SER [39], music classification [40]",
+  "reason": "该片段仅将引用论文作为CNN与RNN结合用于ASR的相关工作罗列，属背景交代，未采用其方法。"
+ },
+ "W2|77b86722001ce8bb1e751f54f53e7b875c7c3edc": {
+  "role": "background",
+  "evidence": "Past works have looked at making audio models robust against background noise [36, 43], room reverberations [25], and speaker identities [39].",
+  "reason": "该片段仅将包括被引论文在内的多项工作作为相关研究背景罗列，未说明采用、改进或对比。"
+ },
+ "W2|2b3ba859475bfa1d60cc053eb003a448fd7549fc": {
+  "role": "praise",
+  "evidence": "It can extract information even when the data are noisy (Qian et al.",
+  "reason": "片段仅正面评价该方法能在噪声数据中提取信息，未表明采用、扩展或对比。"
+ },
+ "W3|8638b0dc96397d6b74b7c26f06a51f8747899004": {
+  "role": "baseline",
+  "evidence": "The accuracy of LGESQL with word vectors Glove [13], LGESQL with PLM BERT [6], and LGESQL [3] with PLM ELECTRA [4] is 69.75%, 82.50%, and 83.37%, respectively.",
+  "reason": "仅报告LGESQL不同配置的准确率数值，用于对比，未采用其方法或资源。"
+ },
+ "W5|0362ed3f358232b0dcd2799e2c055064b6cf7556": {
+  "role": "method_adopt",
+  "evidence": "The layer is then optimized to perform speaker identification by minimizing the additive angular margin (AAM) softmax loss Ls [26].",
+  "reason": "引用者在自己系统中采用被引论文提出的AAM softmax损失来优化说话人识别层。"
+ },
+ "W5|06adb2ee52dc9f259e2ad974fb684a893e6a320c": {
+  "role": "method_adopt",
+  "evidence": "we first consider the widely used AAM softmax loss [54], [55]",
+  "reason": "引用者将AAM softmax损失作为其分类损失Lc直接采用，属于方法采用。"
+ },
+ "W5|c12799d7043f0d53f09e2a22d3146da2400cf616": {
+  "role": "method_adopt",
+  "evidence": "introduces this dynamical loss-gate threshold τ1 into the speaker classification loss function ArcMargin Softmax (AAM) [45]",
+  "reason": "引用者将[45]的AAM损失函数直接引入自己的DLG框架中使用。"
+ },
+ "W5|b8ed11d5819c30fef280f2b0947bff5bfc9e37a8": {
+  "role": "method_adopt",
+  "evidence": "The main objective is the additive angular margin softmax loss [36] accompanied by the codebook loss regularizer",
+  "reason": "引用者将[36]的加性角度间隔softmax损失作为其系统训练目标的一部分直接采用。"
+ },
+ "W6|5054e9051fcb6a04cb9127109e15fe5a6a4fcaf7": {
+  "role": "method_adopt",
+  "evidence": "kernel function can be introduced into the k nearest neighbor algorithm to improve the recognition eﬀect",
+  "reason": "引用者将核函数引入k近邻算法以提升识别效果，属于采用该工作的方法用于自身系统。"
+ },
+ "W4|5b005b40db43a3903b911c43fc7a9afc07f1d40d": {
+  "role": "background",
+  "evidence": "In [38], phonetically-related classification was considered as a parallel task to the speaker classification network.",
+  "reason": "仅客观转述被引论文的做法，属于相关工作背景交代，未表明采用、改进或对比。"
+ },
+ "W6|ade11aedb4a797744e66b1b7ce628f5acaef0513": {
+  "role": "background",
+  "evidence": "Yu et al [34] show that the kernel nearest neighbour in the RBF kernel space degenerates to conventional nearest neighbour.",
+  "reason": "仅陈述被引论文的一个理论观察，属于背景性引用，未采用、扩展或对比其方法。"
+ },
+ "W3|d54558526e7cf553d424447fee4217ae71ae9559": {
+  "role": "background",
+  "evidence": "To overcome these constraints, Wang et al.13 and Cao et al.14 used graph neural networks (GNNs) to represent database schemas as graphs",
+  "reason": "仅作为相关工作罗列，交代他人用GNN表示schema的背景，未表明采用或改进其方法。"
+ },
+ "W2|688a3cc1f20edd511ba956aabcbc931ebe19cd83": {
+  "role": "background",
+  "evidence": "have been used in areas such as speech recognition [29]",
+  "reason": "仅在相关工作罗列中提及该被引论文所属应用领域，未采用其方法或作对比。"
+ },
+ "W7|b5e6884c1ad9a378d6f3ec39834d1964130377d1": {
+  "role": "background",
+  "evidence": "[48] developed a multi-domain dialogue state tracker using GAT-based schema graphs",
+  "reason": "仅作为相关工作罗列介绍该论文方法，未表明采用、扩展或对比。"
+ },
+ "W8|5f19a9d01eefe9e721d3d28467415e49b839e8e3": {
+  "role": "unknown",
+  "evidence": "Yu and S.",
+  "reason": "片段仅为作者姓名引用，无上下文说明使用方式，无法判断。"
+ },
+ "W8|0bde0e179200097e9c7863a0fb3ea3cb49090fcd": {
+  "role": "resource_reuse",
+  "evidence": "We used WORLD [26] to compute continuous log-F0 and V/UV [27].",
+  "reason": "引用[26]仅作为计算连续log-F0和V/UV的工具使用，属于工具复用。"
+ },
+ "W8|0d8ed5fc490f06f69e6059e6b8059bece83319d1": {
+  "role": "method_adopt",
+  "evidence": "F0 is converted into a continuous log-scale F0 (log-F0) [28]",
+  "reason": "引用者采用被引论文提出的连续log-F0建模方式用于自身系统。"
+ },
+ "W8|93e461a6d325c6976c6658e5bc452848934f8404": {
+  "role": "resource_reuse",
+  "evidence": "We also extracted continuous log F0 and voicing flags using the improved time-frequency trajectory excitation vocoder [23, 24].",
+  "reason": "仅使用该工作的声码器工具提取F0和清浊音特征，属于工具/资源复用。"
+ },
+ "W8|3c65ebf62fb64265bf917824fde6443a0efadbd3": {
+  "role": "background",
+  "evidence": "standard techniques in statistical parametric speech synthesis are still focused on short-term approaches, such as Multi-Space Distribution HMMs (MSD-HMM) [7] or Continuous F0 HMMs (CF-HMM) [8]",
+  "reason": "仅将CF-HMM作为现有短时方法的相关工作罗列，未采用或评价。"
+ },
+ "W3|83738266f31548f95705be101e340215ccab6f5d": {
+  "role": "background",
+  "evidence": "SchemaGraphSQL [37] and LGESQL [38] store schemas in a graph database and retrieve relevant sub-schemas from it.",
+  "reason": "仅将LGESQL作为相关工作罗列，交代其做法，未采用、扩展或对比。"
+ }
+}

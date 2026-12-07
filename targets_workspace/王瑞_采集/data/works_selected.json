@@ -1,0 +1,66 @@
+{
+ "rule": {
+  "min_cites": 60,
+  "min_oa": 15,
+  "top_k": 8
+ },
+ "candidates": [
+  {
+   "paper_id": "9702aa281204e7a692fb3ecc83981198426ff70d",
+   "doi": "10.1162/tacl_a_00642",
+   "title": "Exploring Human-Like Translation Strategy with Large Language\n                    Models",
+   "year": 2024,
+   "s2_cited_by": 128,
+   "crossref_cited_by": 96,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 16,
+   "meets": true
+  },
+  {
+   "paper_id": "1154ef4ba126a2adae3a8568f93fa72031dc693f",
+   "doi": "10.18653/v1/2025.emnlp-main.844",
+   "title": "Draft Model Knows When to Stop: Self-Verification Speculative Decoding for Long-Form Generation",
+   "year": 2025,
+   "s2_cited_by": 25,
+   "crossref_cited_by": 4,
+   "citers_in_contexts": 25,
+   "citers_with_oa": 0,
+   "meets": false
+  },
+  {
+   "paper_id": "3fb5ac41e3d8195dff2afc31cf88f02676da848e",
+   "doi": "10.18653/v1/2025.acl-long.1165",
+   "title": "Enhancing Machine Translation with Self-Supervised Preference Data",
+   "year": 2025,
+   "s2_cited_by": 10,
+   "crossref_cited_by": 4,
+   "citers_in_contexts": 10,
+   "citers_with_oa": 1,
+   "meets": false
+  },
+  {
+   "paper_id": "298b87839ea68e15be3c3674139006f431f58c85",
+   "doi": "10.18653/v1/2022.findings-acl.235",
+   "title": "Synchronous Refinement for Neural Machine Translation",
+   "year": 2022,
+   "s2_cited_by": 1,
+   "crossref_cited_by": 1,
+   "citers_in_contexts": 1,
+   "citers_with_oa": 0,
+   "meets": false
+  }
+ ],
+ "selected": [
+  {
+   "paper_id": "9702aa281204e7a692fb3ecc83981198426ff70d",
+   "doi": "10.1162/tacl_a_00642",
+   "title": "Exploring Human-Like Translation Strategy with Large Language\n                    Models",
+   "year": 2024,
+   "s2_cited_by": 128,
+   "crossref_cited_by": 96,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 16,
+   "meets": true
+  }
+ ]
+}

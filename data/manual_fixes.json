@@ -1,0 +1,26 @@
+{
+  "note": "人工复核记录：对自动判定为正向的证据逐条读原文句子后的修正。键为 (work, citing_paper_id)，理由必须写明，修改后报告同时给出自动判定与人工修正后的数字。",
+  "fixes": [
+    {
+      "work": "W3",
+      "citing_paper_id": "e9f5c61b6e5475a1c1c8460e059ce80755ced989",
+      "auto_role": "method_extend",
+      "role": "background",
+      "reason": "该句位于相关工作罗列中（'- S²SQL [6]… - The idea behind LGESQL [4]… - PICARD [7]…'），是对 LGESQL 做法的客观描述，正文未见作者采用或扩展该方法，不应计为方法扩展。"
+    },
+    {
+      "work": "W4",
+      "citing_paper_id": "90da2f5c857c8c12850af41453fe5e4a2adbaae7",
+      "auto_role": "method_adopt",
+      "role": "background",
+      "reason": "原句为 'we adopt instead the classic Gaussian mixture model-universal background model (GMM-UBM) [19]'，作者实际采用的是 GMM-UBM 后端，引用被引论文只是交代对比背景，不构成方法采用。"
+    },
+    {
+      "work": "W7",
+      "citing_paper_id": "adeb40e09de7dfc0126017164e6f49808af560a8",
+      "auto_role": "praise",
+      "role": "baseline",
+      "reason": "该句位于 5.2 Comparison Methods 小节（'We compare our model STAR with the following state-of-the-art DST approaches'），属于基线对比，不是正面评价。"
+    }
+  ]
+}

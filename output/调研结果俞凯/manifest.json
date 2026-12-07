@@ -1,0 +1,28 @@
+{
+ "target": {
+  "id": "kaiyu",
+  "name_cn": "俞凯",
+  "name_en": "Kai Yu",
+  "affiliation": "上海交通大学 计算机学院 / X-LANCE",
+  "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/"
+ },
+ "project": ".",
+ "published_at": "2026-12-07 12:44:22",
+ "files": [
+  "调研报告_俞凯.md",
+  "调研报告_俞凯.docx",
+  "调研报告_俞凯.pdf",
+  "证据表.csv",
+  "evidence.json",
+  "覆盖统计.md",
+  "process/trace.jsonl",
+  "process/full_run.log"
+ ],
+ "stats": {
+  "evidence": 64,
+  "positive": 8,
+  "famous_positive": 4,
+  "checked": 37,
+  "download_failed": 19
+ }
+}

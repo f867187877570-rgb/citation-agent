@@ -1,0 +1,8171 @@
+{
+ "100532894": {
+  "authorId": "100532894",
+  "name": "T. Labonte",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 32,
+  "hIndex": 2
+ },
+ "100537432": {
+  "authorId": "100537432",
+  "name": "Hao He",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 274,
+  "hIndex": 7
+ },
+ "113756419": {
+  "authorId": "113756419",
+  "name": "Kaito Takano",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 14,
+  "hIndex": 2
+ },
+ "121899912": {
+  "authorId": "121899912",
+  "name": "Cheng-Yu Wang",
+  "affiliations": [],
+  "paperCount": 167,
+  "citationCount": 2402,
+  "hIndex": 25
+ },
+ "12212068": {
+  "authorId": "12212068",
+  "name": "Jiale Han",
+  "affiliations": [
+   "Hong Kong University of Science and Technology"
+  ],
+  "paperCount": 31,
+  "citationCount": 436,
+  "hIndex": 10
+ },
+ "12386833": {
+  "authorId": "12386833",
+  "name": "Wenxiang Jiao",
+  "affiliations": [
+   "The Chinese University of Hong Kong"
+  ],
+  "paperCount": 83,
+  "citationCount": 5429,
+  "hIndex": 29
+ },
+ "1390755370": {
+  "authorId": "1390755370",
+  "name": "Ze-Ying Zhao",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 21,
+  "hIndex": 2
+ },
+ "1391883039": {
+  "authorId": "1391883039",
+  "name": "Tatum Derin",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 313,
+  "hIndex": 11
+ },
+ "1395936685": {
+  "authorId": "1395936685",
+  "name": "Ibomoiye Domor Mienye",
+  "affiliations": [],
+  "paperCount": 48,
+  "citationCount": 5918,
+  "hIndex": 29
+ },
+ "1398090111": {
+  "authorId": "1398090111",
+  "name": "M. Arevalillo-Herráez",
+  "affiliations": [],
+  "paperCount": 169,
+  "citationCount": 1584,
+  "hIndex": 22
+ },
+ "1398978803": {
+  "authorId": "1398978803",
+  "name": "M. A. Paredes-Valverde",
+  "affiliations": [],
+  "paperCount": 62,
+  "citationCount": 897,
+  "hIndex": 16
+ },
+ "1402188716": {
+  "authorId": "1402188716",
+  "name": "Annette Hautli-Janisz",
+  "affiliations": [],
+  "paperCount": 64,
+  "citationCount": 870,
+  "hIndex": 12
+ },
+ "14038850": {
+  "authorId": "14038850",
+  "name": "Mathieu Ravaut",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 671,
+  "hIndex": 11
+ },
+ "1405410696": {
+  "authorId": "1405410696",
+  "name": "J. Branch Bedoya",
+  "affiliations": [],
+  "paperCount": 40,
+  "citationCount": 971,
+  "hIndex": 11
+ },
+ "1407686601": {
+  "authorId": "1407686601",
+  "name": "Li-ming Du",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 22,
+  "hIndex": 3
+ },
+ "1409250207": {
+  "authorId": "1409250207",
+  "name": "J. García-Díaz",
+  "affiliations": [],
+  "paperCount": 139,
+  "citationCount": 1278,
+  "hIndex": 18
+ },
+ "1409377643": {
+  "authorId": "1409377643",
+  "name": "Cor Steging",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 62,
+  "hIndex": 3
+ },
+ "14102425": {
+  "authorId": "14102425",
+  "name": "R. Nair",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 187,
+  "hIndex": 3
+ },
+ "1431759707": {
+  "authorId": "1431759707",
+  "name": "María del Pilar Salas-Zárate",
+  "affiliations": [],
+  "paperCount": 51,
+  "citationCount": 947,
+  "hIndex": 16
+ },
+ "143886865": {
+  "authorId": "143886865",
+  "name": "M. Mišić",
+  "affiliations": [],
+  "paperCount": 55,
+  "citationCount": 168,
+  "hIndex": 7
+ },
+ "143988854": {
+  "authorId": "143988854",
+  "name": "N. Yan",
+  "affiliations": [],
+  "paperCount": 139,
+  "citationCount": 1041,
+  "hIndex": 16
+ },
+ "144321819": {
+  "authorId": "144321819",
+  "name": "J. Marco",
+  "affiliations": [],
+  "paperCount": 72,
+  "citationCount": 1212,
+  "hIndex": 19
+ },
+ "144382748": {
+  "authorId": "144382748",
+  "name": "O. N. Oyelade",
+  "affiliations": [],
+  "paperCount": 66,
+  "citationCount": 2671,
+  "hIndex": 22
+ },
+ "144577269": {
+  "authorId": "144577269",
+  "name": "M. Afshar",
+  "affiliations": [],
+  "paperCount": 296,
+  "citationCount": 5487,
+  "hIndex": 37
+ },
+ "144582732": {
+  "authorId": "144582732",
+  "name": "Zai-Ming Fan",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 61,
+  "hIndex": 4
+ },
+ "144756592": {
+  "authorId": "144756592",
+  "name": "Elena Musi",
+  "affiliations": [],
+  "paperCount": 43,
+  "citationCount": 665,
+  "hIndex": 13
+ },
+ "144842935": {
+  "authorId": "144842935",
+  "name": "A. Katsaggelos",
+  "affiliations": [],
+  "paperCount": 1218,
+  "citationCount": 31135,
+  "hIndex": 83
+ },
+ "144843219": {
+  "authorId": "144843219",
+  "name": "Yu Bai",
+  "affiliations": [
+   "Beijing Academy of Artificial Intelligence (BAAI)"
+  ],
+  "paperCount": 30,
+  "citationCount": 391,
+  "hIndex": 10
+ },
+ "145097854": {
+  "authorId": "145097854",
+  "name": "Yuri Balashov",
+  "affiliations": [],
+  "paperCount": 71,
+  "citationCount": 744,
+  "hIndex": 13
+ },
+ "145111960": {
+  "authorId": "145111960",
+  "name": "Ming Liu",
+  "affiliations": [],
+  "paperCount": 1701,
+  "citationCount": 37721,
+  "hIndex": 87
+ },
+ "145118318": {
+  "authorId": "145118318",
+  "name": "M. Debbah",
+  "affiliations": [],
+  "paperCount": 1000,
+  "citationCount": 70768,
+  "hIndex": 120
+ },
+ "145150262": {
+  "authorId": "145150262",
+  "name": "C. Leow",
+  "affiliations": [],
+  "paperCount": 43,
+  "citationCount": 95,
+  "hIndex": 6
+ },
+ "145237361": {
+  "authorId": "145237361",
+  "name": "Ranjay Krishna",
+  "affiliations": [
+   "University of Washington"
+  ],
+  "paperCount": 72,
+  "citationCount": 27375,
+  "hIndex": 38
+ },
+ "14527651": {
+  "authorId": "14527651",
+  "name": "M. Oguss",
+  "affiliations": [],
+  "paperCount": 38,
+  "citationCount": 392,
+  "hIndex": 10
+ },
+ "1453599592": {
+  "authorId": "1453599592",
+  "name": "Dawit Mureja Argaw",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 459,
+  "hIndex": 11
+ },
+ "145437747": {
+  "authorId": "145437747",
+  "name": "C. Barbosa",
+  "affiliations": [],
+  "paperCount": 102,
+  "citationCount": 677,
+  "hIndex": 10
+ },
+ "145471565": {
+  "authorId": "145471565",
+  "name": "K. Rafferty",
+  "affiliations": [],
+  "paperCount": 101,
+  "citationCount": 699,
+  "hIndex": 15
+ },
+ "145475526": {
+  "authorId": "145475526",
+  "name": "Lu Xiang",
+  "affiliations": [],
+  "paperCount": 40,
+  "citationCount": 472,
+  "hIndex": 12
+ },
+ "145653748": {
+  "authorId": "145653748",
+  "name": "G. B. Mohan",
+  "affiliations": [],
+  "paperCount": 45,
+  "citationCount": 340,
+  "hIndex": 8
+ },
+ "145710829": {
+  "authorId": "145710829",
+  "name": "Nian-Xiong Liu",
+  "affiliations": [],
+  "paperCount": 27,
+  "citationCount": 485,
+  "hIndex": 9
+ },
+ "145735809": {
+  "authorId": "145735809",
+  "name": "J. Kwak",
+  "affiliations": [],
+  "paperCount": 164,
+  "citationCount": 1333,
+  "hIndex": 18
+ },
+ "145775250": {
+  "authorId": "145775250",
+  "name": "Ilia Kuznetsov",
+  "affiliations": [],
+  "paperCount": 37,
+  "citationCount": 788,
+  "hIndex": 14
+ },
+ "145811524": {
+  "authorId": "145811524",
+  "name": "Jin-Chang Ren",
+  "affiliations": [],
+  "paperCount": 66,
+  "citationCount": 1113,
+  "hIndex": 21
+ },
+ "145940006": {
+  "authorId": "145940006",
+  "name": "V. Palade",
+  "affiliations": [],
+  "paperCount": 398,
+  "citationCount": 10247,
+  "hIndex": 44
+ },
+ "147863356": {
+  "authorId": "147863356",
+  "name": "Quim Motger",
+  "affiliations": [],
+  "paperCount": 38,
+  "citationCount": 268,
+  "hIndex": 9
+ },
+ "148437893": {
+  "authorId": "148437893",
+  "name": "Zheng-Wei Tao",
+  "affiliations": [],
+  "paperCount": 35,
+  "citationCount": 651,
+  "hIndex": 13
+ },
+ "1500384901": {
+  "authorId": "1500384901",
+  "name": "Qianglong Chen",
+  "affiliations": [
+   "Zhejiang University"
+  ],
+  "paperCount": 32,
+  "citationCount": 5214,
+  "hIndex": 14
+ },
+ "1500427707": {
+  "authorId": "1500427707",
+  "name": "Wei-Ting Zhang",
+  "affiliations": [],
+  "paperCount": 89,
+  "citationCount": 2664,
+  "hIndex": 23
+ },
+ "1500657870": {
+  "authorId": "1500657870",
+  "name": "Roben A. Juanatas",
+  "affiliations": [
+   "National University Philippines"
+  ],
+  "paperCount": 50,
+  "citationCount": 192,
+  "hIndex": 9
+ },
+ "151469503": {
+  "authorId": "151469503",
+  "name": "Yifan Zhao",
+  "affiliations": [
+   "Beihang University",
+   "Peking University"
+  ],
+  "paperCount": 76,
+  "citationCount": 2012,
+  "hIndex": 23
+ },
+ "151506700": {
+  "authorId": "151506700",
+  "name": "Shou-Guo Yang",
+  "affiliations": [],
+  "paperCount": 22,
+  "citationCount": 497,
+  "hIndex": 11
+ },
+ "153031183": {
+  "authorId": "153031183",
+  "name": "Xiaodong Ye",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 69,
+  "hIndex": 5
+ },
+ "153750193": {
+  "authorId": "153750193",
+  "name": "A. Soylu",
+  "affiliations": [],
+  "paperCount": 207,
+  "citationCount": 3554,
+  "hIndex": 28
+ },
+ "153770645": {
+  "authorId": "153770645",
+  "name": "Pengshan Cai",
+  "affiliations": [
+   "University of Massachusetts, Amherst"
+  ],
+  "paperCount": 13,
+  "citationCount": 500,
+  "hIndex": 8
+ },
+ "15429809": {
+  "authorId": "15429809",
+  "name": "Yangliu Hu",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 79,
+  "hIndex": 4
+ },
+ "1565656201": {
+  "authorId": "1565656201",
+  "name": "Roberto Avogadro",
+  "affiliations": [],
+  "paperCount": 28,
+  "citationCount": 177,
+  "hIndex": 8
+ },
+ "1572641769": {
+  "authorId": "1572641769",
+  "name": "Justin Vasselli",
+  "affiliations": [],
+  "paperCount": 30,
+  "citationCount": 157,
+  "hIndex": 7
+ },
+ "1576489304": {
+  "authorId": "1576489304",
+  "name": "Zonghai Yao",
+  "affiliations": [
+   "UMass Amherst"
+  ],
+  "paperCount": 79,
+  "citationCount": 1075,
+  "hIndex": 20
+ },
+ "1609468282": {
+  "authorId": "1609468282",
+  "name": "Danni Liu",
+  "affiliations": [
+   "Karlsruhe Institute of Technology"
+  ],
+  "paperCount": 39,
+  "citationCount": 562,
+  "hIndex": 12
+ },
+ "16318808": {
+  "authorId": "16318808",
+  "name": "Chun-Ping Ouyang",
+  "affiliations": [],
+  "paperCount": 77,
+  "citationCount": 536,
+  "hIndex": 12
+ },
+ "1642328639": {
+  "authorId": "1642328639",
+  "name": "Siyu Ren",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 318,
+  "hIndex": 10
+ },
+ "1675452615": {
+  "authorId": "1675452615",
+  "name": "Yi-Heng Zhao",
+  "affiliations": [],
+  "paperCount": 78,
+  "citationCount": 309,
+  "hIndex": 9
+ },
+ "1689870": {
+  "authorId": "1689870",
+  "name": "X. Franch",
+  "affiliations": [],
+  "paperCount": 532,
+  "citationCount": 8751,
+  "hIndex": 48
+ },
+ "1691061": {
+  "authorId": "1691061",
+  "name": "F. Bader",
+  "affiliations": [],
+  "paperCount": 219,
+  "citationCount": 2421,
+  "hIndex": 24
+ },
+ "1692039": {
+  "authorId": "1692039",
+  "name": "Lie-Huang Zhu",
+  "affiliations": [],
+  "paperCount": 313,
+  "citationCount": 8349,
+  "hIndex": 45
+ },
+ "1699693": {
+  "authorId": "1699693",
+  "name": "Daisuke Deguchi",
+  "affiliations": [],
+  "paperCount": 411,
+  "citationCount": 2111,
+  "hIndex": 21
+ },
+ "1700880": {
+  "authorId": "1700880",
+  "name": "Zhi Jin",
+  "affiliations": [],
+  "paperCount": 134,
+  "citationCount": 1344,
+  "hIndex": 20
+ },
+ "1702172": {
+  "authorId": "1702172",
+  "name": "Mehdi Bennis",
+  "affiliations": [],
+  "paperCount": 676,
+  "citationCount": 53880,
+  "hIndex": 90
+ },
+ "1702372": {
+  "authorId": "1702372",
+  "name": "H. Nishizaki",
+  "affiliations": [],
+  "paperCount": 222,
+  "citationCount": 1245,
+  "hIndex": 17
+ },
+ "1713586": {
+  "authorId": "1713586",
+  "name": "D. Niyato",
+  "affiliations": [],
+  "paperCount": 2578,
+  "citationCount": 107587,
+  "hIndex": 144
+ },
+ "1717018": {
+  "authorId": "1717018",
+  "name": "M. Gerstein",
+  "affiliations": [],
+  "paperCount": 1175,
+  "citationCount": 190881,
+  "hIndex": 186
+ },
+ "1719277": {
+  "authorId": "1719277",
+  "name": "M. Dutta",
+  "affiliations": [],
+  "paperCount": 367,
+  "citationCount": 5725,
+  "hIndex": 36
+ },
+ "1720769720": {
+  "authorId": "1720769720",
+  "name": "Lu Rong",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 436,
+  "hIndex": 9
+ },
+ "1721261": {
+  "authorId": "1721261",
+  "name": "Haruna Chiroma",
+  "affiliations": [],
+  "paperCount": 199,
+  "citationCount": 5755,
+  "hIndex": 37
+ },
+ "1727608": {
+  "authorId": "1727608",
+  "name": "S. Lasaulce",
+  "affiliations": [],
+  "paperCount": 289,
+  "citationCount": 3681,
+  "hIndex": 30
+ },
+ "1732417": {
+  "authorId": "1732417",
+  "name": "T. Utsuro",
+  "affiliations": [],
+  "paperCount": 298,
+  "citationCount": 1867,
+  "hIndex": 19
+ },
+ "1735962": {
+  "authorId": "1735962",
+  "name": "Aixin Sun",
+  "affiliations": [
+   "Nanyang Technological University"
+  ],
+  "paperCount": 367,
+  "citationCount": 20356,
+  "hIndex": 66
+ },
+ "1741154": {
+  "authorId": "1741154",
+  "name": "G. Mussbacher",
+  "affiliations": [],
+  "paperCount": 206,
+  "citationCount": 3380,
+  "hIndex": 29
+ },
+ "1748977": {
+  "authorId": "1748977",
+  "name": "P. Cimiano",
+  "affiliations": [],
+  "paperCount": 507,
+  "citationCount": 17430,
+  "hIndex": 62
+ },
+ "1749411534": {
+  "authorId": "1749411534",
+  "name": "Shu-Rui Yan",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 295,
+  "hIndex": 8
+ },
+ "1752343": {
+  "authorId": "1752343",
+  "name": "V. Times",
+  "affiliations": [],
+  "paperCount": 98,
+  "citationCount": 1020,
+  "hIndex": 17
+ },
+ "1760102": {
+  "authorId": "1760102",
+  "name": "Rong-Peng Li",
+  "affiliations": [],
+  "paperCount": 207,
+  "citationCount": 5890,
+  "hIndex": 35
+ },
+ "1774304": {
+  "authorId": "1774304",
+  "name": "L. Chao",
+  "affiliations": [],
+  "paperCount": 164,
+  "citationCount": 4181,
+  "hIndex": 31
+ },
+ "1775463": {
+  "authorId": "1775463",
+  "name": "Yong-Le Chen",
+  "affiliations": [],
+  "paperCount": 71,
+  "citationCount": 345,
+  "hIndex": 10
+ },
+ "1780531": {
+  "authorId": "1780531",
+  "name": "Daniel S. Weld",
+  "affiliations": [
+   "Allen Institute of Artificial Intelligence",
+   "University of Washington"
+  ],
+  "paperCount": 361,
+  "citationCount": 54016,
+  "hIndex": 96
+ },
+ "1787977": {
+  "authorId": "1787977",
+  "name": "Hanieh Deilamsalehy",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 652,
+  "hIndex": 10
+ },
+ "1796651": {
+  "authorId": "1796651",
+  "name": "Kenny Q. Zhu",
+  "affiliations": [],
+  "paperCount": 105,
+  "citationCount": 3903,
+  "hIndex": 27
+ },
+ "1805946234": {
+  "authorId": "1805946234",
+  "name": "Natalie Collina",
+  "affiliations": [],
+  "paperCount": 38,
+  "citationCount": 253,
+  "hIndex": 9
+ },
+ "1850663718": {
+  "authorId": "1850663718",
+  "name": "Madeleine Grunde-McLaughlin",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 995,
+  "hIndex": 9
+ },
+ "1850931": {
+  "authorId": "1850931",
+  "name": "Yuanchao Liu",
+  "affiliations": [],
+  "paperCount": 77,
+  "citationCount": 1092,
+  "hIndex": 18
+ },
+ "1866674954": {
+  "authorId": "1866674954",
+  "name": "Hayato Futami",
+  "affiliations": [],
+  "paperCount": 40,
+  "citationCount": 323,
+  "hIndex": 10
+ },
+ "1890683": {
+  "authorId": "1890683",
+  "name": "Jane Hoffswell",
+  "affiliations": [],
+  "paperCount": 49,
+  "citationCount": 1125,
+  "hIndex": 16
+ },
+ "1897965": {
+  "authorId": "1897965",
+  "name": "J. Ebbert",
+  "affiliations": [],
+  "paperCount": 459,
+  "citationCount": 12920,
+  "hIndex": 60
+ },
+ "1904901470": {
+  "authorId": "1904901470",
+  "name": "Cheng-Feng Dou",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 157,
+  "hIndex": 7
+ },
+ "1906868": {
+  "authorId": "1906868",
+  "name": "Khalid Al-Khatib",
+  "affiliations": [],
+  "paperCount": 56,
+  "citationCount": 1905,
+  "hIndex": 17
+ },
+ "19229462": {
+  "authorId": "19229462",
+  "name": "Inigo Jauregi Unanue",
+  "affiliations": [
+   "Rozetta Technology",
+   "University of Technology Sydney"
+  ],
+  "paperCount": 17,
+  "citationCount": 182,
+  "hIndex": 5
+ },
+ "19305454": {
+  "authorId": "19305454",
+  "name": "C. Motta",
+  "affiliations": [],
+  "paperCount": 79,
+  "citationCount": 213,
+  "hIndex": 7
+ },
+ "1959025815": {
+  "authorId": "1959025815",
+  "name": "Min-Feng Qi",
+  "affiliations": [],
+  "paperCount": 38,
+  "citationCount": 363,
+  "hIndex": 10
+ },
+ "1978838820": {
+  "authorId": "1978838820",
+  "name": "Shi-Min Tao",
+  "affiliations": [],
+  "paperCount": 95,
+  "citationCount": 1004,
+  "hIndex": 16
+ },
+ "2000896394": {
+  "authorId": "2000896394",
+  "name": "Shi-Wei Zhao",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 479,
+  "hIndex": 9
+ },
+ "2005212347": {
+  "authorId": "2005212347",
+  "name": "Ming-Hao Wang",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 415,
+  "hIndex": 6
+ },
+ "2006045736": {
+  "authorId": "2006045736",
+  "name": "Mohammed Mahmood",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 26,
+  "hIndex": 3
+ },
+ "2007268489": {
+  "authorId": "2007268489",
+  "name": "Irina Stoyanova-Georgieva",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2008023752": {
+  "authorId": "2008023752",
+  "name": "S. Veríssimo",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 29,
+  "hIndex": 3
+ },
+ "2034178255": {
+  "authorId": "2034178255",
+  "name": "Prabhu Vellaisamy",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 83,
+  "hIndex": 6
+ },
+ "2034613": {
+  "authorId": "2034613",
+  "name": "Rachel Rudinger",
+  "affiliations": [],
+  "paperCount": 97,
+  "citationCount": 4734,
+  "hIndex": 27
+ },
+ "2045008": {
+  "authorId": "2045008",
+  "name": "Zeng-Yang Li",
+  "affiliations": [],
+  "paperCount": 73,
+  "citationCount": 1894,
+  "hIndex": 18
+ },
+ "2047253381": {
+  "authorId": "2047253381",
+  "name": "Ashmari Pramodya",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 91,
+  "hIndex": 4
+ },
+ "2051867267": {
+  "authorId": "2051867267",
+  "name": "Runzhe Zhan",
+  "affiliations": [
+   "University of Macau"
+  ],
+  "paperCount": 48,
+  "citationCount": 888,
+  "hIndex": 11
+ },
+ "2053225163": {
+  "authorId": "2053225163",
+  "name": "Toshiyuki Sekiya",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 57,
+  "hIndex": 5
+ },
+ "2053505905": {
+  "authorId": "2053505905",
+  "name": "K. Bhattacharyya",
+  "affiliations": [],
+  "paperCount": 32,
+  "citationCount": 207,
+  "hIndex": 8
+ },
+ "2054810399": {
+  "authorId": "2054810399",
+  "name": "Ao Zou",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 68,
+  "hIndex": 4
+ },
+ "2055852843": {
+  "authorId": "2055852843",
+  "name": "Ting-Ting Lei",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 15,
+  "hIndex": 2
+ },
+ "2056108122": {
+  "authorId": "2056108122",
+  "name": "Qi Jia",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 297,
+  "hIndex": 9
+ },
+ "2056772135": {
+  "authorId": "2056772135",
+  "name": "Jan Philip Wahle",
+  "affiliations": [
+   "University of Göttingen",
+   "National Research Council Canada"
+  ],
+  "paperCount": 56,
+  "citationCount": 962,
+  "hIndex": 18
+ },
+ "2057216000": {
+  "authorId": "2057216000",
+  "name": "X. Yue",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 23,
+  "hIndex": 3
+ },
+ "2057746719": {
+  "authorId": "2057746719",
+  "name": "Keli Xie",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 113,
+  "hIndex": 5
+ },
+ "2057768423": {
+  "authorId": "2057768423",
+  "name": "Qiong Cao",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 82,
+  "hIndex": 4
+ },
+ "2057870664": {
+  "authorId": "2057870664",
+  "name": "Masaki Hamada",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 16,
+  "hIndex": 2
+ },
+ "2057953006": {
+  "authorId": "2057953006",
+  "name": "Amr M. Zaki",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 106,
+  "hIndex": 7
+ },
+ "20666019": {
+  "authorId": "20666019",
+  "name": "Edvan Soares",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2072634711": {
+  "authorId": "2072634711",
+  "name": "Ge Song",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 7,
+  "hIndex": 1
+ },
+ "2072684668": {
+  "authorId": "2072684668",
+  "name": "Shu-Ming Shi",
+  "affiliations": [],
+  "paperCount": 82,
+  "citationCount": 4288,
+  "hIndex": 23
+ },
+ "2085709": {
+  "authorId": "2085709",
+  "name": "Aston Zhang",
+  "affiliations": [],
+  "paperCount": 103,
+  "citationCount": 29983,
+  "hIndex": 38
+ },
+ "2087049767": {
+  "authorId": "2087049767",
+  "name": "Run-Ze Wu",
+  "affiliations": [],
+  "paperCount": 103,
+  "citationCount": 2219,
+  "hIndex": 25
+ },
+ "2090639234": {
+  "authorId": "2090639234",
+  "name": "Abhishek Kaushal",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 125,
+  "hIndex": 7
+ },
+ "2091866543": {
+  "authorId": "2091866543",
+  "name": "P. Yapa",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 32,
+  "hIndex": 3
+ },
+ "2091985971": {
+  "authorId": "2091985971",
+  "name": "Shalawati Shalawati",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 104,
+  "hIndex": 6
+ },
+ "2093095932": {
+  "authorId": "2093095932",
+  "name": "Jacob Parnell",
+  "affiliations": [
+   "University of Technology Sydney",
+   "RoZetta Technology"
+  ],
+  "paperCount": 6,
+  "citationCount": 74,
+  "hIndex": 4
+ },
+ "2107088030": {
+  "authorId": "2107088030",
+  "name": "Jie Bai",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 46,
+  "hIndex": 5
+ },
+ "2107725293": {
+  "authorId": "2107725293",
+  "name": "X. Jiang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2108323899": {
+  "authorId": "2108323899",
+  "name": "Lyuye Zhang",
+  "affiliations": [],
+  "paperCount": 50,
+  "citationCount": 747,
+  "hIndex": 11
+ },
+ "2108326792": {
+  "authorId": "2108326792",
+  "name": "Junpeng Liu",
+  "affiliations": [
+   "Dalian University of Technology"
+  ],
+  "paperCount": 17,
+  "citationCount": 55,
+  "hIndex": 5
+ },
+ "2108463824": {
+  "authorId": "2108463824",
+  "name": "Yi-Fei Zhang",
+  "affiliations": [],
+  "paperCount": 163,
+  "citationCount": 2407,
+  "hIndex": 23
+ },
+ "2108652564": {
+  "authorId": "2108652564",
+  "name": "Lan Yang",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 111,
+  "hIndex": 6
+ },
+ "2108901244": {
+  "authorId": "2108901244",
+  "name": "Yun-Tao Wang",
+  "affiliations": [],
+  "paperCount": 131,
+  "citationCount": 5712,
+  "hIndex": 33
+ },
+ "2108914743": {
+  "authorId": "2108914743",
+  "name": "Sheng Jin",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 729,
+  "hIndex": 13
+ },
+ "2109174226": {
+  "authorId": "2109174226",
+  "name": "Wei-Feng Liu",
+  "affiliations": [],
+  "paperCount": 227,
+  "citationCount": 1766,
+  "hIndex": 22
+ },
+ "2109380683": {
+  "authorId": "2109380683",
+  "name": "Hongzhan Lin",
+  "affiliations": [
+   "National University of Singapore"
+  ],
+  "paperCount": 61,
+  "citationCount": 1722,
+  "hIndex": 18
+ },
+ "2110450452": {
+  "authorId": "2110450452",
+  "name": "Yafu Li",
+  "affiliations": [
+   "Westlake University",
+   "Zhejiang University"
+  ],
+  "paperCount": 42,
+  "citationCount": 3605,
+  "hIndex": 16
+ },
+ "2110654003": {
+  "authorId": "2110654003",
+  "name": "Seunghyun Yoon",
+  "affiliations": [],
+  "paperCount": 74,
+  "citationCount": 1413,
+  "hIndex": 18
+ },
+ "2110992128": {
+  "authorId": "2110992128",
+  "name": "Dong-Liang Fang",
+  "affiliations": [],
+  "paperCount": 37,
+  "citationCount": 179,
+  "hIndex": 7
+ },
+ "2111193237": {
+  "authorId": "2111193237",
+  "name": "Peng Wu",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 207,
+  "hIndex": 8
+ },
+ "2111226672": {
+  "authorId": "2111226672",
+  "name": "Da-Ling Wang",
+  "affiliations": [],
+  "paperCount": 259,
+  "citationCount": 3257,
+  "hIndex": 27
+ },
+ "2111884620": {
+  "authorId": "2111884620",
+  "name": "Wen-Zhi Chen",
+  "affiliations": [],
+  "paperCount": 25,
+  "citationCount": 317,
+  "hIndex": 10
+ },
+ "2111906083": {
+  "authorId": "2111906083",
+  "name": "Zi-Han Yang",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 172,
+  "hIndex": 6
+ },
+ "2111907238": {
+  "authorId": "2111907238",
+  "name": "Zi-Han Yang",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 18,
+  "hIndex": 3
+ },
+ "2113274463": {
+  "authorId": "2113274463",
+  "name": "Hu Feng",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 181,
+  "hIndex": 7
+ },
+ "2113327596": {
+  "authorId": "2113327596",
+  "name": "Di Guo",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 318,
+  "hIndex": 7
+ },
+ "2114134794": {
+  "authorId": "2114134794",
+  "name": "M. Zheng",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2114248045": {
+  "authorId": "2114248045",
+  "name": "Changtong Zan",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 201,
+  "hIndex": 7
+ },
+ "2114910502": {
+  "authorId": "2114910502",
+  "name": "Takayoshi Yamashita",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 44,
+  "hIndex": 4
+ },
+ "2115573288": {
+  "authorId": "2115573288",
+  "name": "Xiao Ma",
+  "affiliations": [],
+  "paperCount": 32,
+  "citationCount": 958,
+  "hIndex": 16
+ },
+ "2116188216": {
+  "authorId": "2116188216",
+  "name": "Yu Gao",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 34,
+  "hIndex": 3
+ },
+ "2116606497": {
+  "authorId": "2116606497",
+  "name": "Yong-Qian Sun",
+  "affiliations": [],
+  "paperCount": 110,
+  "citationCount": 2157,
+  "hIndex": 24
+ },
+ "2116733312": {
+  "authorId": "2116733312",
+  "name": "Zheng Yu",
+  "affiliations": [],
+  "paperCount": 46,
+  "citationCount": 182,
+  "hIndex": 8
+ },
+ "2116733474": {
+  "authorId": "2116733474",
+  "name": "Jiuyi Li",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 42,
+  "hIndex": 4
+ },
+ "2116798966": {
+  "authorId": "2116798966",
+  "name": "Yan-Jie Liang",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 57,
+  "hIndex": 3
+ },
+ "2118138548": {
+  "authorId": "2118138548",
+  "name": "Yi-Chong Huang",
+  "affiliations": [],
+  "paperCount": 32,
+  "citationCount": 372,
+  "hIndex": 8
+ },
+ "2118833972": {
+  "authorId": "2118833972",
+  "name": "Yang Zhao",
+  "affiliations": [],
+  "paperCount": 52,
+  "citationCount": 443,
+  "hIndex": 11
+ },
+ "2118850094": {
+  "authorId": "2118850094",
+  "name": "Ling Hu",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 93,
+  "hIndex": 5
+ },
+ "2119113349": {
+  "authorId": "2119113349",
+  "name": "Shao-Long Guo",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 654,
+  "hIndex": 8
+ },
+ "2119295832": {
+  "authorId": "2119295832",
+  "name": "Wen-Ting Chen",
+  "affiliations": [],
+  "paperCount": 40,
+  "citationCount": 397,
+  "hIndex": 10
+ },
+ "2119329356": {
+  "authorId": "2119329356",
+  "name": "Shao-Chen Jiang",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 106,
+  "hIndex": 5
+ },
+ "2122814419": {
+  "authorId": "2122814419",
+  "name": "Tian Yang",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 125,
+  "hIndex": 8
+ },
+ "2122822508": {
+  "authorId": "2122822508",
+  "name": "Rong-Jun Chen",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 122,
+  "hIndex": 4
+ },
+ "2123643983": {
+  "authorId": "2123643983",
+  "name": "Quzong Gesang",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 19,
+  "hIndex": 3
+ },
+ "2129497654": {
+  "authorId": "2129497654",
+  "name": "Hong-Gang Zhang",
+  "affiliations": [],
+  "paperCount": 51,
+  "citationCount": 674,
+  "hIndex": 13
+ },
+ "2130076079": {
+  "authorId": "2130076079",
+  "name": "Ze Yang",
+  "affiliations": [
+   "Nanyang Technological University"
+  ],
+  "paperCount": 6,
+  "citationCount": 208,
+  "hIndex": 6
+ },
+ "2130162840": {
+  "authorId": "2130162840",
+  "name": "Jia-Wei Wang",
+  "affiliations": [],
+  "paperCount": 49,
+  "citationCount": 7467,
+  "hIndex": 13
+ },
+ "2130221272": {
+  "authorId": "2130221272",
+  "name": "Long Yuan",
+  "affiliations": [],
+  "paperCount": 77,
+  "citationCount": 1294,
+  "hIndex": 17
+ },
+ "2133400779": {
+  "authorId": "2133400779",
+  "name": "Hsin-Wei Wang",
+  "affiliations": [],
+  "paperCount": 28,
+  "citationCount": 133,
+  "hIndex": 7
+ },
+ "2134046581": {
+  "authorId": "2134046581",
+  "name": "Yingchaojie Feng",
+  "affiliations": [],
+  "paperCount": 39,
+  "citationCount": 640,
+  "hIndex": 14
+ },
+ "2134555583": {
+  "authorId": "2134555583",
+  "name": "Wan-Lei Zhou",
+  "affiliations": [],
+  "paperCount": 168,
+  "citationCount": 2755,
+  "hIndex": 27
+ },
+ "2138308132": {
+  "authorId": "2138308132",
+  "name": "J. Shen",
+  "affiliations": [],
+  "paperCount": 49,
+  "citationCount": 857,
+  "hIndex": 10
+ },
+ "2140289631": {
+  "authorId": "2140289631",
+  "name": "Zhun-Chen Luo",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 29,
+  "hIndex": 2
+ },
+ "2141114505": {
+  "authorId": "2141114505",
+  "name": "Xin-Bei Ma",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 1194,
+  "hIndex": 14
+ },
+ "2142463242": {
+  "authorId": "2142463242",
+  "name": "Xinglin Lyu",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 97,
+  "hIndex": 5
+ },
+ "2142637404": {
+  "authorId": "2142637404",
+  "name": "Yu-Chuan Wu",
+  "affiliations": [],
+  "paperCount": 59,
+  "citationCount": 1503,
+  "hIndex": 19
+ },
+ "2142998581": {
+  "authorId": "2142998581",
+  "name": "Jun-Hui Li",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 155,
+  "hIndex": 7
+ },
+ "2143482843": {
+  "authorId": "2143482843",
+  "name": "Yiming Wang",
+  "affiliations": [
+   "Shanghai Jiao Tong University"
+  ],
+  "paperCount": 23,
+  "citationCount": 1033,
+  "hIndex": 10
+ },
+ "2143756690": {
+  "authorId": "2143756690",
+  "name": "Zhong Wei",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 16,
+  "hIndex": 1
+ },
+ "2144000427": {
+  "authorId": "2144000427",
+  "name": "Cheng-Kun Wei",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 456,
+  "hIndex": 11
+ },
+ "2144038136": {
+  "authorId": "2144038136",
+  "name": "Yuan-Meng Chen",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 30,
+  "hIndex": 4
+ },
+ "2144429917": {
+  "authorId": "2144429917",
+  "name": "Zhe Zhang",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 368,
+  "hIndex": 10
+ },
+ "2145003327": {
+  "authorId": "2145003327",
+  "name": "Matija Dodović",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 24,
+  "hIndex": 3
+ },
+ "2145107057": {
+  "authorId": "2145107057",
+  "name": "Yu Zhou",
+  "affiliations": [],
+  "paperCount": 32,
+  "citationCount": 223,
+  "hIndex": 9
+ },
+ "2145327410": {
+  "authorId": "2145327410",
+  "name": "Philipp Heinisch",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 137,
+  "hIndex": 7
+ },
+ "2145784475": {
+  "authorId": "2145784475",
+  "name": "Yuan-Hao Zhang",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 296,
+  "hIndex": 8
+ },
+ "2145806330": {
+  "authorId": "2145806330",
+  "name": "Junhong Zhao",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 31,
+  "hIndex": 3
+ },
+ "2145972668": {
+  "authorId": "2145972668",
+  "name": "Yan-Jun Gao",
+  "affiliations": [],
+  "paperCount": 71,
+  "citationCount": 1064,
+  "hIndex": 20
+ },
+ "2146207112": {
+  "authorId": "2146207112",
+  "name": "Hang Zhang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 48,
+  "hIndex": 3
+ },
+ "2146248003": {
+  "authorId": "2146248003",
+  "name": "Zheng Li",
+  "affiliations": [],
+  "paperCount": 27,
+  "citationCount": 347,
+  "hIndex": 6
+ },
+ "2146258255": {
+  "authorId": "2146258255",
+  "name": "He-Yan Huang",
+  "affiliations": [],
+  "paperCount": 36,
+  "citationCount": 296,
+  "hIndex": 9
+ },
+ "2146342371": {
+  "authorId": "2146342371",
+  "name": "Tao-Lin Zhang",
+  "affiliations": [],
+  "paperCount": 41,
+  "citationCount": 433,
+  "hIndex": 11
+ },
+ "2146392731": {
+  "authorId": "2146392731",
+  "name": "Jianjun Ma",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 54,
+  "hIndex": 4
+ },
+ "2148468885": {
+  "authorId": "2148468885",
+  "name": "Jonas Becker",
+  "affiliations": [
+   "University of Göttingen"
+  ],
+  "paperCount": 12,
+  "citationCount": 310,
+  "hIndex": 7
+ },
+ "2148605808": {
+  "authorId": "2148605808",
+  "name": "Dong-Yun Xue",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 95,
+  "hIndex": 5
+ },
+ "2148896822": {
+  "authorId": "2148896822",
+  "name": "Kai Wang",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 395,
+  "hIndex": 11
+ },
+ "2148955611": {
+  "authorId": "2148955611",
+  "name": "Fei Wang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 84,
+  "hIndex": 3
+ },
+ "2149500615": {
+  "authorId": "2149500615",
+  "name": "Fa-Hao Chen",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 398,
+  "hIndex": 9
+ },
+ "2149526655": {
+  "authorId": "2149526655",
+  "name": "Haoxuan Qu",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 458,
+  "hIndex": 10
+ },
+ "2150340450": {
+  "authorId": "2150340450",
+  "name": "José Antonio Hernández López",
+  "affiliations": [],
+  "paperCount": 35,
+  "citationCount": 465,
+  "hIndex": 12
+ },
+ "2150591846": {
+  "authorId": "2150591846",
+  "name": "Xiang-Tao Meng",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 113,
+  "hIndex": 4
+ },
+ "2150912667": {
+  "authorId": "2150912667",
+  "name": "Zhen-Zhe Ying",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 457,
+  "hIndex": 9
+ },
+ "2151039787": {
+  "authorId": "2151039787",
+  "name": "Rui Wang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 1760,
+  "hIndex": 5
+ },
+ "2151509980": {
+  "authorId": "2151509980",
+  "name": "Wei-Qiang Jin",
+  "affiliations": [],
+  "paperCount": 39,
+  "citationCount": 832,
+  "hIndex": 17
+ },
+ "2152299202": {
+  "authorId": "2152299202",
+  "name": "Yu-Long Ji",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 48,
+  "hIndex": 4
+ },
+ "2152776128": {
+  "authorId": "2152776128",
+  "name": "Xin-Hai Xu",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 469,
+  "hIndex": 8
+ },
+ "2152828828": {
+  "authorId": "2152828828",
+  "name": "Li Zhang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 35,
+  "hIndex": 4
+ },
+ "2152903772": {
+  "authorId": "2152903772",
+  "name": "Rui-Chao Yang",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 625,
+  "hIndex": 10
+ },
+ "2153199139": {
+  "authorId": "2153199139",
+  "name": "Wei-Q. Sun",
+  "affiliations": [],
+  "paperCount": 54,
+  "citationCount": 306,
+  "hIndex": 8
+ },
+ "2153930262": {
+  "authorId": "2153930262",
+  "name": "Qing-Yu Guo",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 265,
+  "hIndex": 10
+ },
+ "2153938030": {
+  "authorId": "2153938030",
+  "name": "Weng Zhou",
+  "affiliations": [],
+  "paperCount": 87,
+  "citationCount": 461,
+  "hIndex": 10
+ },
+ "2154622976": {
+  "authorId": "2154622976",
+  "name": "Yeong-Joon Ju",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 123,
+  "hIndex": 4
+ },
+ "2154730074": {
+  "authorId": "2154730074",
+  "name": "Cong-Cong Zhu",
+  "affiliations": [],
+  "paperCount": 62,
+  "citationCount": 360,
+  "hIndex": 11
+ },
+ "2156017095": {
+  "authorId": "2156017095",
+  "name": "Jingyu Sun",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 78,
+  "hIndex": 4
+ },
+ "2156563942": {
+  "authorId": "2156563942",
+  "name": "Ke-Liang Zhang",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 84,
+  "hIndex": 5
+ },
+ "2157306671": {
+  "authorId": "2157306671",
+  "name": "Berlin Chen",
+  "affiliations": [],
+  "paperCount": 35,
+  "citationCount": 186,
+  "hIndex": 6
+ },
+ "2158183169": {
+  "authorId": "2158183169",
+  "name": "Zi-Qun Bao",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2160726944": {
+  "authorId": "2160726944",
+  "name": "Bingcan Guo",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 165,
+  "hIndex": 3
+ },
+ "2162359198": {
+  "authorId": "2162359198",
+  "name": "Zheng Chu",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 688,
+  "hIndex": 10
+ },
+ "2163832243": {
+  "authorId": "2163832243",
+  "name": "Tian Huang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 55,
+  "hIndex": 3
+ },
+ "2165797890": {
+  "authorId": "2165797890",
+  "name": "Alan de Oliveira Lyra",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 366,
+  "hIndex": 7
+ },
+ "2168391535": {
+  "authorId": "2168391535",
+  "name": "Chihiro Watanabe",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 124,
+  "hIndex": 4
+ },
+ "2175195613": {
+  "authorId": "2175195613",
+  "name": "Yu Zhang",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 115,
+  "hIndex": 5
+ },
+ "2175788212": {
+  "authorId": "2175788212",
+  "name": "Wen-Hao Liu",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 33,
+  "hIndex": 3
+ },
+ "2176108906": {
+  "authorId": "2176108906",
+  "name": "Eunyee Koh",
+  "affiliations": [],
+  "paperCount": 39,
+  "citationCount": 310,
+  "hIndex": 11
+ },
+ "2178346630": {
+  "authorId": "2178346630",
+  "name": "Wang Zeng",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 215,
+  "hIndex": 8
+ },
+ "2180018226": {
+  "authorId": "2180018226",
+  "name": "Yiming Huang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 58,
+  "hIndex": 3
+ },
+ "2180261014": {
+  "authorId": "2180261014",
+  "name": "Han Zou",
+  "affiliations": [],
+  "paperCount": 28,
+  "citationCount": 702,
+  "hIndex": 11
+ },
+ "2180683671": {
+  "authorId": "2180683671",
+  "name": "Shangheng Du",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 316,
+  "hIndex": 10
+ },
+ "2182091": {
+  "authorId": "2182091",
+  "name": "A. Shimada",
+  "affiliations": [],
+  "paperCount": 396,
+  "citationCount": 3918,
+  "hIndex": 33
+ },
+ "2182282767": {
+  "authorId": "2182282767",
+  "name": "Feng Zhang",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 38,
+  "hIndex": 3
+ },
+ "2183731181": {
+  "authorId": "2183731181",
+  "name": "Xiaoyong Chen",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 17,
+  "hIndex": 2
+ },
+ "2184027883": {
+  "authorId": "2184027883",
+  "name": "Shi Cheng",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 23,
+  "hIndex": 2
+ },
+ "2184496033": {
+  "authorId": "2184496033",
+  "name": "Aixin Nian",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2184546868": {
+  "authorId": "2184546868",
+  "name": "Hui-Xue Zhou",
+  "affiliations": [],
+  "paperCount": 40,
+  "citationCount": 469,
+  "hIndex": 12
+ },
+ "2184708294": {
+  "authorId": "2184708294",
+  "name": "Yu Zhao",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2185053609": {
+  "authorId": "2185053609",
+  "name": "Tian-Qing Zhu",
+  "affiliations": [],
+  "paperCount": 149,
+  "citationCount": 1985,
+  "hIndex": 23
+ },
+ "2186220499": {
+  "authorId": "2186220499",
+  "name": "D. Javed",
+  "affiliations": [],
+  "paperCount": 22,
+  "citationCount": 212,
+  "hIndex": 9
+ },
+ "2187705776": {
+  "authorId": "2187705776",
+  "name": "Hai-Yan Zhao",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 276,
+  "hIndex": 9
+ },
+ "2189183211": {
+  "authorId": "2189183211",
+  "name": "Lidiia Ostyakova",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 65,
+  "hIndex": 4
+ },
+ "2191378737": {
+  "authorId": "2191378737",
+  "name": "Yi-Cheng Wang",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 114,
+  "hIndex": 6
+ },
+ "2191788816": {
+  "authorId": "2191788816",
+  "name": "Pan Liu",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 88,
+  "hIndex": 4
+ },
+ "2192514939": {
+  "authorId": "2192514939",
+  "name": "Yanghe Pan",
+  "affiliations": [],
+  "paperCount": 25,
+  "citationCount": 751,
+  "hIndex": 12
+ },
+ "2193452639": {
+  "authorId": "2193452639",
+  "name": "Yang Xiao",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 177,
+  "hIndex": 5
+ },
+ "2194277961": {
+  "authorId": "2194277961",
+  "name": "Yu-Qing Sun",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 38,
+  "hIndex": 3
+ },
+ "2195561": {
+  "authorId": "2195561",
+  "name": "G. Tong",
+  "affiliations": [],
+  "paperCount": 51,
+  "citationCount": 926,
+  "hIndex": 16
+ },
+ "2199184142": {
+  "authorId": "2199184142",
+  "name": "Chao-Peng Dong",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 199,
+  "hIndex": 6
+ },
+ "2200563019": {
+  "authorId": "2200563019",
+  "name": "Biao Zhao",
+  "affiliations": [],
+  "paperCount": 32,
+  "citationCount": 783,
+  "hIndex": 15
+ },
+ "2202521491": {
+  "authorId": "2202521491",
+  "name": "Bo Pan",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 273,
+  "hIndex": 10
+ },
+ "2204051777": {
+  "authorId": "2204051777",
+  "name": "Yusuke Sakai",
+  "affiliations": [],
+  "paperCount": 101,
+  "citationCount": 391,
+  "hIndex": 12
+ },
+ "2209334677": {
+  "authorId": "2209334677",
+  "name": "Chun Yu",
+  "affiliations": [],
+  "paperCount": 48,
+  "citationCount": 427,
+  "hIndex": 12
+ },
+ "2210048071": {
+  "authorId": "2210048071",
+  "name": "Hou-Qiang Li",
+  "affiliations": [],
+  "paperCount": 120,
+  "citationCount": 1826,
+  "hIndex": 23
+ },
+ "2212947025": {
+  "authorId": "2212947025",
+  "name": "Abish Kaladharan",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 16,
+  "hIndex": 2
+ },
+ "2213957455": {
+  "authorId": "2213957455",
+  "name": "A. Zhang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 48,
+  "hIndex": 4
+ },
+ "2214436448": {
+  "authorId": "2214436448",
+  "name": "Guangtao Xu",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 20,
+  "hIndex": 3
+ },
+ "2214739220": {
+  "authorId": "2214739220",
+  "name": "Hanfang Lyu",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 76,
+  "hIndex": 4
+ },
+ "2214862662": {
+  "authorId": "2214862662",
+  "name": "Xue-Fang Zhang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 5,
+  "hIndex": 1
+ },
+ "2216743899": {
+  "authorId": "2216743899",
+  "name": "Rong-Hao Pan",
+  "affiliations": [],
+  "paperCount": 68,
+  "citationCount": 300,
+  "hIndex": 9
+ },
+ "2218009361": {
+  "authorId": "2218009361",
+  "name": "Yongqiang Zhao",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 79,
+  "hIndex": 4
+ },
+ "2218196172": {
+  "authorId": "2218196172",
+  "name": "Pritika Ramu",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 65,
+  "hIndex": 4
+ },
+ "2218647765": {
+  "authorId": "2218647765",
+  "name": "Jing-Chang Chen",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 3203,
+  "hIndex": 11
+ },
+ "2219645456": {
+  "authorId": "2219645456",
+  "name": "Xiu-Rui Pan",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 176,
+  "hIndex": 6
+ },
+ "2220035399": {
+  "authorId": "2220035399",
+  "name": "Yu-Chen Peng",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 79,
+  "hIndex": 4
+ },
+ "2220380168": {
+  "authorId": "2220380168",
+  "name": "Yu Tian",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 488,
+  "hIndex": 7
+ },
+ "2221085603": {
+  "authorId": "2221085603",
+  "name": "Yanjun Sun",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 47,
+  "hIndex": 4
+ },
+ "2223153360": {
+  "authorId": "2223153360",
+  "name": "Kairan Sun",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 217,
+  "hIndex": 5
+ },
+ "2223290826": {
+  "authorId": "2223290826",
+  "name": "Yao Yao",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 467,
+  "hIndex": 7
+ },
+ "2224628705": {
+  "authorId": "2224628705",
+  "name": "Yuming Xiang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 40,
+  "hIndex": 3
+ },
+ "2229917086": {
+  "authorId": "2229917086",
+  "name": "Meng Li",
+  "affiliations": [],
+  "paperCount": 68,
+  "citationCount": 608,
+  "hIndex": 15
+ },
+ "2232798023": {
+  "authorId": "2232798023",
+  "name": "Yan-Hong Bai",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 160,
+  "hIndex": 5
+ },
+ "2232812992": {
+  "authorId": "2232812992",
+  "name": "Jin-Xin Shi",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 187,
+  "hIndex": 6
+ },
+ "2232824313": {
+  "authorId": "2232824313",
+  "name": "Lingxi Li",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 65,
+  "hIndex": 3
+ },
+ "2237401548": {
+  "authorId": "2237401548",
+  "name": "Xi Chen",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 53,
+  "hIndex": 4
+ },
+ "2237410946": {
+  "authorId": "2237410946",
+  "name": "Sha Guo",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 94,
+  "hIndex": 5
+ },
+ "2237507634": {
+  "authorId": "2237507634",
+  "name": "Jia-Wen Kang",
+  "affiliations": [],
+  "paperCount": 42,
+  "citationCount": 1803,
+  "hIndex": 20
+ },
+ "2237865625": {
+  "authorId": "2237865625",
+  "name": "Bo-Qi Chen",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 417,
+  "hIndex": 10
+ },
+ "2237932828": {
+  "authorId": "2237932828",
+  "name": "Yong-Bin Li",
+  "affiliations": [],
+  "paperCount": 57,
+  "citationCount": 1380,
+  "hIndex": 19
+ },
+ "2237947276": {
+  "authorId": "2237947276",
+  "name": "Jun-Qing Yu",
+  "affiliations": [],
+  "paperCount": 52,
+  "citationCount": 704,
+  "hIndex": 14
+ },
+ "2237951623": {
+  "authorId": "2237951623",
+  "name": "Jin-Yang Gao",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 672,
+  "hIndex": 13
+ },
+ "2238207927": {
+  "authorId": "2238207927",
+  "name": "Yi-Bing Zhan",
+  "affiliations": [],
+  "paperCount": 45,
+  "citationCount": 534,
+  "hIndex": 14
+ },
+ "2238713915": {
+  "authorId": "2238713915",
+  "name": "Yong-Bing Zhang",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 51,
+  "hIndex": 4
+ },
+ "2238732837": {
+  "authorId": "2238732837",
+  "name": "Neil Fox",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 54,
+  "hIndex": 2
+ },
+ "2238862997": {
+  "authorId": "2238862997",
+  "name": "Ting Liu",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 5007,
+  "hIndex": 9
+ },
+ "2238956327": {
+  "authorId": "2238956327",
+  "name": "Kai-Wen Tan",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 99,
+  "hIndex": 6
+ },
+ "2239176146": {
+  "authorId": "2239176146",
+  "name": "Qi-Yang Zhao",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 736,
+  "hIndex": 11
+ },
+ "2239934937": {
+  "authorId": "2239934937",
+  "name": "Jian-Zhou Feng",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 5,
+  "hIndex": 1
+ },
+ "2240131604": {
+  "authorId": "2240131604",
+  "name": "Jia-Yu Zhang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 12,
+  "hIndex": 1
+ },
+ "2242847688": {
+  "authorId": "2242847688",
+  "name": "Zhou Su",
+  "affiliations": [],
+  "paperCount": 44,
+  "citationCount": 663,
+  "hIndex": 12
+ },
+ "2242959628": {
+  "authorId": "2242959628",
+  "name": "Ze-Yu Che",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 35,
+  "hIndex": 4
+ },
+ "2243020029": {
+  "authorId": "2243020029",
+  "name": "Chao Yang",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 218,
+  "hIndex": 8
+ },
+ "2243488579": {
+  "authorId": "2243488579",
+  "name": "Mingjun Zhou",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2243650023": {
+  "authorId": "2243650023",
+  "name": "Wei Yang",
+  "affiliations": [],
+  "paperCount": 41,
+  "citationCount": 591,
+  "hIndex": 14
+ },
+ "2244357076": {
+  "authorId": "2244357076",
+  "name": "Wei-Nan Shi",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 270,
+  "hIndex": 8
+ },
+ "2244632352": {
+  "authorId": "2244632352",
+  "name": "Dong-Hong Liu",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 43,
+  "hIndex": 4
+ },
+ "2244667174": {
+  "authorId": "2244667174",
+  "name": "W. Wong",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 61,
+  "hIndex": 2
+ },
+ "2244690305": {
+  "authorId": "2244690305",
+  "name": "Weinan Zhang",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 1213,
+  "hIndex": 11
+ },
+ "2244691090": {
+  "authorId": "2244691090",
+  "name": "Yu-Cheng Wang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 36,
+  "hIndex": 2
+ },
+ "2247838930": {
+  "authorId": "2247838930",
+  "name": "Tao He",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 536,
+  "hIndex": 9
+ },
+ "2247852651": {
+  "authorId": "2247852651",
+  "name": "Bing Qin",
+  "affiliations": [],
+  "paperCount": 66,
+  "citationCount": 1071,
+  "hIndex": 16
+ },
+ "2247980601": {
+  "authorId": "2247980601",
+  "name": "Weihua Peng",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 4894,
+  "hIndex": 5
+ },
+ "2248142438": {
+  "authorId": "2248142438",
+  "name": "David Yang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 30,
+  "hIndex": 2
+ },
+ "2248172412": {
+  "authorId": "2248172412",
+  "name": "Haoran Kong",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 13,
+  "hIndex": 1
+ },
+ "2248317827": {
+  "authorId": "2248317827",
+  "name": "Sami Saadaoui",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 28,
+  "hIndex": 2
+ },
+ "2248673673": {
+  "authorId": "2248673673",
+  "name": "Weijiang Yu",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 5076,
+  "hIndex": 9
+ },
+ "2248832539": {
+  "authorId": "2248832539",
+  "name": "Wei Yang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 14,
+  "hIndex": 2
+ },
+ "2249533146": {
+  "authorId": "2249533146",
+  "name": "Rui Yan",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 175,
+  "hIndex": 7
+ },
+ "2249764692": {
+  "authorId": "2249764692",
+  "name": "Ming Wang",
+  "affiliations": [
+   "Northeastern University"
+  ],
+  "paperCount": 25,
+  "citationCount": 660,
+  "hIndex": 7
+ },
+ "2253232138": {
+  "authorId": "2253232138",
+  "name": "Dong-Yan Zhao",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 345,
+  "hIndex": 9
+ },
+ "2253859864": {
+  "authorId": "2253859864",
+  "name": "Dao-Yuan Wu",
+  "affiliations": [],
+  "paperCount": 52,
+  "citationCount": 1390,
+  "hIndex": 18
+ },
+ "2253923219": {
+  "authorId": "2253923219",
+  "name": "Wen-Tao Liu",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 603,
+  "hIndex": 10
+ },
+ "2255818124": {
+  "authorId": "2255818124",
+  "name": "Juan Yang",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 165,
+  "hIndex": 5
+ },
+ "2256344322": {
+  "authorId": "2256344322",
+  "name": "Xue-Bo Liu",
+  "affiliations": [],
+  "paperCount": 87,
+  "citationCount": 1744,
+  "hIndex": 21
+ },
+ "2256482083": {
+  "authorId": "2256482083",
+  "name": "Changjie Fan",
+  "affiliations": [],
+  "paperCount": 42,
+  "citationCount": 321,
+  "hIndex": 9
+ },
+ "2256529908": {
+  "authorId": "2256529908",
+  "name": "Xu Du",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 169,
+  "hIndex": 6
+ },
+ "2256768984": {
+  "authorId": "2256768984",
+  "name": "Haotian Wang",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 5044,
+  "hIndex": 8
+ },
+ "2256942819": {
+  "authorId": "2256942819",
+  "name": "Nancy F. Chen",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 96,
+  "hIndex": 3
+ },
+ "2257004102": {
+  "authorId": "2257004102",
+  "name": "Bing Qin",
+  "affiliations": [],
+  "paperCount": 46,
+  "citationCount": 5088,
+  "hIndex": 14
+ },
+ "2257014872": {
+  "authorId": "2257014872",
+  "name": "Xiaolin Xing",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 20,
+  "hIndex": 3
+ },
+ "2257015573": {
+  "authorId": "2257015573",
+  "name": "Wen-Han Chao",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2257036129": {
+  "authorId": "2257036129",
+  "name": "Tat-Seng Chua",
+  "affiliations": [],
+  "paperCount": 98,
+  "citationCount": 4575,
+  "hIndex": 36
+ },
+ "2257092967": {
+  "authorId": "2257092967",
+  "name": "Hao-Yu Xu",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 47,
+  "hIndex": 4
+ },
+ "2257098510": {
+  "authorId": "2257098510",
+  "name": "Ji-Hoon Park",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 65,
+  "hIndex": 3
+ },
+ "2257107375": {
+  "authorId": "2257107375",
+  "name": "Xian Zhou",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 4,
+  "hIndex": 1
+ },
+ "2257122746": {
+  "authorId": "2257122746",
+  "name": "Wenyang Gao",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 505,
+  "hIndex": 7
+ },
+ "2257127149": {
+  "authorId": "2257127149",
+  "name": "Xing Wang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 36,
+  "hIndex": 3
+ },
+ "2257373879": {
+  "authorId": "2257373879",
+  "name": "Hai Zhao",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 327,
+  "hIndex": 6
+ },
+ "2257387631": {
+  "authorId": "2257387631",
+  "name": "Yao-Hui Jin",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 720,
+  "hIndex": 6
+ },
+ "2257407873": {
+  "authorId": "2257407873",
+  "name": "Fei Huang",
+  "affiliations": [],
+  "paperCount": 29,
+  "citationCount": 2044,
+  "hIndex": 17
+ },
+ "2258415021": {
+  "authorId": "2258415021",
+  "name": "Yu Hong",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 42,
+  "hIndex": 4
+ },
+ "2258673220": {
+  "authorId": "2258673220",
+  "name": "Jun-Chao Wu",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 732,
+  "hIndex": 11
+ },
+ "2258697736": {
+  "authorId": "2258697736",
+  "name": "Xin-Yi Yang",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 177,
+  "hIndex": 6
+ },
+ "2258923993": {
+  "authorId": "2258923993",
+  "name": "Jun Huang",
+  "affiliations": [],
+  "paperCount": 45,
+  "citationCount": 423,
+  "hIndex": 9
+ },
+ "2259692615": {
+  "authorId": "2259692615",
+  "name": "Lei-Feng Guo",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 248,
+  "hIndex": 8
+ },
+ "2260166130": {
+  "authorId": "2260166130",
+  "name": "Chun-Miao Li",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 177,
+  "hIndex": 5
+ },
+ "2260340390": {
+  "authorId": "2260340390",
+  "name": "Iryna Gurevych",
+  "affiliations": [],
+  "paperCount": 143,
+  "citationCount": 2447,
+  "hIndex": 25
+ },
+ "2260453202": {
+  "authorId": "2260453202",
+  "name": "Bo Wang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 54,
+  "hIndex": 2
+ },
+ "2260652566": {
+  "authorId": "2260652566",
+  "name": "Kang-Yu Yuan",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 153,
+  "hIndex": 5
+ },
+ "2260667742": {
+  "authorId": "2260667742",
+  "name": "J. Visser",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 23,
+  "hIndex": 3
+ },
+ "2260703909": {
+  "authorId": "2260703909",
+  "name": "Hazem M. Abbas",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2260842324": {
+  "authorId": "2260842324",
+  "name": "Ning-Wei Wang",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 208,
+  "hIndex": 7
+ },
+ "2261069426": {
+  "authorId": "2261069426",
+  "name": "Yan Fan",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 37,
+  "hIndex": 3
+ },
+ "2261079941": {
+  "authorId": "2261079941",
+  "name": "Yong-Jie Zhou",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 45,
+  "hIndex": 4
+ },
+ "2261245503": {
+  "authorId": "2261245503",
+  "name": "Hong-Yu Yang",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 41,
+  "hIndex": 4
+ },
+ "2261364118": {
+  "authorId": "2261364118",
+  "name": "B. Gipp",
+  "affiliations": [],
+  "paperCount": 78,
+  "citationCount": 967,
+  "hIndex": 17
+ },
+ "2261364222": {
+  "authorId": "2261364222",
+  "name": "T. Ruas",
+  "affiliations": [],
+  "paperCount": 60,
+  "citationCount": 815,
+  "hIndex": 15
+ },
+ "2261392836": {
+  "authorId": "2261392836",
+  "name": "Jia-Wei Li",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 217,
+  "hIndex": 8
+ },
+ "2261393344": {
+  "authorId": "2261393344",
+  "name": "Yi-Zhe Yang",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 206,
+  "hIndex": 7
+ },
+ "2261393548": {
+  "authorId": "2261393548",
+  "name": "Yu-Hang Liu",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 165,
+  "hIndex": 5
+ },
+ "2261448070": {
+  "authorId": "2261448070",
+  "name": "Ying-Hao Li",
+  "affiliations": [],
+  "paperCount": 32,
+  "citationCount": 232,
+  "hIndex": 7
+ },
+ "2261476240": {
+  "authorId": "2261476240",
+  "name": "Rui Wang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 11,
+  "hIndex": 2
+ },
+ "2261685863": {
+  "authorId": "2261685863",
+  "name": "Wei Gao",
+  "affiliations": [],
+  "paperCount": 112,
+  "citationCount": 4085,
+  "hIndex": 26
+ },
+ "2261689091": {
+  "authorId": "2261689091",
+  "name": "Huashan Sun",
+  "affiliations": [
+   "Beijing Institute of Technology"
+  ],
+  "paperCount": 17,
+  "citationCount": 245,
+  "hIndex": 8
+ },
+ "2261742108": {
+  "authorId": "2261742108",
+  "name": "Jiaying Lu",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 122,
+  "hIndex": 4
+ },
+ "2262588928": {
+  "authorId": "2262588928",
+  "name": "Haoyu Liu",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 68,
+  "hIndex": 5
+ },
+ "2263105362": {
+  "authorId": "2263105362",
+  "name": "J. Sim",
+  "affiliations": [],
+  "paperCount": 29,
+  "citationCount": 125,
+  "hIndex": 6
+ },
+ "2263149583": {
+  "authorId": "2263149583",
+  "name": "Naren Ramakrishnan",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 360,
+  "hIndex": 8
+ },
+ "2263462640": {
+  "authorId": "2263462640",
+  "name": "Chen-Yang Ji",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 8,
+  "hIndex": 1
+ },
+ "2263468754": {
+  "authorId": "2263468754",
+  "name": "Qian-Li Ma",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 43,
+  "hIndex": 4
+ },
+ "2263515396": {
+  "authorId": "2263515396",
+  "name": "Zhi-Yuan Wei",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 233,
+  "hIndex": 7
+ },
+ "2263666764": {
+  "authorId": "2263666764",
+  "name": "Meiling Wang",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 21,
+  "hIndex": 4
+ },
+ "2263798415": {
+  "authorId": "2263798415",
+  "name": "Jing Sun",
+  "affiliations": [],
+  "paperCount": 25,
+  "citationCount": 246,
+  "hIndex": 7
+ },
+ "2263800857": {
+  "authorId": "2263800857",
+  "name": "D. Zeng",
+  "affiliations": [],
+  "paperCount": 45,
+  "citationCount": 142,
+  "hIndex": 7
+ },
+ "2263889882": {
+  "authorId": "2263889882",
+  "name": "Ze-Kun Yao",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 30,
+  "hIndex": 3
+ },
+ "2263979396": {
+  "authorId": "2263979396",
+  "name": "Prabhjeet Kaur",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 6,
+  "hIndex": 1
+ },
+ "2263994326": {
+  "authorId": "2263994326",
+  "name": "Xianhao Zhang",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 150,
+  "hIndex": 5
+ },
+ "2264317558": {
+  "authorId": "2264317558",
+  "name": "Xiong Liu",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 155,
+  "hIndex": 7
+ },
+ "2264451722": {
+  "authorId": "2264451722",
+  "name": "Mahmoud I. Khalil",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 11,
+  "hIndex": 2
+ },
+ "2264517271": {
+  "authorId": "2264517271",
+  "name": "Fan Yang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 10,
+  "hIndex": 3
+ },
+ "2264823705": {
+  "authorId": "2264823705",
+  "name": "Zhi-Hua Duan",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 184,
+  "hIndex": 7
+ },
+ "2265034750": {
+  "authorId": "2265034750",
+  "name": "Jia-Lin Wang",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 188,
+  "hIndex": 7
+ },
+ "2265294209": {
+  "authorId": "2265294209",
+  "name": "Liu-Yi Chen",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 248,
+  "hIndex": 4
+ },
+ "2265376545": {
+  "authorId": "2265376545",
+  "name": "Zheng-Yi Yang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 294,
+  "hIndex": 4
+ },
+ "2265457183": {
+  "authorId": "2265457183",
+  "name": "Wen-Ke Yang",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 283,
+  "hIndex": 5
+ },
+ "2265542714": {
+  "authorId": "2265542714",
+  "name": "Sizhao Li",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 35,
+  "hIndex": 2
+ },
+ "2265648617": {
+  "authorId": "2265648617",
+  "name": "Trung Bui",
+  "affiliations": [],
+  "paperCount": 55,
+  "citationCount": 771,
+  "hIndex": 12
+ },
+ "2265900833": {
+  "authorId": "2265900833",
+  "name": "Bo-Lin Ding",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 543,
+  "hIndex": 12
+ },
+ "2266302166": {
+  "authorId": "2266302166",
+  "name": "V. Balara",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 18,
+  "hIndex": 2
+ },
+ "2266365462": {
+  "authorId": "2266365462",
+  "name": "Siyuan Lu",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 62,
+  "hIndex": 5
+ },
+ "2266398849": {
+  "authorId": "2266398849",
+  "name": "Masanori Hirano",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 14,
+  "hIndex": 3
+ },
+ "2266470465": {
+  "authorId": "2266470465",
+  "name": "Zhi-Bo Man",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 85,
+  "hIndex": 5
+ },
+ "2266603332": {
+  "authorId": "2266603332",
+  "name": "Guo-Zheng Rao",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 40,
+  "hIndex": 4
+ },
+ "2266706285": {
+  "authorId": "2266706285",
+  "name": "Xiaohua Wang",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 163,
+  "hIndex": 7
+ },
+ "2266714135": {
+  "authorId": "2266714135",
+  "name": "Yixiao Wu",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 121,
+  "hIndex": 2
+ },
+ "2266807418": {
+  "authorId": "2266807418",
+  "name": "Taro Watanabe",
+  "affiliations": [],
+  "paperCount": 133,
+  "citationCount": 603,
+  "hIndex": 13
+ },
+ "2266811741": {
+  "authorId": "2266811741",
+  "name": "Yi-Hao Li",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 85,
+  "hIndex": 4
+ },
+ "2267024401": {
+  "authorId": "2267024401",
+  "name": "Yi-Hong Chen",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 72,
+  "hIndex": 5
+ },
+ "2267042346": {
+  "authorId": "2267042346",
+  "name": "Tianxu Li",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 24,
+  "hIndex": 2
+ },
+ "2267209046": {
+  "authorId": "2267209046",
+  "name": "Chong Feng",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 165,
+  "hIndex": 5
+ },
+ "2267384727": {
+  "authorId": "2267384727",
+  "name": "Gong-Shen Liu",
+  "affiliations": [],
+  "paperCount": 51,
+  "citationCount": 1193,
+  "hIndex": 12
+ },
+ "2267612969": {
+  "authorId": "2267612969",
+  "name": "Yoshimitsu Aoki",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 181,
+  "hIndex": 7
+ },
+ "2267639679": {
+  "authorId": "2267639679",
+  "name": "Lan Wang",
+  "affiliations": [],
+  "paperCount": 25,
+  "citationCount": 54,
+  "hIndex": 4
+ },
+ "2268082401": {
+  "authorId": "2268082401",
+  "name": "Wen-Jie Yu",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 101,
+  "hIndex": 6
+ },
+ "2268206109": {
+  "authorId": "2268206109",
+  "name": "Yong-Pan Sheng",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 155,
+  "hIndex": 3
+ },
+ "2268376059": {
+  "authorId": "2268376059",
+  "name": "E. Croxford",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 485,
+  "hIndex": 9
+ },
+ "2268377680": {
+  "authorId": "2268377680",
+  "name": "X. Jiang",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 48,
+  "hIndex": 4
+ },
+ "2268382859": {
+  "authorId": "2268382859",
+  "name": "Hao Feng",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 48,
+  "hIndex": 3
+ },
+ "2268456772": {
+  "authorId": "2268456772",
+  "name": "Zhu Han",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 63,
+  "hIndex": 4
+ },
+ "2268497100": {
+  "authorId": "2268497100",
+  "name": "Rui Wang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 143,
+  "hIndex": 2
+ },
+ "2268638120": {
+  "authorId": "2268638120",
+  "name": "Zhan-Yu Wang",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 176,
+  "hIndex": 7
+ },
+ "2268640133": {
+  "authorId": "2268640133",
+  "name": "Yi Yang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 48,
+  "hIndex": 3
+ },
+ "2268647775": {
+  "authorId": "2268647775",
+  "name": "Lin Xu",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 22,
+  "hIndex": 3
+ },
+ "2269018807": {
+  "authorId": "2269018807",
+  "name": "Kai-Xuan Li",
+  "affiliations": [],
+  "paperCount": 28,
+  "citationCount": 324,
+  "hIndex": 7
+ },
+ "2269459467": {
+  "authorId": "2269459467",
+  "name": "Bo Fu",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 14,
+  "hIndex": 2
+ },
+ "2269719967": {
+  "authorId": "2269719967",
+  "name": "Zi-Chao Li",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 177,
+  "hIndex": 8
+ },
+ "2269749522": {
+  "authorId": "2269749522",
+  "name": "Shuangtao Yang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 15,
+  "hIndex": 2
+ },
+ "2269766783": {
+  "authorId": "2269766783",
+  "name": "De-Gen Huang",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 77,
+  "hIndex": 4
+ },
+ "2269773814": {
+  "authorId": "2269773814",
+  "name": "Chen Lin",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 325,
+  "hIndex": 4
+ },
+ "2271564055": {
+  "authorId": "2271564055",
+  "name": "Hiroshi Sasaki",
+  "affiliations": [],
+  "paperCount": 27,
+  "citationCount": 958,
+  "hIndex": 12
+ },
+ "2271756505": {
+  "authorId": "2271756505",
+  "name": "Christophe Cruz",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 532,
+  "hIndex": 7
+ },
+ "2272053074": {
+  "authorId": "2272053074",
+  "name": "Ya-Ping Zhang",
+  "affiliations": [],
+  "paperCount": 29,
+  "citationCount": 229,
+  "hIndex": 9
+ },
+ "2273327961": {
+  "authorId": "2273327961",
+  "name": "Chen Qian",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 300,
+  "hIndex": 9
+ },
+ "2273328586": {
+  "authorId": "2273328586",
+  "name": "Hao-Ran Liao",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 42,
+  "hIndex": 3
+ },
+ "2273469623": {
+  "authorId": "2273469623",
+  "name": "Po Hu",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 17,
+  "hIndex": 2
+ },
+ "2273502823": {
+  "authorId": "2273502823",
+  "name": "Saba Munawar",
+  "affiliations": [],
+  "paperCount": 27,
+  "citationCount": 615,
+  "hIndex": 8
+ },
+ "2273558986": {
+  "authorId": "2273558986",
+  "name": "Cheng-Qing Zong",
+  "affiliations": [],
+  "paperCount": 55,
+  "citationCount": 376,
+  "hIndex": 11
+ },
+ "2273562679": {
+  "authorId": "2273562679",
+  "name": "Ping Luo",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 153,
+  "hIndex": 7
+ },
+ "2273586981": {
+  "authorId": "2273586981",
+  "name": "Xuanhong Li",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 10,
+  "hIndex": 2
+ },
+ "2273693564": {
+  "authorId": "2273693564",
+  "name": "Wen-Shuai Huo",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 40,
+  "hIndex": 3
+ },
+ "2273818058": {
+  "authorId": "2273818058",
+  "name": "Jinpeng Li",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 141,
+  "hIndex": 6
+ },
+ "2273913503": {
+  "authorId": "2273913503",
+  "name": "Feng Wang",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 31,
+  "hIndex": 3
+ },
+ "2273977295": {
+  "authorId": "2273977295",
+  "name": "Hui Wang",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 137,
+  "hIndex": 3
+ },
+ "2274052116": {
+  "authorId": "2274052116",
+  "name": "Peng Li",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 178,
+  "hIndex": 5
+ },
+ "2274090499": {
+  "authorId": "2274090499",
+  "name": "Zhi-Qiang Yu",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 5,
+  "hIndex": 2
+ },
+ "2274093523": {
+  "authorId": "2274093523",
+  "name": "Ting Liu",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 241,
+  "hIndex": 7
+ },
+ "2274097873": {
+  "authorId": "2274097873",
+  "name": "Cheng-Peng Fu",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 40,
+  "hIndex": 3
+ },
+ "2274278449": {
+  "authorId": "2274278449",
+  "name": "Sheng-Jin Wang",
+  "affiliations": [],
+  "paperCount": 18,
+  "citationCount": 141,
+  "hIndex": 5
+ },
+ "2274562434": {
+  "authorId": "2274562434",
+  "name": "Shao-Hua Hu",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 11,
+  "hIndex": 2
+ },
+ "2274777582": {
+  "authorId": "2274777582",
+  "name": "Yu Ji",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2275206828": {
+  "authorId": "2275206828",
+  "name": "J. Heer",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 431,
+  "hIndex": 6
+ },
+ "2275214810": {
+  "authorId": "2275214810",
+  "name": "Michelle S. Lam",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 478,
+  "hIndex": 3
+ },
+ "2275708825": {
+  "authorId": "2275708825",
+  "name": "L. Nóbrega",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 30,
+  "hIndex": 3
+ },
+ "2275777049": {
+  "authorId": "2275777049",
+  "name": "Xin Hu",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 29056,
+  "hIndex": 9
+ },
+ "2275957618": {
+  "authorId": "2275957618",
+  "name": "Zhendong Zhao",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 31,
+  "hIndex": 3
+ },
+ "2276043547": {
+  "authorId": "2276043547",
+  "name": "J. Caskey",
+  "affiliations": [],
+  "paperCount": 43,
+  "citationCount": 672,
+  "hIndex": 14
+ },
+ "2276204136": {
+  "authorId": "2276204136",
+  "name": "L. Martinez",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 21,
+  "hIndex": 3
+ },
+ "2276445350": {
+  "authorId": "2276445350",
+  "name": "Yuan-Chun Shi",
+  "affiliations": [],
+  "paperCount": 73,
+  "citationCount": 318,
+  "hIndex": 10
+ },
+ "2276486592": {
+  "authorId": "2276486592",
+  "name": "Lin-Lin Shen",
+  "affiliations": [],
+  "paperCount": 37,
+  "citationCount": 394,
+  "hIndex": 10
+ },
+ "2276767652": {
+  "authorId": "2276767652",
+  "name": "Dan Qu",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 53,
+  "hIndex": 4
+ },
+ "2277807785": {
+  "authorId": "2277807785",
+  "name": "Chenhao Wang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 7,
+  "hIndex": 2
+ },
+ "2278492370": {
+  "authorId": "2278492370",
+  "name": "Hui Wang",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 123,
+  "hIndex": 4
+ },
+ "2279314033": {
+  "authorId": "2279314033",
+  "name": "Jia-Bao Zhao",
+  "affiliations": [],
+  "paperCount": 39,
+  "citationCount": 702,
+  "hIndex": 13
+ },
+ "2279829955": {
+  "authorId": "2279829955",
+  "name": "Rui Zhang",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 422,
+  "hIndex": 8
+ },
+ "2280137293": {
+  "authorId": "2280137293",
+  "name": "Yizhou Shan",
+  "affiliations": [],
+  "paperCount": 22,
+  "citationCount": 866,
+  "hIndex": 12
+ },
+ "2280288248": {
+  "authorId": "2280288248",
+  "name": "Zhe-Wei Zhang",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 358,
+  "hIndex": 9
+ },
+ "2280875272": {
+  "authorId": "2280875272",
+  "name": "Yu-Jun Cheng",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 148,
+  "hIndex": 5
+ },
+ "2280887223": {
+  "authorId": "2280887223",
+  "name": "Xiao-Juan Ma",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 223,
+  "hIndex": 8
+ },
+ "2281042054": {
+  "authorId": "2281042054",
+  "name": "Ghada Khoriba",
+  "affiliations": [],
+  "paperCount": 69,
+  "citationCount": 938,
+  "hIndex": 14
+ },
+ "2281298707": {
+  "authorId": "2281298707",
+  "name": "Zheng-Tao Yu",
+  "affiliations": [],
+  "paperCount": 92,
+  "citationCount": 248,
+  "hIndex": 8
+ },
+ "2281692515": {
+  "authorId": "2281692515",
+  "name": "Ting Wang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2281788746": {
+  "authorId": "2281788746",
+  "name": "Yu-Qiang Sun",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 1056,
+  "hIndex": 9
+ },
+ "2281981461": {
+  "authorId": "2281981461",
+  "name": "Shi-Yong Xiong",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 11,
+  "hIndex": 1
+ },
+ "2282066775": {
+  "authorId": "2282066775",
+  "name": "Ning-Ran Li",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 84,
+  "hIndex": 5
+ },
+ "2282094227": {
+  "authorId": "2282094227",
+  "name": "Yang Gao",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 187,
+  "hIndex": 6
+ },
+ "2282499232": {
+  "authorId": "2282499232",
+  "name": "Yujin Zhou",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 13,
+  "hIndex": 2
+ },
+ "2282502885": {
+  "authorId": "2282502885",
+  "name": "Yue-Hong Sun",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 13,
+  "hIndex": 2
+ },
+ "2283081523": {
+  "authorId": "2283081523",
+  "name": "Chunlin Lu",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 35,
+  "hIndex": 3
+ },
+ "2283120760": {
+  "authorId": "2283120760",
+  "name": "Ahmed M. Darwish",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 30,
+  "hIndex": 2
+ },
+ "2283873756": {
+  "authorId": "2283873756",
+  "name": "Ao-Bo Deng",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 9,
+  "hIndex": 2
+ },
+ "2284028938": {
+  "authorId": "2284028938",
+  "name": "Min-Juan Wang",
+  "affiliations": [],
+  "paperCount": 35,
+  "citationCount": 1169,
+  "hIndex": 13
+ },
+ "2284066015": {
+  "authorId": "2284066015",
+  "name": "Aaron Roth",
+  "affiliations": [],
+  "paperCount": 25,
+  "citationCount": 190,
+  "hIndex": 8
+ },
+ "2284110739": {
+  "authorId": "2284110739",
+  "name": "Jie-Yi Chen",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 91,
+  "hIndex": 4
+ },
+ "2284123646": {
+  "authorId": "2284123646",
+  "name": "Jingyuan Hu",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 69,
+  "hIndex": 2
+ },
+ "2284188257": {
+  "authorId": "2284188257",
+  "name": "Wei Chen",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 279,
+  "hIndex": 9
+ },
+ "2284326786": {
+  "authorId": "2284326786",
+  "name": "Meng-Yuan Li",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 333,
+  "hIndex": 8
+ },
+ "2284332553": {
+  "authorId": "2284332553",
+  "name": "Hao Yin",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 21,
+  "hIndex": 3
+ },
+ "2284405052": {
+  "authorId": "2284405052",
+  "name": "Chuan Zhang",
+  "affiliations": [],
+  "paperCount": 44,
+  "citationCount": 349,
+  "hIndex": 11
+ },
+ "2285211195": {
+  "authorId": "2285211195",
+  "name": "Yu-Jie Zhang",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 18,
+  "hIndex": 3
+ },
+ "2285619817": {
+  "authorId": "2285619817",
+  "name": "Bo Cheng",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 52,
+  "hIndex": 4
+ },
+ "2285620471": {
+  "authorId": "2285620471",
+  "name": "E. Alonso",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 55,
+  "hIndex": 3
+ },
+ "2286121949": {
+  "authorId": "2286121949",
+  "name": "Xin Jiang",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 209,
+  "hIndex": 2
+ },
+ "2286406599": {
+  "authorId": "2286406599",
+  "name": "Zekang Yang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 32,
+  "hIndex": 2
+ },
+ "2288168524": {
+  "authorId": "2288168524",
+  "name": "M. Churpek",
+  "affiliations": [],
+  "paperCount": 41,
+  "citationCount": 708,
+  "hIndex": 10
+ },
+ "2288639567": {
+  "authorId": "2288639567",
+  "name": "V. M. Bogina",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2289025274": {
+  "authorId": "2289025274",
+  "name": "Varun Gupta",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 62,
+  "hIndex": 4
+ },
+ "2289902495": {
+  "authorId": "2289902495",
+  "name": "Ying Wen",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 525,
+  "hIndex": 7
+ },
+ "2290665572": {
+  "authorId": "2290665572",
+  "name": "Qiang Fan",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 54,
+  "hIndex": 3
+ },
+ "2290669152": {
+  "authorId": "2290669152",
+  "name": "Hyeonseob Nam",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 54,
+  "hIndex": 2
+ },
+ "2290764332": {
+  "authorId": "2290764332",
+  "name": "Matthias Hartung",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 41,
+  "hIndex": 3
+ },
+ "2290780769": {
+  "authorId": "2290780769",
+  "name": "Cornelius Starke-Knäusel",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 31,
+  "hIndex": 2
+ },
+ "2290869282": {
+  "authorId": "2290869282",
+  "name": "Yan Xiang",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 56,
+  "hIndex": 3
+ },
+ "2291032506": {
+  "authorId": "2291032506",
+  "name": "Liang He",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 318,
+  "hIndex": 7
+ },
+ "2291208389": {
+  "authorId": "2291208389",
+  "name": "Yi-Ming Cheng",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 54,
+  "hIndex": 3
+ },
+ "2291583762": {
+  "authorId": "2291583762",
+  "name": "Yan Huang",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 67,
+  "hIndex": 4
+ },
+ "2291726417": {
+  "authorId": "2291726417",
+  "name": "Jie Ma",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 313,
+  "hIndex": 4
+ },
+ "2291951505": {
+  "authorId": "2291951505",
+  "name": "Jun Liu",
+  "affiliations": [],
+  "paperCount": 22,
+  "citationCount": 170,
+  "hIndex": 7
+ },
+ "2291985714": {
+  "authorId": "2291985714",
+  "name": "Xu Li",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 14,
+  "hIndex": 1
+ },
+ "2291991750": {
+  "authorId": "2291991750",
+  "name": "Wen-Xiao Zhang",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 64,
+  "hIndex": 4
+ },
+ "2292027725": {
+  "authorId": "2292027725",
+  "name": "Shi-Wen Mao",
+  "affiliations": [],
+  "paperCount": 53,
+  "citationCount": 650,
+  "hIndex": 13
+ },
+ "2292198387": {
+  "authorId": "2292198387",
+  "name": "A. P. Uchoa",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 17,
+  "hIndex": 2
+ },
+ "2292340787": {
+  "authorId": "2292340787",
+  "name": "Jiangning Chen",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 9,
+  "hIndex": 1
+ },
+ "2292890623": {
+  "authorId": "2292890623",
+  "name": "Shan-Qing Guo",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 86,
+  "hIndex": 5
+ },
+ "2293292728": {
+  "authorId": "2293292728",
+  "name": "Huiling Qin",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 82,
+  "hIndex": 4
+ },
+ "2293320087": {
+  "authorId": "2293320087",
+  "name": "Shi Feng",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 206,
+  "hIndex": 8
+ },
+ "2294811220": {
+  "authorId": "2294811220",
+  "name": "Qiao Li",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 146,
+  "hIndex": 6
+ },
+ "2294933103": {
+  "authorId": "2294933103",
+  "name": "Hanwen Gu",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 183,
+  "hIndex": 1
+ },
+ "2294934728": {
+  "authorId": "2294934728",
+  "name": "Rafael Valencia-García",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 72,
+  "hIndex": 3
+ },
+ "2295092082": {
+  "authorId": "2295092082",
+  "name": "Joon Son Chung",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 72,
+  "hIndex": 3
+ },
+ "2296088249": {
+  "authorId": "2296088249",
+  "name": "Wen-Ning Hao",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 99,
+  "hIndex": 4
+ },
+ "2296407137": {
+  "authorId": "2296407137",
+  "name": "Xing-Hao Yang",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 53,
+  "hIndex": 3
+ },
+ "2296745808": {
+  "authorId": "2296745808",
+  "name": "Jing Ma",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 701,
+  "hIndex": 9
+ },
+ "2296751414": {
+  "authorId": "2296751414",
+  "name": "Le-Chao Cheng",
+  "affiliations": [],
+  "paperCount": 28,
+  "citationCount": 147,
+  "hIndex": 6
+ },
+ "2296991005": {
+  "authorId": "2296991005",
+  "name": "Richard Bowden",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 100,
+  "hIndex": 6
+ },
+ "2297250181": {
+  "authorId": "2297250181",
+  "name": "Fu-Chang Liu",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 27,
+  "hIndex": 3
+ },
+ "2297810683": {
+  "authorId": "2297810683",
+  "name": "Li Chen",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 49,
+  "hIndex": 4
+ },
+ "2298047366": {
+  "authorId": "2298047366",
+  "name": "Bin Gong",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 14,
+  "hIndex": 2
+ },
+ "2298048812": {
+  "authorId": "2298048812",
+  "name": "Cheng Tang",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 77,
+  "hIndex": 5
+ },
+ "2298212689": {
+  "authorId": "2298212689",
+  "name": "Di-Bin Zhou",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 37,
+  "hIndex": 3
+ },
+ "2298552787": {
+  "authorId": "2298552787",
+  "name": "Sourav Chakraborty",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 35,
+  "hIndex": 2
+ },
+ "2298857218": {
+  "authorId": "2298857218",
+  "name": "Xiaofeng Zhou",
+  "affiliations": [
+   "Beijing Institute of Technology"
+  ],
+  "paperCount": 5,
+  "citationCount": 150,
+  "hIndex": 4
+ },
+ "2299106618": {
+  "authorId": "2299106618",
+  "name": "Jun-Ze Li",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 150,
+  "hIndex": 6
+ },
+ "2299116803": {
+  "authorId": "2299116803",
+  "name": "Wen-Jie Zhao",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 20,
+  "hIndex": 2
+ },
+ "2299116895": {
+  "authorId": "2299116895",
+  "name": "Fu-Zhong Li",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 69,
+  "hIndex": 4
+ },
+ "2299184700": {
+  "authorId": "2299184700",
+  "name": "Jia-Xiong Hu",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 161,
+  "hIndex": 6
+ },
+ "2299910582": {
+  "authorId": "2299910582",
+  "name": "Yi-Ping Phoebe Chen",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 256,
+  "hIndex": 8
+ },
+ "2300249565": {
+  "authorId": "2300249565",
+  "name": "Zhen-Tao Xie",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 108,
+  "hIndex": 4
+ },
+ "2300431700": {
+  "authorId": "2300431700",
+  "name": "Zining Qin",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2300756": {
+  "authorId": "2300756",
+  "name": "Hidetaka Kamigaito",
+  "affiliations": [
+   "Nara Institute of Science and Technology"
+  ],
+  "paperCount": 151,
+  "citationCount": 1367,
+  "hIndex": 19
+ },
+ "2300959458": {
+  "authorId": "2300959458",
+  "name": "A. Nasution",
+  "affiliations": [],
+  "paperCount": 29,
+  "citationCount": 234,
+  "hIndex": 6
+ },
+ "2301053489": {
+  "authorId": "2301053489",
+  "name": "Steve Oney",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 150,
+  "hIndex": 5
+ },
+ "2301158773": {
+  "authorId": "2301158773",
+  "name": "Surbhi Goel",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 156,
+  "hIndex": 9
+ },
+ "2301212156": {
+  "authorId": "2301212156",
+  "name": "Xin T. Tong",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2301270990": {
+  "authorId": "2301270990",
+  "name": "Jiangze Han",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 16,
+  "hIndex": 3
+ },
+ "2301403292": {
+  "authorId": "2301403292",
+  "name": "Chuanyi Liu",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 152,
+  "hIndex": 7
+ },
+ "2301729195": {
+  "authorId": "2301729195",
+  "name": "Lian-Xi Wang",
+  "affiliations": [],
+  "paperCount": 52,
+  "citationCount": 317,
+  "hIndex": 7
+ },
+ "2301836243": {
+  "authorId": "2301836243",
+  "name": "Yu-Jia Huo",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 39,
+  "hIndex": 2
+ },
+ "2302012848": {
+  "authorId": "2302012848",
+  "name": "Hao Yang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 29,
+  "hIndex": 3
+ },
+ "2302128984": {
+  "authorId": "2302128984",
+  "name": "Zhuo-Wei Chen",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 19,
+  "hIndex": 3
+ },
+ "2302418895": {
+  "authorId": "2302418895",
+  "name": "Yongheng Zhang",
+  "affiliations": [],
+  "paperCount": 22,
+  "citationCount": 368,
+  "hIndex": 7
+ },
+ "2302560427": {
+  "authorId": "2302560427",
+  "name": "Leonardo Sanna",
+  "affiliations": [],
+  "paperCount": 25,
+  "citationCount": 44,
+  "hIndex": 4
+ },
+ "2302591649": {
+  "authorId": "2302591649",
+  "name": "Ming Qian",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 17,
+  "hIndex": 2
+ },
+ "2302621309": {
+  "authorId": "2302621309",
+  "name": "Yi Tan",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 16,
+  "hIndex": 2
+ },
+ "2302802601": {
+  "authorId": "2302802601",
+  "name": "Himanshu Maheshwari",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 62,
+  "hIndex": 4
+ },
+ "2303413831": {
+  "authorId": "2303413831",
+  "name": "Ya-Xiong Wang",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 148,
+  "hIndex": 7
+ },
+ "2303604": {
+  "authorId": "2303604",
+  "name": "Li-Ting Hu",
+  "affiliations": [],
+  "paperCount": 37,
+  "citationCount": 812,
+  "hIndex": 13
+ },
+ "2303893459": {
+  "authorId": "2303893459",
+  "name": "Zi-Qi Wang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 20,
+  "hIndex": 2
+ },
+ "2303899237": {
+  "authorId": "2303899237",
+  "name": "Yiming Xu",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 17,
+  "hIndex": 2
+ },
+ "2304140923": {
+  "authorId": "2304140923",
+  "name": "Xiujun Wang",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 83,
+  "hIndex": 4
+ },
+ "2304151710": {
+  "authorId": "2304151710",
+  "name": "Yu Zheng",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 5,
+  "hIndex": 2
+ },
+ "2304296464": {
+  "authorId": "2304296464",
+  "name": "Qianwen Wang",
+  "affiliations": [
+   "Hong Kong University of Science and Technology",
+   "Harvard Medical School",
+   "University of Minnesota, Twin Cities"
+  ],
+  "paperCount": 29,
+  "citationCount": 1312,
+  "hIndex": 17
+ },
+ "2304431752": {
+  "authorId": "2304431752",
+  "name": "Qian Ruan",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 132,
+  "hIndex": 5
+ },
+ "2304901412": {
+  "authorId": "2304901412",
+  "name": "Xiaoxi Sun",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 40,
+  "hIndex": 2
+ },
+ "2305366139": {
+  "authorId": "2305366139",
+  "name": "Tuğçe Kızıltepe",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 24,
+  "hIndex": 3
+ },
+ "2305827694": {
+  "authorId": "2305827694",
+  "name": "Jia-Qi Yang",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 112,
+  "hIndex": 4
+ },
+ "2306269360": {
+  "authorId": "2306269360",
+  "name": "Yang Zhang",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 13,
+  "hIndex": 1
+ },
+ "2306748729": {
+  "authorId": "2306748729",
+  "name": "Hao-Ye Tian",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 366,
+  "hIndex": 8
+ },
+ "2307074207": {
+  "authorId": "2307074207",
+  "name": "Nan-Kai Lin",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 8,
+  "hIndex": 2
+ },
+ "2307182155": {
+  "authorId": "2307182155",
+  "name": "Ming Xu",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 435,
+  "hIndex": 7
+ },
+ "2307388742": {
+  "authorId": "2307388742",
+  "name": "Ji-Nan Xu",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 80,
+  "hIndex": 5
+ },
+ "2307403518": {
+  "authorId": "2307403518",
+  "name": "Zhao-Yun Ding",
+  "affiliations": [],
+  "paperCount": 37,
+  "citationCount": 39,
+  "hIndex": 3
+ },
+ "2307556686": {
+  "authorId": "2307556686",
+  "name": "Ruo-Xuan Wang",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 51,
+  "hIndex": 4
+ },
+ "2308047292": {
+  "authorId": "2308047292",
+  "name": "Yu-Xin Huang",
+  "affiliations": [],
+  "paperCount": 27,
+  "citationCount": 39,
+  "hIndex": 4
+ },
+ "2308064445": {
+  "authorId": "2308064445",
+  "name": "Yan-Tuan Xian",
+  "affiliations": [],
+  "paperCount": 28,
+  "citationCount": 37,
+  "hIndex": 4
+ },
+ "2308143174": {
+  "authorId": "2308143174",
+  "name": "Qijie Fan",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 20,
+  "hIndex": 1
+ },
+ "2308226431": {
+  "authorId": "2308226431",
+  "name": "Xuan Chen",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 20,
+  "hIndex": 1
+ },
+ "2308241695": {
+  "authorId": "2308241695",
+  "name": "Jiushun Ma",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 9,
+  "hIndex": 1
+ },
+ "2308481182": {
+  "authorId": "2308481182",
+  "name": "Tanalp Ağustoslu",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2308481338": {
+  "authorId": "2308481338",
+  "name": "Tomás Bernal-Beltrán",
+  "affiliations": [
+   "Universidad de Murcia"
+  ],
+  "paperCount": 33,
+  "citationCount": 66,
+  "hIndex": 4
+ },
+ "2309019902": {
+  "authorId": "2309019902",
+  "name": "Bo-Wen Ren",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 138,
+  "hIndex": 4
+ },
+ "2309481944": {
+  "authorId": "2309481944",
+  "name": "Lars Benedikt Kaesberg",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 209,
+  "hIndex": 6
+ },
+ "2309685369": {
+  "authorId": "2309685369",
+  "name": "Zhenyu Zhong",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 155,
+  "hIndex": 4
+ },
+ "2309789118": {
+  "authorId": "2309789118",
+  "name": "Cui-Yun Gao",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 57,
+  "hIndex": 4
+ },
+ "2310650774": {
+  "authorId": "2310650774",
+  "name": "Ru Zhang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 21,
+  "hIndex": 2
+ },
+ "2310653867": {
+  "authorId": "2310653867",
+  "name": "Gen Li",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 54,
+  "hIndex": 4
+ },
+ "2310842426": {
+  "authorId": "2310842426",
+  "name": "Mingrui Xu",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 21,
+  "hIndex": 2
+ },
+ "2311117882": {
+  "authorId": "2311117882",
+  "name": "Yue Zhang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2311152189": {
+  "authorId": "2311152189",
+  "name": "Yang Chen",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 8,
+  "hIndex": 2
+ },
+ "2311421236": {
+  "authorId": "2311421236",
+  "name": "Li-Jie Su",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 103,
+  "hIndex": 5
+ },
+ "2311452460": {
+  "authorId": "2311452460",
+  "name": "Jing-Yi You",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 32,
+  "hIndex": 3
+ },
+ "2311846296": {
+  "authorId": "2311846296",
+  "name": "Hao-Miao Yang",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 96,
+  "hIndex": 5
+ },
+ "2312096666": {
+  "authorId": "2312096666",
+  "name": "Yu-Qi Zhao",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 53,
+  "hIndex": 3
+ },
+ "2312726096": {
+  "authorId": "2312726096",
+  "name": "O. Akinseloyin",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 45,
+  "hIndex": 3
+ },
+ "2312820323": {
+  "authorId": "2312820323",
+  "name": "Sonu Kumar",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 79,
+  "hIndex": 3
+ },
+ "2313135680": {
+  "authorId": "2313135680",
+  "name": "Xiao-Yang Liu",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 14,
+  "hIndex": 3
+ },
+ "2313265675": {
+  "authorId": "2313265675",
+  "name": "Ze-Cheng Li",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 283,
+  "hIndex": 6
+ },
+ "2314031740": {
+  "authorId": "2314031740",
+  "name": "Abdul Muqsit Abbasi",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2314118585": {
+  "authorId": "2314118585",
+  "name": "Ning Yu",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 51,
+  "hIndex": 3
+ },
+ "2314321834": {
+  "authorId": "2314321834",
+  "name": "Ying-Kai Dong",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 68,
+  "hIndex": 3
+ },
+ "2314546326": {
+  "authorId": "2314546326",
+  "name": "Sheng-Wen Liang",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 189,
+  "hIndex": 5
+ },
+ "2314942737": {
+  "authorId": "2314942737",
+  "name": "Guan-Hua Chen",
+  "affiliations": [],
+  "paperCount": 104,
+  "citationCount": 926,
+  "hIndex": 15
+ },
+ "2315310497": {
+  "authorId": "2315310497",
+  "name": "Saba Ghanbari Haez",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 20,
+  "hIndex": 3
+ },
+ "2315312663": {
+  "authorId": "2315312663",
+  "name": "Vasily Konovalov",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 33,
+  "hIndex": 4
+ },
+ "2315456964": {
+  "authorId": "2315456964",
+  "name": "Qi-Wen Wang",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 40,
+  "hIndex": 3
+ },
+ "2315457": {
+  "authorId": "2315457",
+  "name": "Kazuma Kadowaki",
+  "affiliations": [
+   "The Japan Research Institute, Limited"
+  ],
+  "paperCount": 20,
+  "citationCount": 83,
+  "hIndex": 4
+ },
+ "2315895785": {
+  "authorId": "2315895785",
+  "name": "Junxia Ma",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 45,
+  "hIndex": 4
+ },
+ "2315965347": {
+  "authorId": "2315965347",
+  "name": "Changjiang Wang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 26,
+  "hIndex": 3
+ },
+ "2316061396": {
+  "authorId": "2316061396",
+  "name": "Yue Qiu",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 77,
+  "hIndex": 5
+ },
+ "2316447969": {
+  "authorId": "2316447969",
+  "name": "Ran Liu",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 25,
+  "hIndex": 2
+ },
+ "2316529701": {
+  "authorId": "2316529701",
+  "name": "Cherodeep Goswami",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 431,
+  "hIndex": 9
+ },
+ "2316529929": {
+  "authorId": "2316529929",
+  "name": "Frank J. Liao",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 336,
+  "hIndex": 6
+ },
+ "2316632839": {
+  "authorId": "2316632839",
+  "name": "Xing-Peng Si",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 121,
+  "hIndex": 2
+ },
+ "2316667994": {
+  "authorId": "2316667994",
+  "name": "Yang Deng",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 195,
+  "hIndex": 5
+ },
+ "2316692356": {
+  "authorId": "2316692356",
+  "name": "Yuhao Ye",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 122,
+  "hIndex": 2
+ },
+ "2316779863": {
+  "authorId": "2316779863",
+  "name": "Bin Xu",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 225,
+  "hIndex": 6
+ },
+ "2316785910": {
+  "authorId": "2316785910",
+  "name": "Ji-Yu Guo",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 232,
+  "hIndex": 4
+ },
+ "2316789934": {
+  "authorId": "2316789934",
+  "name": "Yiguan Lin",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 194,
+  "hIndex": 5
+ },
+ "2316895725": {
+  "authorId": "2316895725",
+  "name": "Hong Nguyen",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 52,
+  "hIndex": 5
+ },
+ "2317013622": {
+  "authorId": "2317013622",
+  "name": "Edward Y. Chang",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 539,
+  "hIndex": 6
+ },
+ "2317021969": {
+  "authorId": "2317021969",
+  "name": "R. Kumar",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 174,
+  "hIndex": 6
+ },
+ "2317473208": {
+  "authorId": "2317473208",
+  "name": "Xilin Zhang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 17,
+  "hIndex": 1
+ },
+ "2317893993": {
+  "authorId": "2317893993",
+  "name": "Shen Gao",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 104,
+  "hIndex": 5
+ },
+ "2318915565": {
+  "authorId": "2318915565",
+  "name": "Xiaocheng Ma",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 16,
+  "hIndex": 2
+ },
+ "2318951047": {
+  "authorId": "2318951047",
+  "name": "Zi-Jian Zhang",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 192,
+  "hIndex": 7
+ },
+ "2319250141": {
+  "authorId": "2319250141",
+  "name": "Ming Li",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 93,
+  "hIndex": 3
+ },
+ "2319628790": {
+  "authorId": "2319628790",
+  "name": "Xiaobin Ren",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 20,
+  "hIndex": 3
+ },
+ "2320257199": {
+  "authorId": "2320257199",
+  "name": "Ruiqing Yan",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 8,
+  "hIndex": 2
+ },
+ "2320311025": {
+  "authorId": "2320311025",
+  "name": "Endian Li",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 129,
+  "hIndex": 5
+ },
+ "2320320752": {
+  "authorId": "2320320752",
+  "name": "Xiao-Lin Wang",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 158,
+  "hIndex": 5
+ },
+ "2320363820": {
+  "authorId": "2320363820",
+  "name": "Yi-Fu Tang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 23,
+  "hIndex": 3
+ },
+ "2320447713": {
+  "authorId": "2320447713",
+  "name": "Qifeng Su",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 17,
+  "hIndex": 2
+ },
+ "2320468085": {
+  "authorId": "2320468085",
+  "name": "Li-Ting Pai",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 5,
+  "hIndex": 1
+ },
+ "2320625991": {
+  "authorId": "2320625991",
+  "name": "Hassan Berry",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2320716512": {
+  "authorId": "2320716512",
+  "name": "Zhicong Wu",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 6,
+  "hIndex": 1
+ },
+ "2320745556": {
+  "authorId": "2320745556",
+  "name": "Xiaodong Shi",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2320840386": {
+  "authorId": "2320840386",
+  "name": "Rishita Emandi",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 4,
+  "hIndex": 1
+ },
+ "2320852658": {
+  "authorId": "2320852658",
+  "name": "Xiang-Jian He",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 101,
+  "hIndex": 3
+ },
+ "2320927212": {
+  "authorId": "2320927212",
+  "name": "Zhiqiang Ren",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 60,
+  "hIndex": 4
+ },
+ "2321556674": {
+  "authorId": "2321556674",
+  "name": "Mathieu Ravaut",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 60,
+  "hIndex": 4
+ },
+ "2321659459": {
+  "authorId": "2321659459",
+  "name": "Tianyi Wang",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 108,
+  "hIndex": 4
+ },
+ "2321666639": {
+  "authorId": "2321666639",
+  "name": "Haiping Wang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 20,
+  "hIndex": 2
+ },
+ "2321871394": {
+  "authorId": "2321871394",
+  "name": "Kei Nakagawa",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 11,
+  "hIndex": 3
+ },
+ "2321983047": {
+  "authorId": "2321983047",
+  "name": "Shijie Guo",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 48,
+  "hIndex": 4
+ },
+ "2322361429": {
+  "authorId": "2322361429",
+  "name": "Liang Ding",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 169,
+  "hIndex": 6
+ },
+ "2322453403": {
+  "authorId": "2322453403",
+  "name": "Shuyuan Zhang",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 44,
+  "hIndex": 4
+ },
+ "2322558652": {
+  "authorId": "2322558652",
+  "name": "Jie Zhang",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 177,
+  "hIndex": 4
+ },
+ "2322610220": {
+  "authorId": "2322610220",
+  "name": "Yilin Zhao",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2322648718": {
+  "authorId": "2322648718",
+  "name": "Hang Li",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 33,
+  "hIndex": 3
+ },
+ "2322869769": {
+  "authorId": "2322869769",
+  "name": "Tuohetiyaer Yeerpan",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2323107727": {
+  "authorId": "2323107727",
+  "name": "Geng-Feng Zheng",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 600,
+  "hIndex": 5
+ },
+ "2323373362": {
+  "authorId": "2323373362",
+  "name": "E. First",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 282,
+  "hIndex": 4
+ },
+ "2323375266": {
+  "authorId": "2323375266",
+  "name": "Nicholas Pellegrino",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 294,
+  "hIndex": 5
+ },
+ "2323440412": {
+  "authorId": "2323440412",
+  "name": "Karen K. Wong",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 340,
+  "hIndex": 5
+ },
+ "2323656751": {
+  "authorId": "2323656751",
+  "name": "Rui Tang",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 73,
+  "hIndex": 4
+ },
+ "2323785747": {
+  "authorId": "2323785747",
+  "name": "Xiaogang Zang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2324113672": {
+  "authorId": "2324113672",
+  "name": "T. Tao",
+  "affiliations": [],
+  "paperCount": 72,
+  "citationCount": 299,
+  "hIndex": 8
+ },
+ "2324897296": {
+  "authorId": "2324897296",
+  "name": "Ming Liu",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 5,
+  "hIndex": 2
+ },
+ "2324988885": {
+  "authorId": "2324988885",
+  "name": "Long-Tao Zhu",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 14,
+  "hIndex": 2
+ },
+ "2325125234": {
+  "authorId": "2325125234",
+  "name": "Lecheng Yan",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 63,
+  "hIndex": 5
+ },
+ "2325754971": {
+  "authorId": "2325754971",
+  "name": "Longyin Zou",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2325984737": {
+  "authorId": "2325984737",
+  "name": "Li Shen",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 77,
+  "hIndex": 3
+ },
+ "2326297398": {
+  "authorId": "2326297398",
+  "name": "Yan Zhong",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 4945,
+  "hIndex": 7
+ },
+ "2326535568": {
+  "authorId": "2326535568",
+  "name": "Alfina Robi’ah Adawiyah",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 6,
+  "hIndex": 2
+ },
+ "2326544934": {
+  "authorId": "2326544934",
+  "name": "Ahmad Syafran",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2326545051": {
+  "authorId": "2326545051",
+  "name": "Dinda Sekar Octavianti",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2327003662": {
+  "authorId": "2327003662",
+  "name": "Yan-Xin Zhang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2327109901": {
+  "authorId": "2327109901",
+  "name": "Xin Ma",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 18,
+  "hIndex": 1
+ },
+ "2327225203": {
+  "authorId": "2327225203",
+  "name": "Sreela B",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 13,
+  "hIndex": 2
+ },
+ "2327761410": {
+  "authorId": "2327761410",
+  "name": "S. Farooq",
+  "affiliations": [],
+  "paperCount": 29,
+  "citationCount": 80,
+  "hIndex": 5
+ },
+ "2327844084": {
+  "authorId": "2327844084",
+  "name": "Yao-Li Xu",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 90,
+  "hIndex": 5
+ },
+ "2327995656": {
+  "authorId": "2327995656",
+  "name": "Minghao Wu",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 164,
+  "hIndex": 6
+ },
+ "2328022626": {
+  "authorId": "2328022626",
+  "name": "Hao-Dong Wang",
+  "affiliations": [],
+  "paperCount": 24,
+  "citationCount": 258,
+  "hIndex": 7
+ },
+ "2328073893": {
+  "authorId": "2328073893",
+  "name": "Jodi Schneider",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 88,
+  "hIndex": 4
+ },
+ "2328133758": {
+  "authorId": "2328133758",
+  "name": "Jian Wang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 9,
+  "hIndex": 2
+ },
+ "2328428602": {
+  "authorId": "2328428602",
+  "name": "Haiyang Wang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 66,
+  "hIndex": 2
+ },
+ "2328436495": {
+  "authorId": "2328436495",
+  "name": "Brian W. Patterson",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 233,
+  "hIndex": 6
+ },
+ "2328616016": {
+  "authorId": "2328616016",
+  "name": "Lin-Han Zhang",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 196,
+  "hIndex": 6
+ },
+ "2329245663": {
+  "authorId": "2329245663",
+  "name": "M. Gayathri",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 35,
+  "hIndex": 3
+ },
+ "2329728359": {
+  "authorId": "2329728359",
+  "name": "Chi Zhu",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 7,
+  "hIndex": 1
+ },
+ "2329775584": {
+  "authorId": "2329775584",
+  "name": "Yunsick Sung",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 69,
+  "hIndex": 6
+ },
+ "2329870921": {
+  "authorId": "2329870921",
+  "name": "Ke-Xin Liu",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 195,
+  "hIndex": 5
+ },
+ "2330198000": {
+  "authorId": "2330198000",
+  "name": "Yang Liu",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 230,
+  "hIndex": 7
+ },
+ "2330978188": {
+  "authorId": "2330978188",
+  "name": "Ke Zhou",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 121,
+  "hIndex": 5
+ },
+ "2331049993": {
+  "authorId": "2331049993",
+  "name": "Qingshuai Feng",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 15,
+  "hIndex": 3
+ },
+ "2331143136": {
+  "authorId": "2331143136",
+  "name": "Libo Qin",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 50,
+  "hIndex": 3
+ },
+ "2331267125": {
+  "authorId": "2331267125",
+  "name": "Jie Chu",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 63,
+  "hIndex": 2
+ },
+ "2331365662": {
+  "authorId": "2331365662",
+  "name": "Derek F. Wong",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 123,
+  "hIndex": 1
+ },
+ "2331367576": {
+  "authorId": "2331367576",
+  "name": "Le Huang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 26,
+  "hIndex": 2
+ },
+ "2331376878": {
+  "authorId": "2331376878",
+  "name": "Jinran Wang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 98,
+  "hIndex": 2
+ },
+ "2331456443": {
+  "authorId": "2331456443",
+  "name": "Yi Tang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 30,
+  "hIndex": 3
+ },
+ "2331628440": {
+  "authorId": "2331628440",
+  "name": "Shuda Zhou",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 43,
+  "hIndex": 1
+ },
+ "2332323192": {
+  "authorId": "2332323192",
+  "name": "Jin Zhong",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2332560055": {
+  "authorId": "2332560055",
+  "name": "Jia-Yi He",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 282,
+  "hIndex": 10
+ },
+ "2333410913": {
+  "authorId": "2333410913",
+  "name": "Guo-Lin Huang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 106,
+  "hIndex": 5
+ },
+ "2333426417": {
+  "authorId": "2333426417",
+  "name": "Xinheng Lyu",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 115,
+  "hIndex": 4
+ },
+ "2333521509": {
+  "authorId": "2333521509",
+  "name": "Jia Li",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 60,
+  "hIndex": 4
+ },
+ "2333552495": {
+  "authorId": "2333552495",
+  "name": "Mei-Dan Ding",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 221,
+  "hIndex": 8
+ },
+ "2333651958": {
+  "authorId": "2333651958",
+  "name": "Ming-Chao Wan",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 81,
+  "hIndex": 3
+ },
+ "2333885359": {
+  "authorId": "2333885359",
+  "name": "Yu-Ci Liang",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 130,
+  "hIndex": 4
+ },
+ "2334166292": {
+  "authorId": "2334166292",
+  "name": "Jiajun Zhang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 7,
+  "hIndex": 2
+ },
+ "2334695407": {
+  "authorId": "2334695407",
+  "name": "Chuancai Zhang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 5,
+  "hIndex": 2
+ },
+ "2334736117": {
+  "authorId": "2334736117",
+  "name": "Kaiyuan Yang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 5,
+  "hIndex": 2
+ },
+ "2334926208": {
+  "authorId": "2334926208",
+  "name": "Margaret A. McIntee",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 22,
+  "hIndex": 2
+ },
+ "2335504826": {
+  "authorId": "2335504826",
+  "name": "Zhipeng Hu",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 20,
+  "hIndex": 3
+ },
+ "2336368395": {
+  "authorId": "2336368395",
+  "name": "Xing Hu",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2336558692": {
+  "authorId": "2336558692",
+  "name": "Wenzhuang Sun",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2336866300": {
+  "authorId": "2336866300",
+  "name": "Xu Wang",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 58,
+  "hIndex": 5
+ },
+ "2337391327": {
+  "authorId": "2337391327",
+  "name": "Jia-Liang Lu",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2338346101": {
+  "authorId": "2338346101",
+  "name": "Wen Wu",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 51,
+  "hIndex": 4
+ },
+ "2338415358": {
+  "authorId": "2338415358",
+  "name": "Xin Shu",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 38,
+  "hIndex": 4
+ },
+ "2338535131": {
+  "authorId": "2338535131",
+  "name": "Xu-Shuo Tang",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 40,
+  "hIndex": 4
+ },
+ "2338670159": {
+  "authorId": "2338670159",
+  "name": "Zhiqiang Chen",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 14,
+  "hIndex": 2
+ },
+ "2338710866": {
+  "authorId": "2338710866",
+  "name": "Yu-Tong Guo",
+  "affiliations": [],
+  "paperCount": 35,
+  "citationCount": 180,
+  "hIndex": 6
+ },
+ "2338963142": {
+  "authorId": "2338963142",
+  "name": "Daokun Zhang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 72,
+  "hIndex": 3
+ },
+ "2339467966": {
+  "authorId": "2339467966",
+  "name": "Seong-Whan Lee",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 32,
+  "hIndex": 3
+ },
+ "2339471979": {
+  "authorId": "2339471979",
+  "name": "Yu-Xiao Fei",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 16,
+  "hIndex": 3
+ },
+ "2340214775": {
+  "authorId": "2340214775",
+  "name": "Miranda Schnier",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 193,
+  "hIndex": 3
+ },
+ "2340399701": {
+  "authorId": "2340399701",
+  "name": "Chengbo He",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 49,
+  "hIndex": 4
+ },
+ "2340442": {
+  "authorId": "2340442",
+  "name": "K. Schaaff",
+  "affiliations": [],
+  "paperCount": 35,
+  "citationCount": 754,
+  "hIndex": 11
+ },
+ "2341396684": {
+  "authorId": "2341396684",
+  "name": "Jungwoo Shim",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 6,
+  "hIndex": 2
+ },
+ "2341876626": {
+  "authorId": "2341876626",
+  "name": "Xian-Liang Xia",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2342374785": {
+  "authorId": "2342374785",
+  "name": "Chuanhong Fang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 19,
+  "hIndex": 2
+ },
+ "2342394916": {
+  "authorId": "2342394916",
+  "name": "Ming Liu",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 9,
+  "hIndex": 1
+ },
+ "2342638892": {
+  "authorId": "2342638892",
+  "name": "Jiabao Ma",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 70,
+  "hIndex": 4
+ },
+ "2342650992": {
+  "authorId": "2342650992",
+  "name": "Kepeng Wu",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 130,
+  "hIndex": 3
+ },
+ "2342770339": {
+  "authorId": "2342770339",
+  "name": "Yi Li",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 21,
+  "hIndex": 3
+ },
+ "2342806983": {
+  "authorId": "2342806983",
+  "name": "Jingdong Guo",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 11,
+  "hIndex": 3
+ },
+ "2342894884": {
+  "authorId": "2342894884",
+  "name": "You-Yuan Lin",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 5,
+  "hIndex": 2
+ },
+ "2343273985": {
+  "authorId": "2343273985",
+  "name": "Zhi-Geng Pan",
+  "affiliations": [],
+  "paperCount": 22,
+  "citationCount": 46,
+  "hIndex": 4
+ },
+ "2343711884": {
+  "authorId": "2343711884",
+  "name": "Wei-Jia Jia",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 372,
+  "hIndex": 5
+ },
+ "2343735640": {
+  "authorId": "2343735640",
+  "name": "Sining Li",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 40,
+  "hIndex": 4
+ },
+ "2343832457": {
+  "authorId": "2343832457",
+  "name": "S. G",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2344078767": {
+  "authorId": "2344078767",
+  "name": "Jia-Hui Geng",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 146,
+  "hIndex": 8
+ },
+ "2344254392": {
+  "authorId": "2344254392",
+  "name": "Dan Qu",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 8,
+  "hIndex": 2
+ },
+ "2344268855": {
+  "authorId": "2344268855",
+  "name": "Wei Wei",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 85,
+  "hIndex": 5
+ },
+ "2344561782": {
+  "authorId": "2344561782",
+  "name": "Ziqi Chen",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 171,
+  "hIndex": 5
+ },
+ "2344584596": {
+  "authorId": "2344584596",
+  "name": "Yan-Li Ji",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2344843034": {
+  "authorId": "2344843034",
+  "name": "Xiang Li",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 17,
+  "hIndex": 2
+ },
+ "2344962379": {
+  "authorId": "2344962379",
+  "name": "Xianhui Sun",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 63,
+  "hIndex": 1
+ },
+ "2344965458": {
+  "authorId": "2344965458",
+  "name": "Yongsheng Ma",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 68,
+  "hIndex": 2
+ },
+ "2345018343": {
+  "authorId": "2345018343",
+  "name": "Ramesh Dadi",
+  "affiliations": [],
+  "paperCount": 39,
+  "citationCount": 51,
+  "hIndex": 3
+ },
+ "2345188013": {
+  "authorId": "2345188013",
+  "name": "Yunho Maeng",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 34,
+  "hIndex": 3
+ },
+ "2345332686": {
+  "authorId": "2345332686",
+  "name": "Yuqin Zhang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 20,
+  "hIndex": 1
+ },
+ "2345334942": {
+  "authorId": "2345334942",
+  "name": "Aiqun Ma",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 63,
+  "hIndex": 1
+ },
+ "2345411903": {
+  "authorId": "2345411903",
+  "name": "Zhuo Chen",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 7,
+  "hIndex": 1
+ },
+ "2345961411": {
+  "authorId": "2345961411",
+  "name": "Hanjing Wang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 92,
+  "hIndex": 2
+ },
+ "2346284440": {
+  "authorId": "2346284440",
+  "name": "DongGeon Lee",
+  "affiliations": [
+   "Pohang University of Science and Technology, POSTECH"
+  ],
+  "paperCount": 12,
+  "citationCount": 69,
+  "hIndex": 5
+ },
+ "2346676636": {
+  "authorId": "2346676636",
+  "name": "Yue Zhang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 98,
+  "hIndex": 4
+ },
+ "2346796": {
+  "authorId": "2346796",
+  "name": "M. Dragoni",
+  "affiliations": [],
+  "paperCount": 252,
+  "citationCount": 2983,
+  "hIndex": 28
+ },
+ "2346986424": {
+  "authorId": "2346986424",
+  "name": "Ming-Chen Ju",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 46,
+  "hIndex": 5
+ },
+ "2348073843": {
+  "authorId": "2348073843",
+  "name": "Lin-Jing Li",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 26,
+  "hIndex": 3
+ },
+ "2348139959": {
+  "authorId": "2348139959",
+  "name": "Bihan Xu",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 76,
+  "hIndex": 3
+ },
+ "2348164024": {
+  "authorId": "2348164024",
+  "name": "Yohei Murakami",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 66,
+  "hIndex": 4
+ },
+ "2348306474": {
+  "authorId": "2348306474",
+  "name": "Li-Min Sun",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 45,
+  "hIndex": 4
+ },
+ "2348441764": {
+  "authorId": "2348441764",
+  "name": "Yang-Yang Zhuang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 74,
+  "hIndex": 2
+ },
+ "2348586267": {
+  "authorId": "2348586267",
+  "name": "Wenjia Jiang",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 220,
+  "hIndex": 6
+ },
+ "2348746574": {
+  "authorId": "2348746574",
+  "name": "Chi Zhang",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 143,
+  "hIndex": 4
+ },
+ "2349733149": {
+  "authorId": "2349733149",
+  "name": "Wei Wang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 18,
+  "hIndex": 2
+ },
+ "2350064204": {
+  "authorId": "2350064204",
+  "name": "Liang He",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 11,
+  "hIndex": 2
+ },
+ "2350316905": {
+  "authorId": "2350316905",
+  "name": "Huachen Tan",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 9,
+  "hIndex": 2
+ },
+ "2350433425": {
+  "authorId": "2350433425",
+  "name": "Zhi-Hao Zhu",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2350512544": {
+  "authorId": "2350512544",
+  "name": "Xin Wu",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 22,
+  "hIndex": 2
+ },
+ "2350868141": {
+  "authorId": "2350868141",
+  "name": "Chenyang Lyu",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 330,
+  "hIndex": 6
+ },
+ "2350969125": {
+  "authorId": "2350969125",
+  "name": "Shen-Geng Tang",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 172,
+  "hIndex": 8
+ },
+ "2350992851": {
+  "authorId": "2350992851",
+  "name": "Chengjie Sun",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 9,
+  "hIndex": 2
+ },
+ "2351054203": {
+  "authorId": "2351054203",
+  "name": "Ahjeong Park",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 15,
+  "hIndex": 2
+ },
+ "2351059117": {
+  "authorId": "2351059117",
+  "name": "Brian Felipe Keith-Norambuena",
+  "affiliations": [
+   "Universidad Católica del Norte"
+  ],
+  "paperCount": 62,
+  "citationCount": 851,
+  "hIndex": 17
+ },
+ "2351102805": {
+  "authorId": "2351102805",
+  "name": "Ruobei Zhang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 32,
+  "hIndex": 3
+ },
+ "2351145962": {
+  "authorId": "2351145962",
+  "name": "Hyeri Lee",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 27,
+  "hIndex": 2
+ },
+ "2351280": {
+  "authorId": "2351280",
+  "name": "A. Mayampurath",
+  "affiliations": [],
+  "paperCount": 143,
+  "citationCount": 3477,
+  "hIndex": 32
+ },
+ "2352271504": {
+  "authorId": "2352271504",
+  "name": "Edward Fish",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 110,
+  "hIndex": 7
+ },
+ "23523733": {
+  "authorId": "23523733",
+  "name": "Ziyang Luo",
+  "affiliations": [
+   "Hong Kong Baptist University"
+  ],
+  "paperCount": 57,
+  "citationCount": 3481,
+  "hIndex": 21
+ },
+ "2352572524": {
+  "authorId": "2352572524",
+  "name": "Bin Liu",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 26,
+  "hIndex": 3
+ },
+ "2352676668": {
+  "authorId": "2352676668",
+  "name": "Jian-Xiang Wei",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2352700909": {
+  "authorId": "2352700909",
+  "name": "Sungwoo Kim",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 31,
+  "hIndex": 3
+ },
+ "2352738869": {
+  "authorId": "2352738869",
+  "name": "J. van de Weijer",
+  "affiliations": [],
+  "paperCount": 124,
+  "citationCount": 836,
+  "hIndex": 13
+ },
+ "2352753651": {
+  "authorId": "2352753651",
+  "name": "Hong-Ru Xiao",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 21,
+  "hIndex": 2
+ },
+ "2353704156": {
+  "authorId": "2353704156",
+  "name": "Wenwen Du",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 4,
+  "hIndex": 1
+ },
+ "2354340288": {
+  "authorId": "2354340288",
+  "name": "Yun-Peng Zhai",
+  "affiliations": [],
+  "paperCount": 22,
+  "citationCount": 434,
+  "hIndex": 12
+ },
+ "2354423027": {
+  "authorId": "2354423027",
+  "name": "Susumu Takeuchi",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 7,
+  "hIndex": 1
+ },
+ "2355244029": {
+  "authorId": "2355244029",
+  "name": "Yu-An Tan",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 21,
+  "hIndex": 3
+ },
+ "2355353909": {
+  "authorId": "2355353909",
+  "name": "Richang Hong",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 13,
+  "hIndex": 2
+ },
+ "2355381059": {
+  "authorId": "2355381059",
+  "name": "D. M. Schmidt",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 11,
+  "hIndex": 2
+ },
+ "2356037853": {
+  "authorId": "2356037853",
+  "name": "Sheng-Lin Zhang",
+  "affiliations": [],
+  "paperCount": 43,
+  "citationCount": 191,
+  "hIndex": 9
+ },
+ "2356553301": {
+  "authorId": "2356553301",
+  "name": "Du-Yi Pan",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 47,
+  "hIndex": 3
+ },
+ "2356609747": {
+  "authorId": "2356609747",
+  "name": "Jing Tang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 7,
+  "hIndex": 1
+ },
+ "2357334502": {
+  "authorId": "2357334502",
+  "name": "Jun Yan",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 6,
+  "hIndex": 2
+ },
+ "2357365086": {
+  "authorId": "2357365086",
+  "name": "Bo Wang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 24,
+  "hIndex": 3
+ },
+ "2357722319": {
+  "authorId": "2357722319",
+  "name": "Siqi Wang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 14,
+  "hIndex": 3
+ },
+ "2358784292": {
+  "authorId": "2358784292",
+  "name": "Zi-Qi Pan",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 40,
+  "hIndex": 3
+ },
+ "2359147700": {
+  "authorId": "2359147700",
+  "name": "Nicholas X. Wang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 5,
+  "hIndex": 1
+ },
+ "2359634715": {
+  "authorId": "2359634715",
+  "name": "Klara M. Gutekunst",
+  "affiliations": [
+   "University of Kassel"
+  ],
+  "paperCount": 4,
+  "citationCount": 8,
+  "hIndex": 1
+ },
+ "2359679438": {
+  "authorId": "2359679438",
+  "name": "Dafu Su",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 18,
+  "hIndex": 1
+ },
+ "2361875619": {
+  "authorId": "2361875619",
+  "name": "Zijian Peng",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 51,
+  "hIndex": 5
+ },
+ "2362314049": {
+  "authorId": "2362314049",
+  "name": "Joey Tianyi Zhou",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 97,
+  "hIndex": 7
+ },
+ "2362920774": {
+  "authorId": "2362920774",
+  "name": "Teng Mao",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 6,
+  "hIndex": 1
+ },
+ "2363422121": {
+  "authorId": "2363422121",
+  "name": "Jing Du",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 7,
+  "hIndex": 1
+ },
+ "2365460016": {
+  "authorId": "2365460016",
+  "name": "Zhenya Huang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 81,
+  "hIndex": 3
+ },
+ "2366236359": {
+  "authorId": "2366236359",
+  "name": "Priya Pitre",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 101,
+  "hIndex": 4
+ },
+ "2366450787": {
+  "authorId": "2366450787",
+  "name": "Xuan Wang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 131,
+  "hIndex": 4
+ },
+ "2366646181": {
+  "authorId": "2366646181",
+  "name": "Cheng Chen",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 584,
+  "hIndex": 4
+ },
+ "2367201765": {
+  "authorId": "2367201765",
+  "name": "Wei-Qiang Wang",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 41,
+  "hIndex": 4
+ },
+ "2367707357": {
+  "authorId": "2367707357",
+  "name": "A. Mohamed",
+  "affiliations": [],
+  "paperCount": 47,
+  "citationCount": 137,
+  "hIndex": 5
+ },
+ "2367741291": {
+  "authorId": "2367741291",
+  "name": "Dániel Varró",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 17,
+  "hIndex": 3
+ },
+ "2367875478": {
+  "authorId": "2367875478",
+  "name": "Cheng Xiong",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 63,
+  "hIndex": 3
+ },
+ "2368789603": {
+  "authorId": "2368789603",
+  "name": "Jin Dong",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 79,
+  "hIndex": 3
+ },
+ "2370083065": {
+  "authorId": "2370083065",
+  "name": "Chun-Lin Li",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 35,
+  "hIndex": 2
+ },
+ "2370137710": {
+  "authorId": "2370137710",
+  "name": "Sayuri Shelley",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2371144978": {
+  "authorId": "2371144978",
+  "name": "Jun-Qi Yang",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 111,
+  "hIndex": 7
+ },
+ "2372187444": {
+  "authorId": "2372187444",
+  "name": "Rui-Zhe Li",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 53,
+  "hIndex": 5
+ },
+ "2372187591": {
+  "authorId": "2372187591",
+  "name": "Jingbao Luo",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2372721713": {
+  "authorId": "2372721713",
+  "name": "Minglu Zhu",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2372825857": {
+  "authorId": "2372825857",
+  "name": "Pan Hao",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 43,
+  "hIndex": 3
+ },
+ "2373402274": {
+  "authorId": "2373402274",
+  "name": "Nicholas Hinds",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "2373573276": {
+  "authorId": "2373573276",
+  "name": "Ye Liu",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 483,
+  "hIndex": 7
+ },
+ "2373575859": {
+  "authorId": "2373575859",
+  "name": "Gang Li",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2373913565": {
+  "authorId": "2373913565",
+  "name": "Yi-Tong Ma",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 51,
+  "hIndex": 3
+ },
+ "2374348837": {
+  "authorId": "2374348837",
+  "name": "Jian-Xiong Guo",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2375822396": {
+  "authorId": "2375822396",
+  "name": "Jiahao Hua",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 19,
+  "hIndex": 1
+ },
+ "2375824691": {
+  "authorId": "2375824691",
+  "name": "Yuxuan Zhang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 10,
+  "hIndex": 1
+ },
+ "2376127094": {
+  "authorId": "2376127094",
+  "name": "Shan Huang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 4,
+  "hIndex": 1
+ },
+ "2376527185": {
+  "authorId": "2376527185",
+  "name": "Yi Yu",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 214,
+  "hIndex": 7
+ },
+ "2378603908": {
+  "authorId": "2378603908",
+  "name": "Zi-Yao Wang",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 101,
+  "hIndex": 5
+ },
+ "2379335619": {
+  "authorId": "2379335619",
+  "name": "Folake Giwa",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2379335864": {
+  "authorId": "2379335864",
+  "name": "Adegoke Gabriel",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 4,
+  "hIndex": 2
+ },
+ "2379340202": {
+  "authorId": "2379340202",
+  "name": "R. Hassan",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2380094604": {
+  "authorId": "2380094604",
+  "name": "Wen Han",
+  "affiliations": [],
+  "paperCount": 7,
+  "citationCount": 60,
+  "hIndex": 3
+ },
+ "2381725385": {
+  "authorId": "2381725385",
+  "name": "Ritvik Choudhary",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 21,
+  "hIndex": 3
+ },
+ "2384520879": {
+  "authorId": "2384520879",
+  "name": "Rina Na",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 21,
+  "hIndex": 1
+ },
+ "2385101623": {
+  "authorId": "2385101623",
+  "name": "Xiao-Long Wang",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 102,
+  "hIndex": 6
+ },
+ "2385479738": {
+  "authorId": "2385479738",
+  "name": "Tian Hou",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 23,
+  "hIndex": 2
+ },
+ "2385675591": {
+  "authorId": "2385675591",
+  "name": "Asad Anwer",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2385675891": {
+  "authorId": "2385675891",
+  "name": "Bahram K. Baloch",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 15,
+  "hIndex": 1
+ },
+ "2385682911": {
+  "authorId": "2385682911",
+  "name": "Ibrahim Chhipa",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2385733250": {
+  "authorId": "2385733250",
+  "name": "Sundar Ali",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2385974041": {
+  "authorId": "2385974041",
+  "name": "Yongjin Lee",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 10,
+  "hIndex": 2
+ },
+ "2387092859": {
+  "authorId": "2387092859",
+  "name": "Daniel Schneider",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 7,
+  "hIndex": 2
+ },
+ "2387248471": {
+  "authorId": "2387248471",
+  "name": "Heval Atas Guvenilir",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 14,
+  "hIndex": 2
+ },
+ "2387299230": {
+  "authorId": "2387299230",
+  "name": "B. Zhang",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 36,
+  "hIndex": 3
+ },
+ "2389573141": {
+  "authorId": "2389573141",
+  "name": "Xiao-Zhou Liu",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 88,
+  "hIndex": 3
+ },
+ "2390190611": {
+  "authorId": "2390190611",
+  "name": "Carlo E. T. Oliveira",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 4,
+  "hIndex": 2
+ },
+ "2391755768": {
+  "authorId": "2391755768",
+  "name": "Ying Qin",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2391922307": {
+  "authorId": "2391922307",
+  "name": "Min Li",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 35,
+  "hIndex": 3
+ },
+ "2391978653": {
+  "authorId": "2391978653",
+  "name": "Neel V. Parpia",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2392438250": {
+  "authorId": "2392438250",
+  "name": "Zhi-Xuan Wang",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2392791598": {
+  "authorId": "2392791598",
+  "name": "Luísa Marschhausen",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2392821097": {
+  "authorId": "2392821097",
+  "name": "Ze-Hui Liang",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 55,
+  "hIndex": 4
+ },
+ "2392886029": {
+  "authorId": "2392886029",
+  "name": "Weifeng Lv",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 14,
+  "hIndex": 2
+ },
+ "2393007832": {
+  "authorId": "2393007832",
+  "name": "Tsukasa Yoshida",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2393130999": {
+  "authorId": "2393130999",
+  "name": "M. G. Abinaya",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2393976590": {
+  "authorId": "2393976590",
+  "name": "Sina Alizadeh Tabrizi",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 7,
+  "hIndex": 2
+ },
+ "2394141157": {
+  "authorId": "2394141157",
+  "name": "Shen-Dong Gao",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2395331127": {
+  "authorId": "2395331127",
+  "name": "Shuai-Shuai Zhou",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 32,
+  "hIndex": 3
+ },
+ "2396072950": {
+  "authorId": "2396072950",
+  "name": "Shaomeng Yang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2397579864": {
+  "authorId": "2397579864",
+  "name": "Jiaming Luo",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2398607335": {
+  "authorId": "2398607335",
+  "name": "Huan Liu",
+  "affiliations": [],
+  "paperCount": 39,
+  "citationCount": 385,
+  "hIndex": 7
+ },
+ "2398759298": {
+  "authorId": "2398759298",
+  "name": "Hui Zhang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 15,
+  "hIndex": 2
+ },
+ "2399050635": {
+  "authorId": "2399050635",
+  "name": "Panja Naga Lamxi",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2399255615": {
+  "authorId": "2399255615",
+  "name": "Miaoran Li",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 7,
+  "hIndex": 1
+ },
+ "2399638773": {
+  "authorId": "2399638773",
+  "name": "Yanchao Lou",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2399641441": {
+  "authorId": "2399641441",
+  "name": "Ashish Avasthi",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 13,
+  "hIndex": 2
+ },
+ "2401300375": {
+  "authorId": "2401300375",
+  "name": "Xijing Wang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2402247652": {
+  "authorId": "2402247652",
+  "name": "Valentin Scourneau",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2403096591": {
+  "authorId": "2403096591",
+  "name": "Yi Li",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 7,
+  "hIndex": 1
+ },
+ "2403578344": {
+  "authorId": "2403578344",
+  "name": "Min Zhang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 5,
+  "hIndex": 2
+ },
+ "2403828124": {
+  "authorId": "2403828124",
+  "name": "Sheng Wang",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 8,
+  "hIndex": 1
+ },
+ "2403985955": {
+  "authorId": "2403985955",
+  "name": "Aaryan D. Parikh",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2404525190": {
+  "authorId": "2404525190",
+  "name": "Kirthika Senathiraja",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2405084477": {
+  "authorId": "2405084477",
+  "name": "Zheng-Yi Yang",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 45,
+  "hIndex": 5
+ },
+ "2405504573": {
+  "authorId": "2405504573",
+  "name": "Wen-Xi Li",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 21,
+  "hIndex": 2
+ },
+ "2405739970": {
+  "authorId": "2405739970",
+  "name": "Qing Li",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 18,
+  "hIndex": 1
+ },
+ "2406011613": {
+  "authorId": "2406011613",
+  "name": "Yao Li",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 8,
+  "hIndex": 1
+ },
+ "2406587969": {
+  "authorId": "2406587969",
+  "name": "Luis F. Becerra-Monsalve",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2407647986": {
+  "authorId": "2407647986",
+  "name": "Yang Cheng",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 10,
+  "hIndex": 1
+ },
+ "2408067269": {
+  "authorId": "2408067269",
+  "name": "David Ginola",
+  "affiliations": [],
+  "paperCount": 10,
+  "citationCount": 15,
+  "hIndex": 2
+ },
+ "2409659": {
+  "authorId": "2409659",
+  "name": "Sheng-Xiang Gao",
+  "affiliations": [],
+  "paperCount": 160,
+  "citationCount": 830,
+  "hIndex": 15
+ },
+ "2413086213": {
+  "authorId": "2413086213",
+  "name": "Fabian Menne",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2419567013": {
+  "authorId": "2419567013",
+  "name": "Yuhang Ju",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2420256581": {
+  "authorId": "2420256581",
+  "name": "Xiao Yuan",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2420508237": {
+  "authorId": "2420508237",
+  "name": "Yi Sun",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 6,
+  "hIndex": 2
+ },
+ "2427516": {
+  "authorId": "2427516",
+  "name": "Chen-Hui Chu",
+  "affiliations": [],
+  "paperCount": 202,
+  "citationCount": 3503,
+  "hIndex": 25
+ },
+ "2457771028": {
+  "authorId": "2457771028",
+  "name": "Jianwei Li",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 21,
+  "hIndex": 2
+ },
+ "2462276": {
+  "authorId": "2462276",
+  "name": "Franck Dernoncourt",
+  "affiliations": [
+   "Adobe Research"
+  ],
+  "paperCount": 221,
+  "citationCount": 9750,
+  "hIndex": 43
+ },
+ "2462288046": {
+  "authorId": "2462288046",
+  "name": "Nichoas X. Wang",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2462787293": {
+  "authorId": "2462787293",
+  "name": "Yi-Dong He",
+  "affiliations": [],
+  "paperCount": 35,
+  "citationCount": 176,
+  "hIndex": 7
+ },
+ "2467874219": {
+  "authorId": "2467874219",
+  "name": "Y. Ding",
+  "affiliations": [],
+  "paperCount": 6,
+  "citationCount": 5,
+  "hIndex": 1
+ },
+ "2470789236": {
+  "authorId": "2470789236",
+  "name": "Zhongfeng Wang",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 34,
+  "hIndex": 2
+ },
+ "2478238726": {
+  "authorId": "2478238726",
+  "name": "T. Zoller",
+  "affiliations": [],
+  "paperCount": 17,
+  "citationCount": 231,
+  "hIndex": 7
+ },
+ "2478982355": {
+  "authorId": "2478982355",
+  "name": "Le Li",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 58,
+  "hIndex": 4
+ },
+ "2479469389": {
+  "authorId": "2479469389",
+  "name": "Yu-Feng Chen",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 3,
+  "hIndex": 1
+ },
+ "2481972866": {
+  "authorId": "2481972866",
+  "name": "Анна Ивановна Михайлова",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 14,
+  "hIndex": 1
+ },
+ "2489775": {
+  "authorId": "2489775",
+  "name": "K. Machová",
+  "affiliations": [],
+  "paperCount": 83,
+  "citationCount": 606,
+  "hIndex": 11
+ },
+ "2498487188": {
+  "authorId": "2498487188",
+  "name": "Areeb Ur Rehman",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2498695993": {
+  "authorId": "2498695993",
+  "name": "Marcos Antonio de Almeida",
+  "affiliations": [],
+  "paperCount": 27,
+  "citationCount": 305,
+  "hIndex": 4
+ },
+ "2498887901": {
+  "authorId": "2498887901",
+  "name": "Frederik Van De Putte",
+  "affiliations": [],
+  "paperCount": 81,
+  "citationCount": 729,
+  "hIndex": 14
+ },
+ "2504355717": {
+  "authorId": "2504355717",
+  "name": "Xi Li",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 15,
+  "hIndex": 2
+ },
+ "2505690615": {
+  "authorId": "2505690615",
+  "name": "Meryem Tasyurek",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 13,
+  "hIndex": 1
+ },
+ "2507636114": {
+  "authorId": "2507636114",
+  "name": "Xin Wang",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 449,
+  "hIndex": 10
+ },
+ "2517954688": {
+  "authorId": "2517954688",
+  "name": "Xi Wang",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2518416997": {
+  "authorId": "2518416997",
+  "name": "Yi Cao",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 78,
+  "hIndex": 3
+ },
+ "2522161155": {
+  "authorId": "2522161155",
+  "name": "S. Matthews",
+  "affiliations": [],
+  "paperCount": 5,
+  "citationCount": 7,
+  "hIndex": 1
+ },
+ "2525279442": {
+  "authorId": "2525279442",
+  "name": "Kua Chene",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 4,
+  "hIndex": 1
+ },
+ "2527790115": {
+  "authorId": "2527790115",
+  "name": "Sutrishna Sen",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2531157977": {
+  "authorId": "2531157977",
+  "name": "Xin-Ran Yu",
+  "affiliations": [],
+  "paperCount": 3,
+  "citationCount": 11,
+  "hIndex": 1
+ },
+ "2535024401": {
+  "authorId": "2535024401",
+  "name": "Matt Turner",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 21,
+  "hIndex": 1
+ },
+ "2543179917": {
+  "authorId": "2543179917",
+  "name": "Pranshu Gaur",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 4,
+  "hIndex": 1
+ },
+ "2546532": {
+  "authorId": "2546532",
+  "name": "Adarsha S. Bajracharya",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 178,
+  "hIndex": 8
+ },
+ "2546595": {
+  "authorId": "2546595",
+  "name": "Simone Magnolini",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 171,
+  "hIndex": 8
+ },
+ "2546930555": {
+  "authorId": "2546930555",
+  "name": "Ayano Ide",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2551048358": {
+  "authorId": "2551048358",
+  "name": "Dogukan Ayhan",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2551199686": {
+  "authorId": "2551199686",
+  "name": "Amir Feizpour",
+  "affiliations": [],
+  "paperCount": 4,
+  "citationCount": 3193,
+  "hIndex": 3
+ },
+ "2551439219": {
+  "authorId": "2551439219",
+  "name": "Machiko Toyoda",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2551735954": {
+  "authorId": "2551735954",
+  "name": "Meghan Reilly",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 36,
+  "hIndex": 1
+ },
+ "2555823547": {
+  "authorId": "2555823547",
+  "name": "Harry Walsh",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 158,
+  "hIndex": 7
+ },
+ "2556411168": {
+  "authorId": "2556411168",
+  "name": "Asma Zoghlami",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2556768315": {
+  "authorId": "2556768315",
+  "name": "A. Makeeva",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2570071203": {
+  "authorId": "2570071203",
+  "name": "Y. Padma",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2572496931": {
+  "authorId": "2572496931",
+  "name": "Kauthar Giwa",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 2,
+  "hIndex": 1
+ },
+ "2576859565": {
+  "authorId": "2576859565",
+  "name": "Dongrub Rinchen",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 1,
+  "hIndex": 1
+ },
+ "2579970": {
+  "authorId": "2579970",
+  "name": "Lina Bariah",
+  "affiliations": [],
+  "paperCount": 114,
+  "citationCount": 3045,
+  "hIndex": 30
+ },
+ "2585286611": {
+  "authorId": "2585286611",
+  "name": "Surekha Rohidas Patil",
+  "affiliations": [],
+  "paperCount": 1,
+  "citationCount": 0,
+  "hIndex": 0
+ },
+ "2610876": {
+  "authorId": "2610876",
+  "name": "Zhiwei He",
+  "affiliations": [
+   "Shanghai Jiao Tong University"
+  ],
+  "paperCount": 9,
+  "citationCount": 1964,
+  "hIndex": 7
+ },
+ "2626599": {
+  "authorId": "2626599",
+  "name": "Henning Wachsmuth",
+  "affiliations": [
+   "Leibniz University Hannover"
+  ],
+  "paperCount": 167,
+  "citationCount": 5371,
+  "hIndex": 40
+ },
+ "26673675": {
+  "authorId": "26673675",
+  "name": "Nuo Qun",
+  "affiliations": [],
+  "paperCount": 50,
+  "citationCount": 106,
+  "hIndex": 5
+ },
+ "2674998": {
+  "authorId": "2674998",
+  "name": "Xiao-Cheng Feng",
+  "affiliations": [],
+  "paperCount": 146,
+  "citationCount": 13717,
+  "hIndex": 36
+ },
+ "27085617": {
+  "authorId": "27085617",
+  "name": "Yuri Lima",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 357,
+  "hIndex": 7
+ },
+ "2708940": {
+  "authorId": "2708940",
+  "name": "Shafiq R. Joty",
+  "affiliations": [],
+  "paperCount": 389,
+  "citationCount": 24948,
+  "hIndex": 67
+ },
+ "2754865": {
+  "authorId": "2754865",
+  "name": "E. Rashed",
+  "affiliations": [],
+  "paperCount": 148,
+  "citationCount": 2092,
+  "hIndex": 24
+ },
+ "27670133": {
+  "authorId": "27670133",
+  "name": "Winda Monika",
+  "affiliations": [],
+  "paperCount": 37,
+  "citationCount": 119,
+  "hIndex": 6
+ },
+ "2775310": {
+  "authorId": "2775310",
+  "name": "Liancheng Yang",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 274,
+  "hIndex": 7
+ },
+ "2776924": {
+  "authorId": "2776924",
+  "name": "Davide Ceolin",
+  "affiliations": [],
+  "paperCount": 89,
+  "citationCount": 733,
+  "hIndex": 15
+ },
+ "2841988": {
+  "authorId": "2841988",
+  "name": "Rongfeng Su",
+  "affiliations": [],
+  "paperCount": 49,
+  "citationCount": 276,
+  "hIndex": 10
+ },
+ "2886506": {
+  "authorId": "2886506",
+  "name": "A. Ayesh",
+  "affiliations": [],
+  "paperCount": 203,
+  "citationCount": 3492,
+  "hIndex": 23
+ },
+ "2909321": {
+  "authorId": "2909321",
+  "name": "Zhaopeng Tu",
+  "affiliations": [],
+  "paperCount": 151,
+  "citationCount": 11516,
+  "hIndex": 49
+ },
+ "2920247": {
+  "authorId": "2920247",
+  "name": "J. Niehues",
+  "affiliations": [],
+  "paperCount": 247,
+  "citationCount": 6011,
+  "hIndex": 41
+ },
+ "29447234": {
+  "authorId": "29447234",
+  "name": "Qing-Kai Min",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 185,
+  "hIndex": 6
+ },
+ "2957094": {
+  "authorId": "2957094",
+  "name": "V. S. Bursztyn",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 415,
+  "hIndex": 10
+ },
+ "2987805": {
+  "authorId": "2987805",
+  "name": "Hacer Yalim Keleş",
+  "affiliations": [],
+  "paperCount": 49,
+  "citationCount": 1066,
+  "hIndex": 12
+ },
+ "3001727": {
+  "authorId": "3001727",
+  "name": "Yujiu Yang",
+  "affiliations": [],
+  "paperCount": 178,
+  "citationCount": 9550,
+  "hIndex": 38
+ },
+ "30053596": {
+  "authorId": "30053596",
+  "name": "Abhilasha Sancheti",
+  "affiliations": [],
+  "paperCount": 23,
+  "citationCount": 203,
+  "hIndex": 8
+ },
+ "3015229": {
+  "authorId": "3015229",
+  "name": "Wei-Chao Zhao",
+  "affiliations": [],
+  "paperCount": 15,
+  "citationCount": 835,
+  "hIndex": 11
+ },
+ "30518075": {
+  "authorId": "30518075",
+  "name": "Shu-Nan Guo",
+  "affiliations": [],
+  "paperCount": 49,
+  "citationCount": 1169,
+  "hIndex": 18
+ },
+ "3058124": {
+  "authorId": "3058124",
+  "name": "B. Woll",
+  "affiliations": [],
+  "paperCount": 359,
+  "citationCount": 8275,
+  "hIndex": 47
+ },
+ "3067183": {
+  "authorId": "3067183",
+  "name": "Zhi-Feng Zhao",
+  "affiliations": [],
+  "paperCount": 268,
+  "citationCount": 5930,
+  "hIndex": 34
+ },
+ "3074983": {
+  "authorId": "3074983",
+  "name": "K. U. Danyaro",
+  "affiliations": [],
+  "paperCount": 80,
+  "citationCount": 661,
+  "hIndex": 16
+ },
+ "3081215": {
+  "authorId": "3081215",
+  "name": "Emmanuelle-Anna Dietz",
+  "affiliations": [],
+  "paperCount": 30,
+  "citationCount": 1422,
+  "hIndex": 10
+ },
+ "31099365": {
+  "authorId": "31099365",
+  "name": "Aparna Garimella",
+  "affiliations": [],
+  "paperCount": 60,
+  "citationCount": 1276,
+  "hIndex": 16
+ },
+ "31113759": {
+  "authorId": "31113759",
+  "name": "Zheng-Wen Lin",
+  "affiliations": [],
+  "paperCount": 29,
+  "citationCount": 910,
+  "hIndex": 10
+ },
+ "31198530": {
+  "authorId": "31198530",
+  "name": "P. Usip",
+  "affiliations": [],
+  "paperCount": 33,
+  "citationCount": 56,
+  "hIndex": 4
+ },
+ "31255666": {
+  "authorId": "31255666",
+  "name": "Ting-En Lin",
+  "affiliations": [],
+  "paperCount": 27,
+  "citationCount": 1542,
+  "hIndex": 18
+ },
+ "31395252": {
+  "authorId": "31395252",
+  "name": "Tian Liang",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 3754,
+  "hIndex": 18
+ },
+ "3170717": {
+  "authorId": "3170717",
+  "name": "Aytuğ Onan",
+  "affiliations": [],
+  "paperCount": 186,
+  "citationCount": 6345,
+  "hIndex": 34
+ },
+ "31737279": {
+  "authorId": "31737279",
+  "name": "M. Oriol",
+  "affiliations": [],
+  "paperCount": 60,
+  "citationCount": 1394,
+  "hIndex": 19
+ },
+ "3175258": {
+  "authorId": "3175258",
+  "name": "Fabian Caba Heilbron",
+  "affiliations": [],
+  "paperCount": 50,
+  "citationCount": 1964,
+  "hIndex": 22
+ },
+ "31773575": {
+  "authorId": "31773575",
+  "name": "Tien-Hong Lo",
+  "affiliations": [],
+  "paperCount": 67,
+  "citationCount": 288,
+  "hIndex": 10
+ },
+ "32216410": {
+  "authorId": "32216410",
+  "name": "Valdemar Švábenský",
+  "affiliations": [],
+  "paperCount": 54,
+  "citationCount": 853,
+  "hIndex": 14
+ },
+ "3318039": {
+  "authorId": "3318039",
+  "name": "Nadin Kökciyan",
+  "affiliations": [],
+  "paperCount": 74,
+  "citationCount": 800,
+  "hIndex": 17
+ },
+ "3322871": {
+  "authorId": "3322871",
+  "name": "Zhuosheng Zhang",
+  "affiliations": [
+   "Shanghai Jiao Tong University"
+  ],
+  "paperCount": 117,
+  "citationCount": 7948,
+  "hIndex": 36
+ },
+ "33989356": {
+  "authorId": "33989356",
+  "name": "Jonas Scholz",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 177,
+  "hIndex": 8
+ },
+ "3410845": {
+  "authorId": "3410845",
+  "name": "A. Kodamullil",
+  "affiliations": [],
+  "paperCount": 52,
+  "citationCount": 892,
+  "hIndex": 17
+ },
+ "3437130": {
+  "authorId": "3437130",
+  "name": "Janik Jaskolski",
+  "affiliations": [],
+  "paperCount": 2,
+  "citationCount": 12,
+  "hIndex": 2
+ },
+ "3437182": {
+  "authorId": "3437182",
+  "name": "S. Sury",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 61,
+  "hIndex": 3
+ },
+ "34991834": {
+  "authorId": "34991834",
+  "name": "G. Wills",
+  "affiliations": [],
+  "paperCount": 112,
+  "citationCount": 2653,
+  "hIndex": 22
+ },
+ "3500907": {
+  "authorId": "3500907",
+  "name": "Priya Ramar",
+  "affiliations": [],
+  "paperCount": 42,
+  "citationCount": 772,
+  "hIndex": 15
+ },
+ "35051203": {
+  "authorId": "35051203",
+  "name": "Jipeng Qiang",
+  "affiliations": [],
+  "paperCount": 57,
+  "citationCount": 1277,
+  "hIndex": 16
+ },
+ "35153150": {
+  "authorId": "35153150",
+  "name": "M. Piccardi",
+  "affiliations": [],
+  "paperCount": 243,
+  "citationCount": 10033,
+  "hIndex": 36
+ },
+ "35572902": {
+  "authorId": "35572902",
+  "name": "Karim S. Shalaby",
+  "affiliations": [],
+  "paperCount": 12,
+  "citationCount": 130,
+  "hIndex": 4
+ },
+ "36617488": {
+  "authorId": "36617488",
+  "name": "A. Dakhnovich",
+  "affiliations": [],
+  "paperCount": 16,
+  "citationCount": 90,
+  "hIndex": 7
+ },
+ "36644172": {
+  "authorId": "36644172",
+  "name": "Ying-Wei Luo",
+  "affiliations": [],
+  "paperCount": 179,
+  "citationCount": 2311,
+  "hIndex": 24
+ },
+ "36704758": {
+  "authorId": "36704758",
+  "name": "Ruo-Wei Fu",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 220,
+  "hIndex": 5
+ },
+ "36743361": {
+  "authorId": "36743361",
+  "name": "Da-Kuo Wang",
+  "affiliations": [],
+  "paperCount": 212,
+  "citationCount": 8590,
+  "hIndex": 48
+ },
+ "38511032": {
+  "authorId": "38511032",
+  "name": "Iroshani Jayawardene",
+  "affiliations": [],
+  "paperCount": 31,
+  "citationCount": 251,
+  "hIndex": 8
+ },
+ "38605539": {
+  "authorId": "38605539",
+  "name": "Alok Kapoor",
+  "affiliations": [],
+  "paperCount": 82,
+  "citationCount": 1358,
+  "hIndex": 18
+ },
+ "39497058": {
+  "authorId": "39497058",
+  "name": "Hyunsung Kim",
+  "affiliations": [],
+  "paperCount": 96,
+  "citationCount": 498,
+  "hIndex": 11
+ },
+ "3960065": {
+  "authorId": "3960065",
+  "name": "V. Villani",
+  "affiliations": [],
+  "paperCount": 66,
+  "citationCount": 1130,
+  "hIndex": 18
+ },
+ "39853709": {
+  "authorId": "39853709",
+  "name": "Fei Liu",
+  "affiliations": [],
+  "paperCount": 1562,
+  "citationCount": 30600,
+  "hIndex": 72
+ },
+ "39941715": {
+  "authorId": "39941715",
+  "name": "N. Jere",
+  "affiliations": [],
+  "paperCount": 83,
+  "citationCount": 1492,
+  "hIndex": 14
+ },
+ "40192915": {
+  "authorId": "40192915",
+  "name": "G. Sánchez Torres",
+  "affiliations": [],
+  "paperCount": 85,
+  "citationCount": 318,
+  "hIndex": 9
+ },
+ "4590999": {
+  "authorId": "4590999",
+  "name": "Hongfeng Yu",
+  "affiliations": [],
+  "paperCount": 259,
+  "citationCount": 6571,
+  "hIndex": 43
+ },
+ "46186371": {
+  "authorId": "46186371",
+  "name": "Rem Hida",
+  "affiliations": [],
+  "paperCount": 8,
+  "citationCount": 117,
+  "hIndex": 4
+ },
+ "46478966": {
+  "authorId": "46478966",
+  "name": "Muhammad Arslan",
+  "affiliations": [],
+  "paperCount": 55,
+  "citationCount": 1373,
+  "hIndex": 17
+ },
+ "47203368": {
+  "authorId": "47203368",
+  "name": "Wenfang Wu",
+  "affiliations": [
+   "Northeastern University"
+  ],
+  "paperCount": 13,
+  "citationCount": 130,
+  "hIndex": 4
+ },
+ "47274259": {
+  "authorId": "47274259",
+  "name": "Xiangru Tang",
+  "affiliations": [],
+  "paperCount": 64,
+  "citationCount": 15166,
+  "hIndex": 32
+ },
+ "47637491": {
+  "authorId": "47637491",
+  "name": "Mohamed Ilyes Lakhal",
+  "affiliations": [],
+  "paperCount": 13,
+  "citationCount": 108,
+  "hIndex": 6
+ },
+ "47740621": {
+  "authorId": "47740621",
+  "name": "Jialing Chen",
+  "affiliations": [],
+  "paperCount": 36,
+  "citationCount": 109,
+  "hIndex": 5
+ },
+ "47909171": {
+  "authorId": "47909171",
+  "name": "Yongbin Liu",
+  "affiliations": [
+   "University of South China"
+  ],
+  "paperCount": 56,
+  "citationCount": 354,
+  "hIndex": 11
+ },
+ "48081203": {
+  "authorId": "48081203",
+  "name": "Yubo Shi",
+  "affiliations": [
+   "Nanjing University"
+  ],
+  "paperCount": 7,
+  "citationCount": 18,
+  "hIndex": 1
+ },
+ "48186469": {
+  "authorId": "48186469",
+  "name": "Yan-Li Sun",
+  "affiliations": [],
+  "paperCount": 14,
+  "citationCount": 25,
+  "hIndex": 3
+ },
+ "48215274": {
+  "authorId": "48215274",
+  "name": "R. Shankar",
+  "affiliations": [],
+  "paperCount": 34,
+  "citationCount": 100,
+  "hIndex": 5
+ },
+ "48227221": {
+  "authorId": "48227221",
+  "name": "D. Dligach",
+  "affiliations": [],
+  "paperCount": 56,
+  "citationCount": 1327,
+  "hIndex": 14
+ },
+ "48356040": {
+  "authorId": "48356040",
+  "name": "Yu-Xin Huang",
+  "affiliations": [],
+  "paperCount": 75,
+  "citationCount": 280,
+  "hIndex": 8
+ },
+ "48493368": {
+  "authorId": "48493368",
+  "name": "Dongyeop Kang",
+  "affiliations": [
+   "University of Minnesota"
+  ],
+  "paperCount": 103,
+  "citationCount": 2725,
+  "hIndex": 26
+ },
+ "48571174": {
+  "authorId": "48571174",
+  "name": "Le-Feng Zhang",
+  "affiliations": [],
+  "paperCount": 50,
+  "citationCount": 731,
+  "hIndex": 15
+ },
+ "48631170": {
+  "authorId": "48631170",
+  "name": "Xing Wang",
+  "affiliations": [
+   "Tencent AI Lab"
+  ],
+  "paperCount": 57,
+  "citationCount": 4449,
+  "hIndex": 28
+ },
+ "49486644": {
+  "authorId": "49486644",
+  "name": "C. Yañez",
+  "affiliations": [],
+  "paperCount": 61,
+  "citationCount": 124,
+  "hIndex": 7
+ },
+ "50118639": {
+  "authorId": "50118639",
+  "name": "Ya-Dong Wu",
+  "affiliations": [],
+  "paperCount": 179,
+  "citationCount": 4149,
+  "hIndex": 37
+ },
+ "50255190": {
+  "authorId": "50255190",
+  "name": "Garima Aggarwal",
+  "affiliations": [],
+  "paperCount": 32,
+  "citationCount": 154,
+  "hIndex": 7
+ },
+ "50409765": {
+  "authorId": "50409765",
+  "name": "Ji-Chuan Zeng",
+  "affiliations": [],
+  "paperCount": 20,
+  "citationCount": 794,
+  "hIndex": 13
+ },
+ "50669095": {
+  "authorId": "50669095",
+  "name": "Junichi Hoshino",
+  "affiliations": [],
+  "paperCount": 189,
+  "citationCount": 599,
+  "hIndex": 12
+ },
+ "51192588": {
+  "authorId": "51192588",
+  "name": "G. Chan",
+  "affiliations": [],
+  "paperCount": 29,
+  "citationCount": 330,
+  "hIndex": 10
+ },
+ "51313548": {
+  "authorId": "51313548",
+  "name": "Meng-Yang Wu",
+  "affiliations": [],
+  "paperCount": 82,
+  "citationCount": 1738,
+  "hIndex": 23
+ },
+ "51891870": {
+  "authorId": "51891870",
+  "name": "Patrizio Bellan",
+  "affiliations": [
+   "Fondazione Bruno Kessler"
+  ],
+  "paperCount": 25,
+  "citationCount": 212,
+  "hIndex": 8
+ },
+ "52421271": {
+  "authorId": "52421271",
+  "name": "L. Philpot",
+  "affiliations": [],
+  "paperCount": 90,
+  "citationCount": 1323,
+  "hIndex": 18
+ },
+ "5450953": {
+  "authorId": "5450953",
+  "name": "D. Berlowitz",
+  "affiliations": [],
+  "paperCount": 364,
+  "citationCount": 16616,
+  "hIndex": 67
+ },
+ "5826956": {
+  "authorId": "5826956",
+  "name": "Yizhu Liu",
+  "affiliations": [],
+  "paperCount": 11,
+  "citationCount": 235,
+  "hIndex": 8
+ },
+ "5893706": {
+  "authorId": "5893706",
+  "name": "K. Shanmugarajah",
+  "affiliations": [],
+  "paperCount": 107,
+  "citationCount": 1409,
+  "hIndex": 18
+ },
+ "6198086": {
+  "authorId": "6198086",
+  "name": "Daniel L. Roellinger",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 406,
+  "hIndex": 10
+ },
+ "6295933": {
+  "authorId": "6295933",
+  "name": "Tashi Nyima",
+  "affiliations": [],
+  "paperCount": 30,
+  "citationCount": 50,
+  "hIndex": 3
+ },
+ "66215591": {
+  "authorId": "66215591",
+  "name": "D. Roman",
+  "affiliations": [],
+  "paperCount": 268,
+  "citationCount": 5127,
+  "hIndex": 27
+ },
+ "6854823": {
+  "authorId": "6854823",
+  "name": "So Watanabe",
+  "affiliations": [],
+  "paperCount": 35,
+  "citationCount": 454,
+  "hIndex": 12
+ },
+ "69554831": {
+  "authorId": "69554831",
+  "name": "G. Wojarnik",
+  "affiliations": [],
+  "paperCount": 21,
+  "citationCount": 39,
+  "hIndex": 3
+ },
+ "6975483": {
+  "authorId": "6975483",
+  "name": "Z. Pang",
+  "affiliations": [],
+  "paperCount": 41,
+  "citationCount": 810,
+  "hIndex": 16
+ },
+ "69960519": {
+  "authorId": "69960519",
+  "name": "F. F. Ijebu",
+  "affiliations": [],
+  "paperCount": 9,
+  "citationCount": 37,
+  "hIndex": 3
+ },
+ "71947274": {
+  "authorId": "71947274",
+  "name": "Shamsu Abdullahi",
+  "affiliations": [],
+  "paperCount": 25,
+  "citationCount": 169,
+  "hIndex": 7
+ },
+ "7216244": {
+  "authorId": "7216244",
+  "name": "Jiang-Feng Zeng",
+  "affiliations": [],
+  "paperCount": 26,
+  "citationCount": 533,
+  "hIndex": 12
+ },
+ "73150623": {
+  "authorId": "73150623",
+  "name": "Ni Gusti Ayu Roselani",
+  "affiliations": [],
+  "paperCount": 40,
+  "citationCount": 36,
+  "hIndex": 2
+ },
+ "73263377": {
+  "authorId": "73263377",
+  "name": "Ozge Mercanoglu Sincan",
+  "affiliations": [],
+  "paperCount": 19,
+  "citationCount": 469,
+  "hIndex": 8
+ },
+ "7576095": {
+  "authorId": "7576095",
+  "name": "Zi-Kai Song",
+  "affiliations": [],
+  "paperCount": 60,
+  "citationCount": 1380,
+  "hIndex": 21
+ },
+ "7949300": {
+  "authorId": "7949300",
+  "name": "Peiyi Han",
+  "affiliations": [],
+  "paperCount": 64,
+  "citationCount": 494,
+  "hIndex": 12
+ },
+ "8022678": {
+  "authorId": "8022678",
+  "name": "Tianbo Ji",
+  "affiliations": [
+   "Nantong University",
+   "ADAPT Centre, Dublin City University"
+  ],
+  "paperCount": 22,
+  "citationCount": 389,
+  "hIndex": 6
+ },
+ "8056043": {
+  "authorId": "8056043",
+  "name": "Zhao-Wen Wang",
+  "affiliations": [],
+  "paperCount": 55,
+  "citationCount": 6391,
+  "hIndex": 28
+ },
+ "80892810": {
+  "authorId": "80892810",
+  "name": "Tang-Jie Lv",
+  "affiliations": [],
+  "paperCount": 75,
+  "citationCount": 1187,
+  "hIndex": 19
+ },
+ "82820374": {
+  "authorId": "82820374",
+  "name": "I. Adeyemi",
+  "affiliations": [],
+  "paperCount": 42,
+  "citationCount": 178,
+  "hIndex": 8
+ },
+ "8651200": {
+  "authorId": "8651200",
+  "name": "J. D. de Souza",
+  "affiliations": [],
+  "paperCount": 383,
+  "citationCount": 2204,
+  "hIndex": 21
+ },
+ "8703863": {
+  "authorId": "8703863",
+  "name": "Bi-Cheng Yan",
+  "affiliations": [],
+  "paperCount": 50,
+  "citationCount": 336,
+  "hIndex": 11
+ },
+ "8884457": {
+  "authorId": "8884457",
+  "name": "Dai-Meng Wei",
+  "affiliations": [],
+  "paperCount": 97,
+  "citationCount": 598,
+  "hIndex": 12
+ },
+ "92062758": {
+  "authorId": "92062758",
+  "name": "Lu-Yi Yang",
+  "affiliations": [],
+  "paperCount": 42,
+  "citationCount": 350,
+  "hIndex": 12
+ },
+ "9533837": {
+  "authorId": "9533837",
+  "name": "Tom. H. Luan",
+  "affiliations": [],
+  "paperCount": 376,
+  "citationCount": 13245,
+  "hIndex": 61
+ }
+}

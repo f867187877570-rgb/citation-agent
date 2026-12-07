@@ -1,0 +1,2432 @@
+[
+ {
+  "idx": 0,
+  "entry": "Kai Yu. Adaptive Training for Large Vocabulary Continuous Speech Recognition. PhD thesis, Cambridge University, Cambridge, U.K., 2006.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 1,
+  "entry": "Kai Yu. Study of Several Topics in Digital Image Processing and Analysis & Their Applications in Optical Coherence Tomography (OCT) System. Master thesis, Tsinghua University, Beijing, China, 2002. Book Chapter",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 2,
+  "entry": "俞凯等. 听觉信息处理研究前沿. 上海交通大学出版社2021",
+  "doi": null,
+  "reason": "title_mismatch(0.08)"
+ },
+ {
+  "idx": 3,
+  "entry": "俞栋、邓力、俞凯等. 人工智能：语音识别理解与实践. 电子工业出版社2020",
+  "doi": null,
+  "reason": "title_mismatch(0.43)"
+ },
+ {
+  "idx": 4,
+  "entry": "俞凯等译. 强化学习（第二版）. 电子工业出版社2019",
+  "doi": null,
+  "reason": "title_mismatch(0.09)"
+ },
+ {
+  "idx": 5,
+  "entry": "俞凯、吴科译. 人工智能中的深度结构学习. 机械工业出版社2017",
+  "doi": null,
+  "reason": "title_mismatch(0.12)"
+ },
+ {
+  "idx": 6,
+  "entry": "俞凯等译. 解析深度学习：语音识别实践. 电子工业出版社2016",
+  "doi": null,
+  "reason": "title_mismatch(0.14)"
+ },
+ {
+  "idx": 7,
+  "entry": "Kai Yu. Statistical Models for Dealing with Discontinuity of Fundamental Frequency. in Keikichi Hirose and Jianhua Tao (eds.), Speech Prosody in Speech Synthesis: Modeling and generation of prosody for high quality and flexible speech synthesis, Prosody, Phonology and Phonetics. Springer-Verlag, Berlin Heidelberg 2015: 123144.",
+  "doi": "10.1007/978-3-662-45258-5_9",
+  "title": "Statistical Models for Dealing with Discontinuity of Fundamental Frequency",
+  "venue": "Prosody, Phonology and Phonetics",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 8,
+  "entry": "Kai Yu.Automatic Speech Recognition:A Deep Learning Approach inDong Yu and Li Deng (eds.)Springer, Berlin Heidelberg 2014",
+  "doi": null,
+  "reason": "title_mismatch(0.38)"
+ },
+ {
+  "idx": 9,
+  "entry": "Peilu Wang, Ruihua Sun, Hai Zhao and Kai Yu. A New Word Language Model Evaluation Metric For Character Based Languages. in Chapter: Chinese Computational Linguistics and Natural Language Processing Based on Naturally Annotated Big Data. Volume 8202 of the series Lecture Notes in Computer Science. SpringerVerlag, Berlin Heidelberg 2013: 315-",
+  "doi": "10.1007/978-3-642-41491-6_29",
+  "title": "A New Word Language Model Evaluation Metric for Character Based Languages",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2013,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 10,
+  "entry": "Kai Yu, Mark Gales, Lan Wang and Philip Woodland. Chapter 3.3.3: Unsupervised Training and Directed Manual Transcriptions for Mandarin Speech-to-Text. In Handbook of Natural Language Processing and Machine Translation: DARPA Global Autonomous Language Exploitation. Springer, Berlin Heidelberg 2011: 652663.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 11,
+  "entry": "Marcus Tomalin, William Byrne, Adria Gispert, Mark Gales, Xunying Liu, Phillip Woodland, and Kai Yu. Chapter 3.5.5: Improving Speech Transcription for MandarinEnglish Translation. In Handbook of Natural Language Processing and Machine Translation: DARPA Global Autonomous Language Exploitation. Springer, Berlin Heidelberg 2011. Journal",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 12,
+  "entry": "Xuenan Xu, Zeyu Xie, Mengyue Wu and Kai Yu. Beyond the Status Quo: A Contemporary Survey of Advances and Challenges in Audio Captioning. IEEE/ACM Transactions on Audio, Speech, and Language Processing,vol. 32, pp. 95-112, 2024",
+  "doi": "10.1109/taslp.2023.3321968",
+  "title": "Beyond the Status Quo: A Contemporary Survey of Advances and Challenges in Audio Captioning",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2024,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 13,
+  "entry": "Ruisheng Cao, Lu Chen, Jieyu Li, Hanchong Zhang, Hongshen Xu, Wangyou Zhang and Kai Yu. A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI),vol. 45, no. 11, pp. 13796-13813, 2023",
+  "doi": "10.1109/tpami.2023.3298895",
+  "title": "A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL",
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 14,
+  "entry": "Wenbin Jiang and Kai Yu. Speech Enhancement With Integration of Neural Homomorphic Synthesis and Spectral Masking. IEEE/ACM Transactions on Audio, Speech, and Language Processing,vol. 31, pp. 1758-1770, 2023",
+  "doi": "10.1109/taslp.2023.3271151",
+  "title": "Speech Enhancement With Integration of Neural Homomorphic Synthesis and Spectral Masking",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 15,
+  "entry": "Chenpeng Du, Yiwei Guo, Xie Chen and Kai Yu. Speaker Adaptive Text-to-Speech With Timbre-Normalized Vector-Quantized Feature. IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 31, pp. 3446-3456, 2023",
+  "doi": "10.1109/taslp.2023.3308374",
+  "title": "Speaker Adaptive Text-to-Speech With Timbre-Normalized Vector-Quantized Feature",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.97
+ },
+ {
+  "idx": 16,
+  "entry": "Jieyu Li, Zhi Chen, Lu Chen, Zichen Zhu, Hanqi Li, Ruisheng Cao, and Kai Yu. DIR: A Large-Scale Dialogue Rewrite Dataset for Cross-Domain Conversational Text-toSQL. Applied Sciences, vol. 13(4), pp. 2262, 2023",
+  "doi": "10.3390/app13042262",
+  "title": "DIR: A Large-Scale Dialogue Rewrite Dataset for Cross-Domain Conversational Text-to-SQL",
+  "venue": "Applied Sciences",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.946
+ },
+ {
+  "idx": 17,
+  "entry": "Bo Chen, Chenpeng Du and Kai Yu. Neural Fusion for Voice Cloning. IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 30, pp. 1993-2001, 2022",
+  "doi": "10.1109/taslp.2022.3171971",
+  "title": "Neural Fusion for Voice Cloning",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 18,
+  "entry": "徐志航, 陈博, 张辉, 俞凯. 小数据下的音素级别说话人嵌入的语音合成自适应方法. 计算机学报,Vol.45, No.2, pp. 1003-1017, 2022",
+  "doi": null,
+  "reason": "title_mismatch(0.08)"
+ },
+ {
+  "idx": 19,
+  "entry": "刘奇, 马饶, 俞凯. 马尔可夫决策过程和先验控制向量在弱约束自然语言生成中的应 用. 计算机学报,Vol.45, No.2, pp. 289-301,2022",
+  "doi": null,
+  "reason": "title_mismatch(0.06)"
+ },
+ {
+  "idx": 20,
+  "entry": "Zhi Chen, Yuncong Liu, Lu Chen, Su Zhu, Mengyue Wu and Kai Yu. OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue. Transactions of the Association for Computational Linguistics, vol.11, pp. 68-84, 2022",
+  "doi": "10.1162/tacl_a_00534",
+  "title": "OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue",
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 21,
+  "entry": "Heinrich Dinkel, Shuai Wang, Xuenan Xu, Mengyue Wu and Kai Yu. Voice activity detection in the wild: A data-driven approach using teacher-student training. IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 29, pp. 1542-1555, 2021",
+  "doi": "10.1109/taslp.2021.3073596",
+  "title": "Voice Activity Detection in the Wild: A Data-Driven Approach Using Teacher-Student Training",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 22,
+  "entry": "Heinrich Dinkel, Mengyue Wu and Kai Yu. Towards Duration Robust Weakly Supervised Sound Event Detection. IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 29, pp. 887-900, 2021",
+  "doi": "10.1109/taslp.2021.3054313",
+  "title": "Towards Duration Robust Weakly Supervised Sound Event Detection",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 23,
+  "entry": "Bo Chen, Zhihang Xu and Kai Yu. Data augmentation based non-parallel voice conversion with frame-level speaker disentangler. Speech Communication, vol. 136, pp. 14-22, 2021",
+  "doi": "10.1016/j.specom.2021.10.001",
+  "title": "Data augmentation based non-parallel voice conversion with frame-level speaker disentangler",
+  "venue": "Speech Communication",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 24,
+  "entry": "Chenpeng Du and Kai Yu. Phone-Level Prosody Modelling with GMM-Based MDN for Diverse and Controllable Speech Synthesis. IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 30, pp. 190-201, 2021",
+  "doi": "10.1109/taslp.2021.3133205",
+  "title": "Phone-Level Prosody Modelling With GMM-Based MDN for Diverse and Controllable Speech Synthesis",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 25,
+  "entry": "Chen Zhang, Daihui Peng,Lu Lv, Kaiming Zhuo, Kai Yu, Tian Shen, Yifeng Xu and Zhen Wang. Individual Perceived Stress Mediates Psychological Distress in Medical Workers During COVID-19 Epidemic Outbreak in Wuhan Neuropsychiatric Disease and Treatment,vol.16,pp.2529-2537,2020",
+  "doi": "10.2147/ndt.s266151",
+  "title": "&lt;p&gt;Individual Perceived Stress Mediates Psychological Distress in Medical Workers During COVID-19 Epidemic Outbreak in Wuhan&lt;/p&gt;",
+  "venue": "Neuropsychiatric Disease and Treatment",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 26,
+  "entry": "Kai Yu, Rao Ma, Kaiyu Shi and Qi Liu. Neural Network Language Model Compression With Product Quantization and Soft Binarization IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 28, pp. 2438-2449, 2020",
+  "doi": "10.1109/taslp.2020.3015659",
+  "title": "Neural Network Language Model Compression With Product Quantization and Soft Binarization",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 27,
+  "entry": "Zhi Chen, Lu Chen, Xiaoyuan Liu and Kai Yu. Distributed Structured Actor-Critic Reinforcement Learning for Universal Dialogue Management IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 28, pp.2400-2411, 2020",
+  "doi": "10.1109/taslp.2020.3013392",
+  "title": "Distributed Structured Actor-Critic Reinforcement Learning for Universal Dialogue Management",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 28,
+  "entry": "Shuai Wang, Yexin Yang, Zhanghao Wu, Yanmin Qian and Kai Yu. Data Augmentation using Deep Generative Models for Embedding based Speaker Recognition IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 28, pp.2598-2609, 2020",
+  "doi": "10.1109/taslp.2020.3016498",
+  "title": "Data Augmentation Using Deep Generative Models for Embedding Based Speaker Recognition",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.977
+ },
+ {
+  "idx": 29,
+  "entry": "Qi Liu, Zhehuai Chen, Hao Li, Mingkun Huang, Yizhou Lu and Kai Yu. Modular End-to-end Automatic Speech Recognition Framework for Acoustic-to-word Model IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 28, pp. 2174-2183, 2020",
+  "doi": "10.1109/taslp.2020.3009477",
+  "title": "Modular End-to-End Automatic Speech Recognition Framework for Acoustic-to-Word Model",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.965
+ },
+ {
+  "idx": 30,
+  "entry": "Su Zhu, Ruisheng Cao and Kai Yu. Dual Learning for Semi-Supervised Natural Language Understanding IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 28, pp. 1936-1947, 2020",
+  "doi": "10.1109/taslp.2020.3001684",
+  "title": "Dual Learning for Semi-Supervised Natural Language Understanding",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.929
+ },
+ {
+  "idx": 31,
+  "entry": "Su Zhu, Zijian Zhao, Rao Ma and Kai Yu. Prior Knowledge Driven Label Embedding for Slot Filling in Natural Language Understanding IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 28, pp. 1440-1451, 2020",
+  "doi": "10.1109/taslp.2020.2980152",
+  "title": "Prior Knowledge Driven Label Embedding for Slot Filling in Natural Language Understanding",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 32,
+  "entry": "Zhehuai Chen, Wenlu Zhen, Yongbin You, Yanmin Qian, Kai Yu. Label Synchronous Decoding for Speech Recognition(In Chinese) Chinese Journal of Comouter, Vol.42.No.7.pp.1511-1523.July 2019",
+  "doi": null,
+  "reason": "title_mismatch(0.58)"
+ },
+ {
+  "idx": 33,
+  "entry": "Shuai Wang, Zili Huang, Yanmin Qian, Kai Yu. Discriminative Neural Embedding Learning for Short-Duration Text-Independent Speaker Verification IEEE/ACM Transactions on Audio, Speech, and Language Processing,vol. 27, no. 11, pp. 1686-1696, Nov. 2019",
+  "doi": "10.1109/taslp.2019.2928128",
+  "title": "Discriminative Neural Embedding Learning for Short-Duration Text-Independent Speaker Verification",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 34,
+  "entry": "Lu Chen, Zhi Chen, Bowen Tan, Sishan Long, Milica Gasic and Kai Yu. AgentGraph: Toward Universal Dialogue Management With Structured Deep Reinforcement Learning IEEE/ACM Transactions on Audio, Speech, and Language Processing,vol. 27, no. 9, pp. 1378-1391, Sep. 2019",
+  "doi": "10.1109/taslp.2019.2919872",
+  "title": "AgentGraph: Toward Universal Dialogue Management With Structured Deep Reinforcement Learning",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.935
+ },
+ {
+  "idx": 35,
+  "entry": "Zhehuai Chen, Yanmin Qian and Kai Yu. Sequence Discriminative Training for Deep Learning based Acoustic Keyword Spotting Speech Communication,vol. 102, 100-111, 2018",
+  "doi": "10.1016/j.specom.2018.08.001",
+  "title": "Sequence discriminative training for deep learning based acoustic keyword spotting",
+  "venue": "Speech Communication",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 36,
+  "entry": "Heinrich Dinkel, Yanmin Qian and Kai Yu. Investigating Raw Wave Deep Neural Networks for End-to-End Speaker Spoofing Detection IEEE/ACM Transactions on Audio, Speech, and Language Processing,vol. 26, no. 11, pp. 2002-2014, Nov. 2018",
+  "doi": "10.1109/taslp.2018.2851155",
+  "title": "Investigating Raw Wave Deep Neural Networks for End-to-End Speaker Spoofing Detection",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.982
+ },
+ {
+  "idx": 37,
+  "entry": "Tian Tan, Yanmin Qian, Hu Hu, Wen Ding, Ying Zhou and Kai Yu, Adaptive very deep convolutional residual network for noise robust speech recognition IEEE/ACM Transactions on Audio, Speech, and Language Processing,vol. 26, no. 8, pp. 13931405, Aug. 2018",
+  "doi": "10.1109/taslp.2018.2825432",
+  "title": "Adaptive Very Deep Convolutional Residual Network for Noise Robust Speech Recognition",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 38,
+  "entry": "Kai Yu, Zijian Zhao, Xueyang Wu, Hongtao Lin and Xuan Liu, Rich Short Text Conversation Using Semantic Key Controlled Sequence Generation IEEE/ACM Transactions on Audio, Speech, and Language Processing,vol. 26, no. 8, pp. 1359-1368, Mar. 2018",
+  "doi": "10.1109/taslp.2018.2819941",
+  "title": "Rich Short Text Conversation Using Semantic-Key-Controlled Sequence Generation",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 39,
+  "entry": "Zhehuai Chen, Yimon Zhuang, Yanmin Qian and Kai Yu. Phone Synchronous Speech Recognition with CTC Lattices. IEEE/ACM Transactions on Audio,vol. 25, no. 1, 86-97, 2017.",
+  "doi": "10.1109/taslp.2016.2625459",
+  "title": "Phone Synchronous Speech Recognition With CTC Lattices",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 40,
+  "entry": "Yanmin Qian, Nanxin Chen and Kai Yu. Deep Features for Automatic Spoofing Detection. Speech Communication, vol. 85, 43-52, 2016.",
+  "doi": "10.1016/j.specom.2016.10.007",
+  "title": "Deep features for automatic spoofing detection",
+  "venue": "Speech Communication",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 41,
+  "entry": "Yanmin Qian, Mengxiao Bi, Tian Tan and Kai Yu. Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition. IEEE/ACM Transactions on Audio, Speech and Language Processing, vol. 24, no. 12, 2263-2276, 2016.",
+  "doi": "10.1109/taslp.2016.2602884",
+  "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.95
+ },
+ {
+  "idx": 42,
+  "entry": "Kai Sun, Qizhe Xie and Kai Yu. Recurrent Polynomial Network for Dialogue State Tracking. Dialogue & Discourse, vol. 7, no. 37, 65-68, 2016.",
+  "doi": "10.5087/dad.2016.303",
+  "title": "Recurrent Polynomial Network for Dialogue State Tracking",
+  "venue": "Dialogue &amp; Discourse",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.964
+ },
+ {
+  "idx": 43,
+  "entry": "Kai Yu, Lu Chen, Kai Sun, Qizhe Xie and Su Zhu. Evolvable dialogue state tracking for statistical dialogue management. Frontiers of Computer Science, vol. 10, no. 2, 201-215, 2016.",
+  "doi": "10.1007/s11704-015-5209-4",
+  "title": "Evolvable dialogue state tracking for statistical dialogue management",
+  "venue": "Frontiers of Computer Science",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.971
+ },
+ {
+  "idx": 44,
+  "entry": "Tian Tan, Yanmin Qian and Kai Yu. Cluster Adaptive Training for Deep Neural Network Based Acoustic Model. IEEE/ACM Transactions on Audio, Speech and Language Processing, vol. 24, no. 3, 459-468, 2016.",
+  "doi": "10.1109/taslp.2015.2511922",
+  "title": "Cluster Adaptive Training for Deep Neural Network Based Acoustic Model",
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.95
+ },
+ {
+  "idx": 45,
+  "entry": "Kai Yu, Kai Sun, Lu Chen and Su Zhu. Constrained Markov Bayesian Polynomial for Eﬀicient Dialogue State Tracking. IEEE/ACM Transactions on Audio, Speech and Language Processing, vol. 23, no. 12, 2177-2188, 2015.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 46,
+  "entry": "Kai Yu, Lu Chen, Bo Chen, Kai Sun and Su Zhu. Cognitive Technology in Taskoriented Dialogue Systems –Concepts, Advances and Future. Chinese Journal of Computers, vol. 38, no. 12, 2333-2348, 2015. (In Chinese)",
+  "doi": null,
+  "reason": "title_mismatch(0.24)"
+ },
+ {
+  "idx": 47,
+  "entry": "Yuan Liu, Yanmin Qian, Nanxin Chen, Tianfan Fu and Kai Yu. Deep Feature for Text-dependent Speaker Verification. Speech Communication, vol. 73, 1-13, 2015.",
+  "doi": "10.1016/j.specom.2015.07.003",
+  "title": "Deep feature for text-dependent speaker verification",
+  "venue": "Speech Communication",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 48,
+  "entry": "Kai Yu, Heiga Zen, Francois Mairesse and Steve Young. Context adaptive training with factorized decision trees for HMM-based statistical parametric speech synthesis. Speech Communication, vol.53, no.6, 914-923, 2011.",
+  "doi": "10.1016/j.specom.2011.03.003",
+  "title": "Context adaptive training with factorized decision trees for HMM-based statistical parametric speech synthesis",
+  "venue": "Speech Communication",
+  "year": 2011,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 49,
+  "entry": "Kai Yu and Steve Young. Continuous F0 modelling for HMM based statistical parametric speech synthesis. IEEE Transactions on Audio, Speech and Language Processing, vol.19, no.5, 1071-1079, 2011.",
+  "doi": "10.1109/tasl.2010.2076805",
+  "title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+  "venue": "IEEE Transactions on Audio, Speech, and Language Processing",
+  "year": 2011,
+  "cited_by_crossref": null,
+  "match_score": 0.911
+ },
+ {
+  "idx": 50,
+  "entry": "Kai Yu, Mark Gales, Lan Wang and Philip Woodland. Unsupervised training and directed manual transcription for LVCSR. Speech Communication, vol. 52, 652-663, 2010.",
+  "doi": "10.1016/j.specom.2010.02.014",
+  "title": "Unsupervised training and directed manual transcription for LVCSR",
+  "venue": "Speech Communication",
+  "year": 2010,
+  "cited_by_crossref": null,
+  "match_score": 0.972
+ },
+ {
+  "idx": 51,
+  "entry": "Steve Young, Milica Gasic, Simon Keizer, Francois Mairesse, Jost Schatzmann, Blaise Thomson and Kai Yu. The hidden information state model: a practical framework for POMDP-based spoken language management. Computer Speech and Language, vol. 24, no. 2, 150-174, 2009.",
+  "doi": "10.1016/j.csl.2009.04.001",
+  "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+  "venue": "Computer Speech &amp; Language",
+  "year": 2010,
+  "cited_by_crossref": null,
+  "match_score": 0.892
+ },
+ {
+  "idx": 52,
+  "entry": "Kai Yu, Mark Gales, and Philip Woodland. Unsupervised adaptation with discriminative mapping transforms. IEEE Transactions on Audio, Speech and Language Processing, vol. 17, no. 4, 714-723, 2009.",
+  "doi": "10.1109/tasl.2008.2011535",
+  "title": "Unsupervised Adaptation With Discriminative Mapping Transforms",
+  "venue": "IEEE Transactions on Audio, Speech, and Language Processing",
+  "year": 2009,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 53,
+  "entry": "Kai Yu and Mark Gales. Bayesian adaptive inference and adaptive training. IEEE Transactions on Audio, Speech and Language Processing, vol. 15, no. 6, 1932-1943, 2007.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 54,
+  "entry": "Kai Yu and Mark Gales. Discriminative cluster adaptive training. IEEE Transactions on Audio, Speech and Language Processing, vol. 14, no. 5, 1694-1703, 2006.",
+  "doi": "10.1109/tsa.2005.858555",
+  "title": "Discriminative cluster adaptive training",
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+  "year": 2006,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 55,
+  "entry": "Kai Yu and Liang Ji. Karyotyping of CGH human metaphases using kernel nearestneighbor algorithm. Cytometry, vol. 48, no. 4, 202-208, 2002.",
+  "doi": "10.1002/cyto.10130",
+  "title": "Karyotyping of comparative genomic hybridization human metaphases using kernel nearest‐neighbor algorithm",
+  "venue": "Cytometry",
+  "year": 2002,
+  "cited_by_crossref": null,
+  "match_score": 0.764
+ },
+ {
+  "idx": 56,
+  "entry": "Kai Yu and Liang Ji. Kernel nearest-neighbor algorithm. Neural Processing Letters, vol. 15, no. 2, 147-156, 2002.",
+  "doi": "10.1023/a:1015244902967",
+  "title": "Kernel Nearest-Neighbor Algorithm",
+  "venue": "Neural Processing Letters",
+  "year": 2002,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 57,
+  "entry": "Kai Yu, Liang Ji, Lei Wang and Ping Xue. How to optimize OCT image. Optics Express, vol. 9, no. 1, 24-35, 2001. Conference",
+  "doi": "10.1364/oe.9.000024",
+  "title": "How to optimize OCT image",
+  "venue": "Optics Express",
+  "year": 2001,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 58,
+  "entry": "Hanchong Zhang, Ruisheng Cao, Lu Chen, Hongshen Xu, and Kai Yu. ACT-SQL: InContext Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought. In Findings of the Association for Computational Linguistics: EMNLP, Singapore, 2023, 3501-3532",
+  "doi": "10.18653/v1/2023.findings-emnlp.227",
+  "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.923
+ },
+ {
+  "idx": 59,
+  "entry": "Danyang Zhang, Lu Chen, Situo Zhang, Hongshen Xu, Zihan Zhao and Kai Yu. Large Language Models Are Semi-Parametric Reinforcement Learning Agents. In NeurIPS, New Orleans，USA，2023",
+  "doi": "10.52202/075280-3419",
+  "title": "Large Language Models Are Semi-Parametric Reinforcement Learning Agents",
+  "venue": "Advances in Neural Information Processing Systems 36",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.977
+ },
+ {
+  "idx": 60,
+  "entry": "Chenpeng Du, Qi Chen, Tianyu He, Xu Tan, Xie Chen, Kai Yu, Sheng Zhao, Jiang Bian. DAE-Talker: High Fidelity Speech-Driven Talking Face Generation with Diffusion Autoencoder.In 31st ACM International Conference on Multimedia (ACMMM), Ottawa, Canada, 2023, 4281-4289",
+  "doi": "10.1145/3581783.3613753",
+  "title": "DAE-Talker: High Fidelity Speech-Driven Talking Face Generation with Diffusion Autoencoder",
+  "venue": "Proceedings of the 31st ACM International Conference on Multimedia",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 61,
+  "entry": "Guangpeng Li, Lu Chen and Kai Yu.“How ChatGPT is Robust for Spoken Language Understanding?”In 24th Annual Conference of the International Speech Communication Association (InterSpeech), Dublin, Ireland, 2023, 2163-2167",
+  "doi": "10.21437/interspeech.2023-1466",
+  "title": "How ChatGPT is Robust for Spoken Language Understanding?",
+  "venue": "INTERSPEECH 2023",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 62,
+  "entry": "Pingyue Zhang, Mengyue Wu and Kai Yu. ReCLR: Reference-Enhanced Contrastive Learning of Audio Representation for Depression Detection. In 24th Annual Conference of the International Speech Communication Association (InterSpeech),Dublin, Ireland, 2023, 2998-3002",
+  "doi": "10.21437/interspeech.2023-2474",
+  "title": "ReCLR: Reference-Enhanced Contrastive Learning of Audio Representation for Depression Detection",
+  "venue": "INTERSPEECH 2023",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.989
+ },
+ {
+  "idx": 63,
+  "entry": "Sen Liu, Yiwei Guo, Chenpeng Du, Xie Chen, Kai Yu. DSE-TTS: Dual Speaker Embedding for Cross-Lingual Text-to-Speech. In24th Annual Conference of the International Speech Communication Association (InterSpeech), Dublin, Ireland, 2023, 616-620",
+  "doi": "10.21437/interspeech.2023-363",
+  "title": "DSE-TTS: Dual Speaker Embedding for Cross-Lingual Text-to-Speech",
+  "venue": "INTERSPEECH 2023",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 64,
+  "entry": "Zheng Liang, Zheshu Song, Ziyang Ma, Chenpeng Du, Kai Yu, Xie Chen. Improving Code-Switching and Named Entity Recognition in ASR with Speech Editing based Data Augmentation. In24th Annual Conference of the International Speech Communication Association (InterSpeech), Dublin, Ireland, 2023, 919-923",
+  "doi": "10.21437/interspeech.2023-923",
+  "title": "Improving Code-Switching and Name Entity Recognition in ASR with Speech Editing based Data Augmentation",
+  "venue": "INTERSPEECH 2023",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.995
+ },
+ {
+  "idx": 65,
+  "entry": "Zeyu Xie, Xuenan Xu, Mengyue Wu and Kai Yu. Enhance Temporal Relations in Audio Captioning with Sound Event Detection. In24th Annual Conference of the International Speech Communication Association (InterSpeech), Dublin, Ireland, 2023, 4179-4183",
+  "doi": "10.21437/interspeech.2023-1614",
+  "title": "Enhance Temporal Relations in Audio Captioning with Sound Event Detection",
+  "venue": "INTERSPEECH 2023",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 66,
+  "entry": "Xuenan Xu, Mengyue Wu, and Kai Yu. Investigating Pooling Strategies and Loss Functions for Weakly-Supervised Text-to-Audio Grounding via Contrastive Learning. InIEEE International Conference on Acoustics, Speech, and Signal Processing Workshops (ICASSPW),Rhodes Island, Greece, 2023",
+  "doi": "10.1109/icasspw59220.2023.10192960",
+  "title": "Investigating Pooling Strategies and Loss Functions for Weakly-Supervised Text-to-Audio Grounding via Contrastive Learning",
+  "venue": "2023 IEEE International Conference on Acoustics, Speech, and Signal Processing Workshops (ICASSPW)",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 67,
+  "entry": "Hanchong Zhang, Jieyu Li, Lu Chen, Ruisheng Cao, Yunyan Zhang, Yu Huang, Yefeng Zheng, and Kai Yu. CSS: A Large-scale Cross-schema Chinese Text-toSQL Medical Dataset. InFindings of the Association for Computational Linguistics: ACL,Toronto, Canada,2023,6970–6983",
+  "doi": "10.18653/v1/2023.findings-acl.435",
+  "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2023",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.808
+ },
+ {
+  "idx": 68,
+  "entry": "Jieyu Li, Lu Chen, Ruisheng Cao, Su Zhu, Hongshen Xu, Zhi Chen, Hanchong Zhang, and Kai Yu. Exploring Schema Generalizability of Text-to-SQL. InFindings of the Association for Computational Linguistics: ACL,Toronto, Canada,2023,1344– 1360",
+  "doi": "10.18653/v1/2023.findings-acl.87",
+  "title": "Exploring Schema Generalizability of Text-to-SQL",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2023",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 69,
+  "entry": "Yiwei Guo, Chenpeng Du, Xie Chen and Kai Yu. EmoDiff: Intensity-Controllable Emotional Text-to-Speech with Soft-Label Guidance. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Rhodes Island, Greece, 2023",
+  "doi": "10.1109/icassp49357.2023.10095621",
+  "title": "Emodiff: Intensity Controllable Emotional Text-to-Speech with Soft-Label Guidance",
+  "venue": "ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.952
+ },
+ {
+  "idx": 70,
+  "entry": "Zhijun Liu, Yiwei Guo, Kai Yu. DiffVoice: Text-To-Speech With Latent Diffusion. In IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Rhodes Island, Greece, 2023",
+  "doi": "10.1109/icassp49357.2023.10095100",
+  "title": "DiffVoice: Text-to-Speech with Latent Diffusion",
+  "venue": "ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 71,
+  "entry": "Chenpeng Du, Yiwei Guo, Feiyu Shen, Kai Yu. Multi-Speaker Multi-Lingual VQTTS System for LIMMITS 2023 Challenge. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Rhodes Island, Greece, 2023",
+  "doi": "10.1109/icassp49357.2023.10096415",
+  "title": "Multi-Speaker Multi-Lingual VQTTS System for LIMMITS 2023 Challenge",
+  "venue": "ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 72,
+  "entry": "Tao Liu, Zhengyang Chen, Yanmin Qian, Kai Yu. Multi-Speaker End-to-end Multimodal Speaker Diarization System for the MISP 2022 CHALLENGE. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Rhodes Island, Greece, 2023",
+  "doi": "10.1109/icassp49357.2023.10096327",
+  "title": "Multi-Speaker End-to-End Multi-Modal Speaker Diarization System for the MISP 2022 Challenge",
+  "venue": "ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.812
+ },
+ {
+  "idx": 73,
+  "entry": "Guangwei Li, Xuenan Xu, Lingfeng Dai, Mengyue Wu, Kai Yu. Diverse and Vivid Sound Generation from Text Descriptions. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Rhodes Island, Greece, 2023",
+  "doi": "10.1109/icassp49357.2023.10096643",
+  "title": "Diverse and Vivid Sound Generation from Text Descriptions",
+  "venue": "ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 74,
+  "entry": "Qi Chen, Ziyang Ma, Tao Liu, Xu Tan, Qu Lu, Kai Yu, Xie Chen. Improving FewShot Learning for Talking Face System with TTS Data Augmentation. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Rhodes Island, Greece, 2023",
+  "doi": "10.1109/icassp49357.2023.10094777",
+  "title": "Improving Few-Shot Learning for Talking Face System with TTS Data Augmentation",
+  "venue": "ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.876
+ },
+ {
+  "idx": 75,
+  "entry": "Tao Liu, Xu Xiang, Zhengyang Chen, Bing Han, Kai Yu, Yanmin Qian. The X-Lance Speaker Diarization System for the Conversational Short-phrase Speaker Diarization Challenge 2022. In13th International Symposium on Chinese Spoken Language Processing (ISCSLP),Singapore, 2022, 498-501",
+  "doi": "10.1109/iscslp57327.2022.10037955",
+  "title": "The X-Lance Speaker Diarization System for the Conversational Short-phrase Speaker Diarization Challenge 2022",
+  "venue": "2022 13th International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 76,
+  "entry": "Wenbin Jiang, Tao Liu, Kai Yu. Eﬀicient Speech Enhancement with Neural Homomorphic Synthesis. In23rd Annual Conference of the International Speech Communication Association (InterSpeech), Incheon, South Korea, 2022, 986-990",
+  "doi": "10.1109/icassp43922.2022.9747177",
+  "title": "Speech Enhancement with Neural Homomorphic Synthesis",
+  "venue": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 77,
+  "entry": "Chenpeng Du, Yiwei Guo, Xie Chen and Kai Yu. VQTTS: High-Fidelity Text-toSpeech Synthesis with Self-Supervised VQ Acoustic Feature. In23rd Annual Conference of the International Speech Communication Association (InterSpeech), Incheon, South Korea, 2022, 1596-1600",
+  "doi": "10.21437/interspeech.2022-489",
+  "title": "VQTTS: High-Fidelity Text-to-Speech Synthesis with Self-Supervised VQ Acoustic Feature",
+  "venue": "Interspeech 2022",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.948
+ },
+ {
+  "idx": 78,
+  "entry": "Zihan Zhao, Lu Chen, Ruisheng Cao, Hongshen Xu, Xingyu Chen and Kai Yu. TIE: Topological Information Enhanced Structural Reading Comprehension on Web Pages. In2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL), Seattle, United States, 2022, 1808-1821",
+  "doi": "10.18653/v1/2022.naacl-main.132",
+  "title": "TIE: Topological Information Enhanced Structural Reading Comprehension on Web Pages",
+  "venue": "Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 79,
+  "entry": "Yu Xi, Tian Tan, Wangyou Zhang, Baochen Yang and Kai Yu. Text Adaptive Detection for Customizable Keyword Spotting. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Singapore, Singapore, 2022, 6652-6656",
+  "doi": "10.1109/icassp43922.2022.9746647",
+  "title": "Text Adaptive Detection for Customizable Keyword Spotting",
+  "venue": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 80,
+  "entry": "Guangwei Li, Xuenan Xu, Mengyue Wu and Kai Yu. Category-Adapted Sound Event Enhancement with Weakly Labeled Data. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Singapore, Singapore, 2022, 851-855",
+  "doi": "10.1109/icassp43922.2022.9747722",
+  "title": "Category-Adapted Sound Event Enhancement with Weakly Labeled Data",
+  "venue": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 81,
+  "entry": "Guangwei Li, Xuenan Xu, Mengyue Wu and Kai Yu. Navigating Audio-Visual Event Detection Across Mismatched Modalities. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Singapore, Singapore, 2022, 1975-1979",
+  "doi": "10.1109/icassp43922.2022.9747579",
+  "title": "Navigating Audio-Visual Event Detection Across Mismatched Modalities",
+  "venue": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 82,
+  "entry": "Siyu Lou, Xuenan Xu, Mengyue Wu and Kai Yu. Audio-Text Retrieval in Context. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Singapore, Singapore, 2022, 4793-4797",
+  "doi": "10.1109/icassp43922.2022.9746786",
+  "title": "Audio-Text Retrieval in Context",
+  "venue": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 83,
+  "entry": "Xuenan Xu, Mengyue Wu and Kai Yu. Diversity-controllable and Accurate Audio Captioning Based on Neural Condition. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Singapore, Singapore, 2022, 971-975",
+  "doi": "10.1109/icassp43922.2022.9746834",
+  "title": "Diversity-Controllable and Accurate Audio Captioning Based on Neural Condition",
+  "venue": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.948
+ },
+ {
+  "idx": 84,
+  "entry": "Yiwei Guo, Chenpeng Du and Kai Yu. Unsupervised word-level prosody tagging for controllable speech synthesis. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Singapore, Singapore, 2022, 7597-7601",
+  "doi": "10.1109/icassp43922.2022.9746323",
+  "title": "Unsupervised Word-Level Prosody Tagging for Controllable Speech Synthesis",
+  "venue": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.929
+ },
+ {
+  "idx": 85,
+  "entry": "Lingfeng Dai, Lu Chen, Zhikai Zhou and Kai Yu. LatticeBART: Lattice-to-Lattice Pre-Training for Speech Recognition. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Singapore, Singapore, 2022, 6112-6116",
+  "doi": "10.1109/icassp43922.2022.9746796",
+  "title": "LatticeBART: Lattice-to-Lattice Pre-Training for Speech Recognition",
+  "venue": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 86,
+  "entry": "Wenbin Jiang, Zhijun Liu, Kai Yu and Fei Wen. Speech enhancement with neural homomorphic synthesis. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Singapore, Singapore, 2022, 376-380",
+  "doi": "10.1109/icassp43922.2022.9747177",
+  "title": "Speech Enhancement with Neural Homomorphic Synthesis",
+  "venue": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 87,
+  "entry": "Zhi Chen, Lu Chen, Bei Chen, Libo Qin, Yuncong Liu, Su Zhu, Jian-Guang Lou, and Kai Yu. UniDU: Towards A Unified Generative Dialogue Understanding Framework. In23rd Annual Meeting of the Special Interest Group on Discourse and Dialogue, Edinburgh, UK, 2022, 442-455",
+  "doi": "10.18653/v1/2022.sigdial-1.43",
+  "title": "UniDU: Towards A Unified Generative Dialogue Understanding Framework",
+  "venue": "Proceedings of the 23rd Annual Meeting of the Special Interest Group on Discourse and Dialogue",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 88,
+  "entry": "Zhi Chen, Bei Chen, Lu Chen, Kai Yu and Jian-Guang Lou. AdapterShare: Task Correlation Modeling with Adapter Differentiation. In2022 Conference on Empirical Methods in Natural Language Processing (EMNLP),Abu Dhabi, United arab emirates, 2022, 10645-10651",
+  "doi": "10.18653/v1/2022.emnlp-main.728",
+  "title": "AdapterShare: Task Correlation Modeling with Adapter Differentiation",
+  "venue": "Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 89,
+  "entry": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. METAGUI: Towards Multi-modal Conversational Agents on Mobile GUI. In2022 Conference on Empirical Methods in Natural Language Processing (EMNLP),Abu Dhabi, United arab emirates, 2022, 6699-6712",
+  "doi": "10.18653/v1/2022.emnlp-main.449",
+  "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+  "venue": "Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing",
+  "year": 2022,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 90,
+  "entry": "Binwei Yao, Chao Shi, Likai Zou, Lingfeng Dai, Mengyue Wu, Lu Chen, Zhen Wang, and Kai Yu. 2022. D4: a Chinese Dialogue Dataset for Depression-DiagnosisOriented Chat. In2022 Conference on Empirical Methods in Natural Language Processing (EMNLP),Abu Dhabi, United arab emirates, 2022, 2438-2459",
+  "doi": null,
+  "reason": "title_mismatch(0.74)"
+ },
+ {
+  "idx": 91,
+  "entry": "Zhi Chen, Lu Chen, Yanbin Zhao, Su Zhu, Kai Yu. Dual Learning for Dialogue State Tracking. InNational Conference on Man-Machine Speech Communication (NCMMSC),Hefei, China, 2022, 293-305",
+  "doi": "10.1007/978-981-99-2401-1_26",
+  "title": "Dual Learning for Dialogue State Tracking",
+  "venue": "Communications in Computer and Information Science",
+  "year": 2023,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 92,
+  "entry": "Xingyu Chen, Zihan Zhao, Lu Chen, JiaBao Ji, Danyang Zhang, Ao Luo, Yuxuan Xiong and Kai Yu. WebSRC: A Dataset for Web-Based Structural Reading Comprehension. In 2021 Conference on Empirical Methods in Natural Language Processing (EMNLP), Online and Punta Cana, Dominican Republic, 2021, 4173–4185",
+  "doi": "10.18653/v1/2021.emnlp-main.343",
+  "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+  "venue": "Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 93,
+  "entry": "Pingyue Zhang, Mengyue Wu, Heinrich Dinkel and Kai Yu. DEPA: Self-Supervised Audio Embedding for Depression Detection. In 29th ACM International Conference on Multimedia (ACM-MM), Virtual Event, China, 2021, 135-143",
+  "doi": "10.1145/3474085.3479236",
+  "title": "DEPA",
+  "venue": "Proceedings of the 29th ACM International Conference on Multimedia",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 94,
+  "entry": "Yao Zhao, Lu Chen and Kai Yu. Relation-aware Multi-hop Reasoning for Visual Dialog. In 10th CCF International Conference on Natural Language Processing and Chinese Computing (NLPCC), Qingdao, China, 2021",
+  "doi": "10.1007/978-3-030-88480-2_65",
+  "title": "Relation-Aware Multi-hop Reasoning forVisual Dialog",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.764
+ },
+ {
+  "idx": 95,
+  "entry": "Boer Lyu, Lu Chen and Kai Yu. Glyph Enhanced Chinese Character Pre-Training for Lexical Sememe Prediction. In Findings of the Association for Computational Linguistics: EMNLP, Punta Cana, Dominican Republic, 2021, 4549–4555",
+  "doi": "10.18653/v1/2021.findings-emnlp.386",
+  "title": "Glyph Enhanced Chinese Character Pre-Training for Lexical Sememe Prediction",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2021",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.94
+ },
+ {
+  "idx": 96,
+  "entry": "Xuenan Xu, Heinrich Dinkel, Mengyue Wu and Kai Yu. A Lightweight Framework for Online Voice Activity Detection in the Wild. In 22nd Annual Conference of the International Speech Communication Association (InterSpeech), Brno, Czechia, 2021, 371-375",
+  "doi": "10.21437/interspeech.2021-1977",
+  "title": "A Lightweight Framework for Online Voice Activity Detection in the Wild",
+  "venue": "Interspeech 2021",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 97,
+  "entry": "Lingfeng Dai, Qi Liu and Kai Yu. Class-Based Neural Network Language Model for Second-Pass Rescoring in ASR. In 22nd Annual Conference of the International Speech Communication Association (InterSpeech), Brno, Czechia, 2021, 2022-2026",
+  "doi": "10.21437/interspeech.2021-1080",
+  "title": "Class-Based Neural Network Language Model for Second-Pass Rescoring in ASR",
+  "venue": "Interspeech 2021",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.93
+ },
+ {
+  "idx": 98,
+  "entry": "Chenpeng Du and Kai Yu. Rich Prosody Diversity Modelling with Phone-level Mixture Density Network. In 22nd Annual Conference of the International Speech Communication Association (InterSpeech), Brno, Czechia, 2021, 3136-3140",
+  "doi": "10.21437/interspeech.2021-802",
+  "title": "Rich Prosody Diversity Modelling with Phone-Level Mixture Density Network",
+  "venue": "Interspeech 2021",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.934
+ },
+ {
+  "idx": 99,
+  "entry": "Zhi Chen, Lu Chen, Hanqi Li, Ruisheng Cao, Da Ma, Mengyue Wu and Kai Yu. Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL. InFindings of the Association for Computational Linguistics: ACL-IJCNLP 2021, 3063–3074",
+  "doi": "10.18653/v1/2021.findings-acl.270",
+  "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL",
+  "venue": "Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.932
+ },
+ {
+  "idx": 100,
+  "entry": "Ruisheng Cao, Lu Chen, Zhi Chen, Yanbin Zhao, Su Zhu and Kai Yu. LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations. In 59th Annual Meeting of the Association for Computational Linguistics (ACL) and the 11th International Joint Conference on Natural Language Processing, 2021, 2541–2555",
+  "doi": "10.18653/v1/2021.acl-long.198",
+  "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+  "venue": "Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 101,
+  "entry": "Xuenan Xu, Heinrich Dinkel, Mengyue Wu, Zeyu Xie and Kai Yu. Investigating Local and Global Information for Automated Audio Captioning with Transfer Learning. In IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Toronto, Ontario, Canada, 2021, 905-909",
+  "doi": "10.1109/icassp39728.2021.9413982",
+  "title": "Investigating Local and Global Information for Automated Audio Captioning with Transfer Learning",
+  "venue": "ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.98
+ },
+ {
+  "idx": 102,
+  "entry": "Xuenan Xu, Heinrich Dinkel, Mengyue Wu and Kai Yu. Text-to-Audio Grounding: Building Correspondence Between Captions and Sound Events.In IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Toronto, Ontario, Canada, 2021, 606-610",
+  "doi": "10.1109/icassp39728.2021.9414834",
+  "title": "Text-to-Audio Grounding: Building Correspondence Between Captions and Sound Events",
+  "venue": "ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.932
+ },
+ {
+  "idx": 103,
+  "entry": "Chenpeng Du, Bing Han, Shuai Wang, Yanmin Qian and Kai Yu. SYNAUG: Synthesis-Based Data Augmentation for Text-Dependent Speaker Verification. In IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Toronto, Ontario, Canada, 2021, 5829-5833",
+  "doi": "10.1109/icassp39728.2021.9414438",
+  "title": "SynAug: Synthesis-Based Data Augmentation for Text-Dependent Speaker Verification",
+  "venue": "ICASSP 2021 - 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 104,
+  "entry": "Zhi Chen, Lu Chen, Yanbin Zhao, Ruisheng Cao, Zihan Xu, Su Zhu and Kai Yu. ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser. In 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL), online, 2021, 5567–5577",
+  "doi": "10.18653/v1/2021.naacl-main.441",
+  "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+  "venue": "Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 105,
+  "entry": "Boer Lyu, Lu Chen, Su Zhu and Kai Yu. LET: Linguistic Knowledge Enhanced Graph Transformer for Chinese Short Text Matching. In the Thirty-Fifth AAAI Conference on Artificial Intelligence (AAAI-21), online, 2021, 2934-2942",
+  "doi": "10.1609/aaai.v35i15.17592",
+  "title": "LET: Linguistic Knowledge Enhanced Graph Transformer for Chinese Short Text Matching",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.928
+ },
+ {
+  "idx": 106,
+  "entry": "Xuenan Xu, Heinrich Dinkel, Mengyue Wu and Kai Yu. Audio Caption in a Car Setting with a Sentence-Level Loss. In 12th International Symposium on Chinese Spoken Language Processing (ISCSLP), Hong Kong, China, 2021, 1-5",
+  "doi": "10.1109/iscslp49672.2021.9362117",
+  "title": "Audio Caption in a Car Setting with a Sentence-Level Loss",
+  "venue": "2021 12th International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 107,
+  "entry": "Shuai Wang, Yexin Yang, Yanmin Qian and Kai Yu. Revisiting the Statistics Pooling Layer in Deep Speaker Embedding Learning. In 12th International Symposium on Chinese Spoken Language Processing (ISCSLP), Hong Kong, China, 2021, 1-5",
+  "doi": "10.1109/iscslp49672.2021.9362097",
+  "title": "Revisiting the Statistics Pooling Layer in Deep Speaker Embedding Learning",
+  "venue": "2021 12th International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+  "year": 2021,
+  "cited_by_crossref": null,
+  "match_score": 0.934
+ },
+ {
+  "idx": 108,
+  "entry": "Yefei Chen, Heinrich Dinkel, Mengyue Wu and Kai Yu. Voice activity detection in the wild via weakly supervised sound event detection. In21st Annual Conference of the International Speech Communication Association (InterSpeech),Shanghai, China, 2020, 3665-3669",
+  "doi": "10.21437/interspeech.2020-0995",
+  "title": "Voice Activity Detection in the Wild via Weakly Supervised Sound Event Detection",
+  "venue": "Interspeech 2020",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 109,
+  "entry": "Chen Liu, Su Zhu, Zijian Zhao, Ruisheng Cao, Lu Chen and Kai Yu. Jointly Encoding Word Confusion Network and Dialogue Context with BERT for Spoken Language Understanding. In 21st Annual Conference of the International Speech Communication Association (InterSpeech),Shanghai, China, 2020, 871-875",
+  "doi": "10.21437/interspeech.2020-1632",
+  "title": "Jointly Encoding Word Confusion Network and Dialogue Context with BERT for Spoken Language Understanding",
+  "venue": "Interspeech 2020",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.983
+ },
+ {
+  "idx": 110,
+  "entry": "Hongji Wang, Heinrich Dinkel, Shuai Wang, Yanmin Qian and Kai Yu. DualAdversarial Domain Adaptation for Generalized Replay Attack Detection. In 21st Annual Conference of the International Speech Communication Association (InterSpeech),Shanghai, China, 2020, 1086-1090",
+  "doi": "10.21437/interspeech.2020-1255",
+  "title": "Dual-Adversarial Domain Adaptation for Generalized Replay Attack Detection",
+  "venue": "Interspeech 2020",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.814
+ },
+ {
+  "idx": 111,
+  "entry": "Zihan Zhao, Yuncong Liu, Lu Chen, Qi Liu, Rao Ma, and Kai Yu. An Investigation on Different Underlying Quantization Schemes for Pre-trained Language Models. In 9th CCF International Conference on Natural Language Processing and Chinese Computing (NLPCC),Zhengzhou, China, 2020, 359-371",
+  "doi": "10.1007/978-3-030-60450-9_29",
+  "title": "An Investigation on Different Underlying Quantization Schemes for Pre-trained Language Models",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.966
+ },
+ {
+  "idx": 112,
+  "entry": "Zihan Xu, Zhi Chen, Lu Chen, Su Zhu and Kai Yu. Memory Attention Neural Network For Multi-Domain Dialogue State Tracking. In9th CCF International Conference on Natural Language Processing and Chinese Computing (NLPCC), Zhengzhou, China, 2020, 41–52",
+  "doi": "10.1007/978-3-030-60450-9_4",
+  "title": "Memory Attention Neural Network for Multi-domain Dialogue State Tracking",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 113,
+  "entry": "Chen Liu, Su Zhu, Lu Chen and Kai Yu. Robust Spoken Language Understanding with RL-Based Value Error Recovery. In9th CCF International Conference on Natural Language Processing and Chinese Computing (NLPCC),Zhengzhou, China, 2020, 78-90",
+  "doi": "10.1007/978-3-030-60450-9_7",
+  "title": "Robust Spoken Language Understanding with RL-Based Value Error Recovery",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 114,
+  "entry": "Xuenan Xu, Heinrich Dinkel, Mengyue Wu and Kai Yu. A CRNN-GRU Based Reinforcement Learning Approach to Audio Captioning. In 5th Workshop on Detection and Classification of Acoustic Scenes and Events (DCASE),Tokyo, Japan, 2020, 225-229",
+  "doi": null,
+  "reason": "title_mismatch(0.35)"
+ },
+ {
+  "idx": 115,
+  "entry": "Lu Chen, Yanbin Zhao, Boer Lv, Lesheng Jin, Zhi Chen, Su Zhu and Kai Yu. Neural Graph Matching Networks for Chinese Short Text Matching. In58th Annual Meeting of the Association for Computational Linguistics (ACL),Seattle, USA, 2020, 61526158",
+  "doi": "10.18653/v1/2020.acl-main.547",
+  "title": "Neural Graph Matching Networks for Chinese Short Text Matching",
+  "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 116,
+  "entry": "Yanbin Zhao, Lu Chen, Zhi Chen, Ruisheng Cao, Su Zhu and Kai Yu. Line Graph Enhanced AMR-to-Text Generation with Mix-Order Graph Attention Networks. In 58th Annual Meeting of the Association for Computational Linguistics (ACL), Seattle, USA, 2020, 732-741",
+  "doi": "10.18653/v1/2020.acl-main.67",
+  "title": "Line Graph Enhanced AMR-to-Text Generation with Mix-Order Graph Attention Networks",
+  "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.947
+ },
+ {
+  "idx": 117,
+  "entry": "Ruisheng Cao, Su Zhu, Chenyu Yang, Chen Liu, Rao Ma, Yanbin Zhao, Lu Chen and Kai Yu. Unsupervised Dual Paraphrasing for Two-stage Semantic Parsing. In 58th Annual Meeting of the Association for Computational Linguistics (ACL), Seattle, USA, 2020, 6806-6817",
+  "doi": "10.18653/v1/2020.acl-main.608",
+  "title": "Unsupervised Dual Paraphrasing for Two-stage Semantic Parsing",
+  "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 118,
+  "entry": "Su Zhu, Jieyu Li, Lu Chen and Kai Yu. Eﬀicient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking. In Findings of the Association for Computational Linguistics: EMNLP, Online, 2020, 766-781",
+  "doi": "10.18653/v1/2020.findings-emnlp.68",
+  "title": "Efficient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2020",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.933
+ },
+ {
+  "idx": 119,
+  "entry": "Jieyu Li, Su Zhu and Kai Yu. A Hierarchical Tracker for Multi-Domain Dialogue State Tracking. In IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, 2020, 8014-8018",
+  "doi": "10.1109/icassp40776.2020.9053248",
+  "title": "A Hierarchical Tracker for Multi-Domain Dialogue State Tracking",
+  "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 120,
+  "entry": "Heinrich Dinkel and Kai Yu. Duration Robust Weakly Supervised Sound Event Detection. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, 2020, pp. 311-315",
+  "doi": "10.1109/icassp40776.2020.9053459",
+  "title": "Duration Robust Weakly Supervised Sound Event Detection",
+  "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 121,
+  "entry": "Yexin Yang, Shuai Wang, Xun Gong, Yanmin Qian and Kai Yu. Text Adaptation for Speaker Verification with Speaker-Text Factorized Embeddings. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, 2020, 6454-6458",
+  "doi": "10.1109/icassp40776.2020.9054333",
+  "title": "Text Adaptation for Speaker Verification with Speaker-Text Factorized Embeddings",
+  "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.936
+ },
+ {
+  "idx": 122,
+  "entry": "Zhengyang Chen, Shuai Wang, Yanmin Qian and Kai Yu. Channel Invariant Speaker Embedding Learning with Joint Multi-Task and Adversarial Training. In IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, 2020, 6574-6578",
+  "doi": "10.1109/icassp40776.2020.9053905",
+  "title": "Channel Invariant Speaker Embedding Learning with Joint Multi-Task and Adversarial Training",
+  "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.976
+ },
+ {
+  "idx": 123,
+  "entry": "Chenpeng Du, and Kai Yu. Speaker Augmentation for Low Resource Speech Recognition. In IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, 2020, 7719-7723",
+  "doi": "10.1109/icassp40776.2020.9053139",
+  "title": "Speaker Augmentation for Low Resource Speech Recognition",
+  "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 124,
+  "entry": "Shuai Wang, Johan Rohdin, Lukáš Burget, Oldřich Plchot, Kai Yu and Jan Černocký. Investigation of Specaugment for Deep Speaker Embedding Learning. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Barcelona, Spain, 2020, 7139-7143",
+  "doi": "10.1109/icassp40776.2020.9053481",
+  "title": "Investigation of Specaugment for Deep Speaker Embedding Learning",
+  "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 125,
+  "entry": "Rao Ma, Hao Li, Qi Liu, Lu Chen and Kai Yu. Neural Lattice Search for Speech Recognition. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Barcelona, Spain, 2020, 7794-7798",
+  "doi": "10.1109/icassp40776.2020.9054109",
+  "title": "Neural Lattice Search for Speech Recognition",
+  "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 126,
+  "entry": "Rao Ma, Lesheng Jin, Qi Liu, Lu Chen and Kai Yu. Addressing the Polysemy Problem in Language Modeling with Attentional Multi-Sense Embeddings. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Barcelona, Spain, 2020, 8129-8133",
+  "doi": "10.1109/icassp40776.2020.9053503",
+  "title": "Addressing the Polysemy Problem in Language Modeling with Attentional Multi-Sense Embeddings",
+  "venue": "ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 127,
+  "entry": "Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan and Kai Yu. Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks. In The Thirty-Fourth AAAI Conference on Artificial Intelligence (AAAI-20),New York, USA, 2020, 7521-7528",
+  "doi": "10.1609/aaai.v34i05.6250",
+  "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 0.971
+ },
+ {
+  "idx": 128,
+  "entry": "Yanbin Zhao, Lu Chen, Zhi Chen and Kai Yu. Semi-Supervised Text Simplification with Back-Translation and Asymmetric Denoising Autoencoders. InThe ThirtyFourth AAAI Conference on Artificial Intelligence (AAAI-20), New York, USA, 2020, 9668-9675",
+  "doi": "10.1609/aaai.v34i05.6515",
+  "title": "Semi-Supervised Text Simplification with Back-Translation and Asymmetric Denoising Autoencoders",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "year": 2020,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 129,
+  "entry": "Xu Xiang, Shuai Wang, Houjun Huang, Yanmin Qian and Kai Yu. Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition InAPSIPA Annual Summit and Conference, Lanzhou, China, 2019, 1652-1656",
+  "doi": "10.1109/apsipaasc47483.2019.9023039",
+  "title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "venue": "2019 Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.969
+ },
+ {
+  "idx": 130,
+  "entry": "Mingkun Huang, Yizhou Lu, Lan Wang, Yanmin Qian, Kai Yu. Exploring Model Units and Training Strategies for End-to-End Speech Recognition. InIEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Sentosa, Singapore, 2019, 524-531",
+  "doi": "10.1109/asru46091.2019.9003834",
+  "title": "Exploring Model Units and Training Strategies for End-to-End Speech Recognition",
+  "venue": "2019 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.947
+ },
+ {
+  "idx": 131,
+  "entry": "Rao Ma, Qi Liu, Kai Yu. Highly Eﬀicient Neural Network Language Model Compression Using Soft Binarization Training. InIEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Sentosa, Singapore, 2019, 62-69",
+  "doi": null,
+  "reason": "title_mismatch(0.62)"
+ },
+ {
+  "idx": 132,
+  "entry": "Zijian Zhao, Su Zhu and Kai Yu. Data Augmentation with Atomic Templates for Spoken Language Understanding. In2019 Conference on Empirical Methods in Natural Language Processing and 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP 2019), Hong Kong, China, 2019, 3628–3634",
+  "doi": "10.18653/v1/d19-1375",
+  "title": "Data Augmentation with Atomic Templates for Spoken Language Understanding",
+  "venue": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 133,
+  "entry": "Yefei Chen, Shuai Wang, Yanmin Qian and Kai Yu. End-to-End Speaker-Dependent Voice Activity Detection. InThe 15th National Conference on Man-Machine Speech Communication (NCMMSC2019), Xining, Qinghai, China, 2019",
+  "doi": null,
+  "reason": "title_mismatch(0.43)"
+ },
+ {
+  "idx": 134,
+  "entry": "Hao Li, Zhehuai Chen, Qi Liu, Yanmin Qian and Kai Yu. OOV Words Extension for Modular Neural Acoustics-to-Word Model. InThe 15th National Conference on ManMachine Speech Communication (NCMMSC2019), Xining, Qinghai, China, 2019",
+  "doi": null,
+  "reason": "title_mismatch(0.51)"
+ },
+ {
+  "idx": 135,
+  "entry": "Hao Li, Chen Liu, Su Zhu and Kai Yu. Robust Spoken Language Understanding with Acoustic and Domain Knowledge. In2019 International Conference on Multimodal Interaction (ICMI 2019), Suzhou, China, 2019, 531-535",
+  "doi": "10.1145/3340555.3356100",
+  "title": "Robust Spoken Language Understanding with Acoustic and Domain Knowledge",
+  "venue": "2019 International Conference on Multimodal Interaction",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.943
+ },
+ {
+  "idx": 136,
+  "entry": "Su Zhu, Zijian Zhao, Tiejun Zhao, Chengqing Zong and Kai Yu. CATSLU: The 1st Chinese Audio-Textual Spoken Language Understanding Challenge. In2019 International Conference on Multimodal Interaction (ICMI 2019), Suzhou, China, 2019",
+  "doi": "10.1145/3340555.3356098",
+  "title": "CATSLU: The 1st Chinese Audio-Textual Spoken Language Understanding Challenge",
+  "venue": "2019 International Conference on Multimodal Interaction",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.945
+ },
+ {
+  "idx": 137,
+  "entry": "Jiaqi Guo, Yongbin You, Yanmin Qian and Kai Yu. Joint Decoding of CTC Based Systems for Speech Recognition. In20th Annual Conference of the International Speech Communication Association (InterSpeech), Graz, Austria, 2019, 2205-2209",
+  "doi": "10.21437/interspeech.2019-2026",
+  "title": "Joint Decoding of CTC Based Systems for Speech Recognition",
+  "venue": "Interspeech 2019",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 138,
+  "entry": "Zhanghao Wu, Shuai Wang, Yanmin Qian and Kai Yu. Data Augmentation using Variational Autoencoder for Embedding based Speaker Verification.",
+  "doi": "10.21437/interspeech.2019-2248",
+  "title": "Data Augmentation Using Variational Autoencoder for Embedding Based Speaker Verification",
+  "venue": "Interspeech 2019",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 139,
+  "entry": "Yexin Yang, Hongji Wang, Heinrich Dinkel, Zhengyang Chen, Shuai Wang, Yanmin Qian and Kai Yu. The SJTU Robust Anti-spoofing System for the ASVspoof 2019 Challenge In20th Annual Conference of the International Speech Communication Association (InterSpeech),Graz, Austria, 2019, 1038-1042",
+  "doi": "10.21437/interspeech.2019-2170",
+  "title": "The SJTU Robust Anti-Spoofing System for the ASVspoof 2019 Challenge",
+  "venue": "Interspeech 2019",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 140,
+  "entry": "Hongji Wang, Heinrich Dinkel, Shuai Wang, Yanmin Qian and Kai Yu. Crossdomain Replay Spoofing Attack Detection using Domain Adversarial Training In20th Annual Conference of the International Speech Communication Association (InterSpeech),Graz, Austria, 2019, 2938-2942 In20th Annual Conference of the International Speech Communication Association (InterSpeech), Graz, Austria, 2019, 11631167",
+  "doi": "10.21437/interspeech.2019-2120",
+  "title": "Cross-Domain Replay Spoofing Attack Detection Using Domain Adversarial Training",
+  "venue": "Interspeech 2019",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 141,
+  "entry": "Shuai Wang, Johan Rohdin, Lukáš Burget, Oldřich Plchot, Yanmin Qian, Kai Yu and Jan Černocký. On the Usage of Phonetic Information for Text-independent Speaker Embedding Extraction. In20th Annual Conference of the International Speech Communication Association (InterSpeech), Graz, Austria, 2019, 1148-1152.",
+  "doi": "10.21437/interspeech.2019-3036",
+  "title": "On the Usage of Phonetic Information for Text-Independent Speaker Embedding Extraction",
+  "venue": "Interspeech 2019",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.926
+ },
+ {
+  "idx": 142,
+  "entry": "Ruisheng Cao, Su Zhu, Chen Liu, Jieyu Li and Kai Yu. Semantic Parsing with Dual Learning In57th Annual Meeting of the Association for Computational Linguistics (ACL),Florence, Italy, 2019, 51-64",
+  "doi": "10.18653/v1/p19-1007",
+  "title": "Semantic Parsing with Dual Learning",
+  "venue": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 143,
+  "entry": "Xuankai Chang, Yanmin Qian, Kai Yu, Shinji Watanabe. End-to-end Monaural Multi-speaker ASR System without Pretraining. InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Brighton, UK, 2019, 62566260",
+  "doi": "10.1109/icassp.2019.8682822",
+  "title": "End-to-end Monaural Multi-speaker ASR System without Pretraining",
+  "venue": "ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 144,
+  "entry": "Shuai Wang, Yexin Yang, Tianzhe Wang, Yanmin Qian and Kai Yu. Knowledge Distillation for Small Foot-print Deep Speaker Embedding InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Brighton, UK, 2019,6021-6025",
+  "doi": "10.1109/icassp.2019.8683443",
+  "title": "Knowledge Distillation for Small Foot-print Deep Speaker Embedding",
+  "venue": "ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 145,
+  "entry": "Zijian Zhao, Su Zhu and Kai Yu. A Hierarchical Decoding Model for Spoken Language Understanding from Unaligned Data InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP),Brighton, UK, 2019,7305-7309",
+  "doi": "10.1109/icassp.2019.8682463",
+  "title": "A Hierarchical Decoding Model for Spoken Language Understanding from Unaligned Data",
+  "venue": "ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.973
+ },
+ {
+  "idx": 146,
+  "entry": "Mengyue Wu, Heinrich Dinkel and Kai Yu. Audio Caption: Listen and Tell InIEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Brighton, UK, 2019, 830-834",
+  "doi": "10.1109/icassp.2019.8682377",
+  "title": "Audio Caption: Listen and Tell",
+  "venue": "ICASSP 2019 - 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2019,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 147,
+  "entry": "Liliang Ren, Kaige Xie, Lu Chen and Kai Yu. Towards Universal Dialogue State Tracking InThe 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP),Brussels, Belgium, 2018: 2780–2786",
+  "doi": "10.18653/v1/d18-1299",
+  "title": "Towards Universal Dialogue State Tracking",
+  "venue": "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 148,
+  "entry": "Kaiyu Shi and Kai Yu. Structured Word Embedding for Low Memory Neural Network Language Model In 19th Annual Conference of the International Speech Communication Association (InterSpeech), Hyderabad, India,2018, 1254-1258",
+  "doi": "10.21437/interspeech.2018-1057",
+  "title": "Structured Word Embedding for Low Memory Neural Network Language Model",
+  "venue": "Interspeech 2018",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.923
+ },
+ {
+  "idx": 149,
+  "entry": "Kuan Chen, Bo Chen, Jiahao Lai and Kai Yu. High-quality Voice Conversion Using Spectrogram-Based WaveNet Vocoder In19th Annual Conference of the International Speech Communication Association (InterSpeech) ,Hyderabad, India, 2018, 19931997",
+  "doi": "10.21437/interspeech.2018-1528",
+  "title": "High-quality Voice Conversion Using Spectrogram-Based WaveNet Vocoder",
+  "venue": "Interspeech 2018",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 150,
+  "entry": "Mingkun Huang, Yongbin You, Zhehuai Chen, Yanmin Qian and Kai Yu. Knowledge Distillation for Sequence Model In19th Annual Conference of the International Speech Communication Association (InterSpeech),Hyderabad, India, 2018, 3703-3707",
+  "doi": "10.21437/interspeech.2018-1589",
+  "title": "Knowledge Distillation for Sequence Model",
+  "venue": "Interspeech 2018",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 151,
+  "entry": "Zili Huang, Shuai Wang and Kai Yu. Angular Softmax for Short-Duration Textindependent Speaker Verification In19th Annual Conference of the International Speech Communication Association (InterSpeech),Hyderabad, India, 2018, 36233627.",
+  "doi": "10.21437/interspeech.2018-1545",
+  "title": "Angular Softmax for Short-Duration Text-independent Speaker Verification",
+  "venue": "Interspeech 2018",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.846
+ },
+ {
+  "idx": 152,
+  "entry": "Shuai Wang, Heinrich Dinkel, Yanmin Qian and Kai Yu. Covariance Based Deep Feature for Text-dependent Speaker Verification In2018 International Conference on Intelligence Science and Big Data Engineering (IScIDE),Lanzhou, China, 2018, 228-239",
+  "doi": "10.1007/978-3-030-02698-1_20",
+  "title": "Covariance Based Deep Feature for Text-Dependent Speaker Verification",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 153,
+  "entry": "Yexin Yang, Shuai Wang, Man Sun, Yanmin Qian and Kai Yu. Generative Adversarial Networks based X-vector Augmentation for Robust Probabilistic Linear Discriminant Analysis in Speaker Verification Inthe 11th International Symposium on Chinese Spoken Language Processing (ISCSLP), Taipei, Taiwan, 2018,",
+  "doi": "10.1109/iscslp.2018.8706575",
+  "title": "Generative Adversarial Networks based X-vector Augmentation for Robust Probabilistic Linear Discriminant Analysis in Speaker Verification",
+  "venue": "2018 11th International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 154,
+  "entry": "Shuai Wang, Zili Huang, Yanmin Qian and Kai Yu. Deep Discriminant Analysis for i-vector based Robust Speaker Recognition Inthe 11th International Symposium on Chinese Spoken Language Processing (ISCSLP), Taipei, Taiwan, 2018,",
+  "doi": "10.1109/iscslp.2018.8706632",
+  "title": "Deep Discriminant Analysis for i-vector Based Robust Speaker Recognition",
+  "venue": "2018 11th International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.93
+ },
+ {
+  "idx": 155,
+  "entry": "Lu Chen, Bowen Tan, Sishan Long and Kai Yu. Structured Dialogue Policy with Graph Neural Networks InThe 27th International Conference on Computational Linguistics (COLING),Santa Fe, New Mexico, USA, 2018, 1257–1268",
+  "doi": null,
+  "reason": "title_mismatch(0.74)"
+ },
+ {
+  "idx": 156,
+  "entry": "Kaige Xie, Cheng Chang, Liliang Ren, Lu Chen and Kai Yu. Cost-Sensitive Active Learning for Dialogue State Tracking InThe 19th Annual Meeting of the Special Interest Group on Discourse and Dialogue (SIGDIAL),Melbourne, Australia, 2018, 209-",
+  "doi": "10.18653/v1/w18-5022",
+  "title": "Cost-Sensitive Active Learning for Dialogue State Tracking",
+  "venue": "Proceedings of the 19th Annual SIGdial Meeting on Discourse and Dialogue",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 157,
+  "entry": "Su Zhu and Kai Yu. Concept Transfer Learning for Adaptive Language Understanding In 19th Annual Meeting of the Special Interest Group on Discourse and Dialogue,Melbourne, Australia, 2018, 391-399",
+  "doi": "10.18653/v1/w18-5047",
+  "title": "Concept Transfer Learning for Adaptive Language Understanding",
+  "venue": "Proceedings of the 19th Annual SIGdial Meeting on Discourse and Dialogue",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 158,
+  "entry": "Huifeng Zhang, Su Zhu, Shuai Fan and Kai Yu. Joint Spoken Language Understanding and Domain Adaptive Language Modeling In2018 International Conference on Intelligence Science and Big Data Engineering (IScIDE) ,Lanzhou, China, 2018: 305-318",
+  "doi": "10.1007/978-3-030-02698-1_27",
+  "title": "Joint Spoken Language Understanding and Domain Adaptive Language Modeling",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.921
+ },
+ {
+  "idx": 159,
+  "entry": "Xuan Liu, Di Cao and Kai Yu. Binarized LSTM Language Model InThe 16th Annual Conference of the North American Chapter of the Association for Computational Linguistics(NAACL),New Orleans, USA, 2018: 2123-2121",
+  "doi": "10.18653/v1/n18-1192",
+  "title": "Binarized LSTM Language Model",
+  "venue": "Proceedings of the 2018 Conference of the North American Chapter of\n          the Association for Computational Linguistics: Human Language\n          Technologies, Volume 1 (Long Papers)",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 160,
+  "entry": "Lu Chen, Cheng Chang, Zhi Chen, Bowen Tan, Milica Gasic and Kai Yu. Policy Adaptation for Deep Reinforcement Learning-based Dialogue Management. InIEEE International Conference on Acoustics Speech and Signal Processing(ICASSP),Calgary, Canada, 2018,6074-6078",
+  "doi": "10.1109/icassp.2018.8462272",
+  "title": "Policy Adaptation for Deep Reinforcement Learning-Based Dialogue Management",
+  "venue": "2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 161,
+  "entry": "Shuai Wang, Yanmin Qian and Kai Yu. Focal KL-Divergence based Dilated Convolutional Neural Networks for Co-channel Speaker Identification. InIEEE International Conference on Acoustics Speech and Signal Processing(ICASSP),Calgary, Canada, 2018,5339-5343",
+  "doi": "10.1109/icassp.2018.8462620",
+  "title": "Focal Kl-Divergence Based Dilated Convolutional Neural Networks for Co-Channel Speaker Identification",
+  "venue": "2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 162,
+  "entry": "Ruinian Chen and Kai Yu. Fast OOV Words Incorporation using Structured Word Embeddings for Neural Network Language Model. InIEEE International Conference on Acoustics Speech and Signal Processing(ICASSP),Calgary, Canada, 2018,61196123",
+  "doi": "10.1109/icassp.2018.8461491",
+  "title": "Fast Oov Words Incorporation Using Structured Word Embeddings for Neural Network Language Model",
+  "venue": "2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 163,
+  "entry": "Zhehuai Chen, Qi Liu, Hao Li, Kai Yu. On Modular Training of Neural Acousticsto-word Model for LVCSR. InIEEE International Conference on Acoustics Speech and Signal Processing(ICASSP),Calgary, Canada, 2018, 4754-4758",
+  "doi": "10.1109/icassp.2018.8461361",
+  "title": "On Modular Training of Neural Acoustics-to-Word Model for LVCSR",
+  "venue": "2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 164,
+  "entry": "Su Zhu, Ouyu Lan and Kai Yu. Robust Spoken Language Understanding with Unsupervised ASR-error Adaptation InIEEE International Conference on Acoustics Speech and Signal Processing(ICASSP),Calgary, Canada, 2018, 6179-6183",
+  "doi": "10.1109/icassp.2018.8461831",
+  "title": "Robust Spoken Language Understanding with Unsupervised ASR-Error Adaptation",
+  "venue": "2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.946
+ },
+ {
+  "idx": 165,
+  "entry": "Ouyu Lan, Su Zhu and Kai Yu. Semi-Supervised Training Using Adversarial MultiTask Learning for Spoken Language Understanding. InIEEE International Conference on Acoustics Speech and Signal Processing(ICASSP),Calgary, Canada, 2018, 6049-6053",
+  "doi": "10.1109/icassp.2018.8462669",
+  "title": "Semi-Supervised Training Using Adversarial Multi-Task Learning for Spoken Language Understanding",
+  "venue": "2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2018,
+  "cited_by_crossref": null,
+  "match_score": 0.946
+ },
+ {
+  "idx": 166,
+  "entry": "Yue Wu，Qi Liu and Kai Yu. The adaptive adjustment of learning rate is applied in the language model. InThe 14th National Conference on Man-Machine Speech Communication NCMMSC2017), Lianyungang, China, 2017",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 167,
+  "entry": "Yuncong Hu and Kai Yu Research and improvement of speech model fault tolerance in speech recognition InIn Proc. National Conference on Man-Machine Speech Communication (NCMMSC),Lianyungang, China, 2017",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 168,
+  "entry": "Xuan Liu and Kai Yu GLEU-guided Multiresolution Network for Short Text Conversation InProc. The 14th National Conference on Man-Machine Speech Communication (NCMMSC), Lianyungang, China, 2017",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 169,
+  "entry": "Yue Wu, Tianxing He, Zhehuai Chen, Yanmin Qian, Kai Yu. Multi-view LSTM Language Model with Word-synchronized Auxiliary Feature for LVCSR InThe 16th China National Conference on Computational Linguistics (CCL), Nanjing, China, 2017",
+  "doi": "10.1007/978-3-319-69005-6_33",
+  "title": "Multi-view LSTM Language Model with Word-Synchronized Auxiliary Feature for LVCSR",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.964
+ },
+ {
+  "idx": 170,
+  "entry": "Zhehuai Chen, Yanmin Qian, Kai Yu. A unified confidence measure framework using auxiliary normalization graph. InIScIDE, 2017",
+  "doi": "10.1007/978-3-319-67777-4_11",
+  "title": "A Unified Confidence Measure Framework Using Auxiliary Normalization Graph",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 171,
+  "entry": "Di Cao, Kai Yu. Deep Attentive Structured Language Model Based on LSTM. InIScIDE, 2017",
+  "doi": "10.1007/978-3-319-67777-4_15",
+  "title": "Deep Attentive Structured Language Model Based on LSTM",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 172,
+  "entry": "Qi Liu, Yanmin Qian, Kai Yu. Future Vector Enhanced LSTM Language Model for LVCSR InIEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Okinawa, Japan, 2017",
+  "doi": "10.1109/asru.2017.8268923",
+  "title": "Future vector enhanced LSTM language model for LVCSR",
+  "venue": "2017 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 173,
+  "entry": "Lu Chen,Xiang Zhou,Cheng Chang, Runzhe Yang, Kai Yu. Agent-Aware Dropout DQN for Safe and Eﬀicient On-line Dialogue Policy Learning InThe 2017 Conference on Empirical Methods in Natural Language Processing (EMNLP), Copenhagen, Denmark, 2017",
+  "doi": null,
+  "reason": "title_mismatch(0.74)"
+ },
+ {
+  "idx": 174,
+  "entry": "Cheng Chang, Runzhe Yang, Lu Chen, Xiang Zhou, Kai Yu. Affordable On-line Dialogue Policy Learning InThe 2017 Conference on Empirical Methods in Natural Language Processing (EMNLP), Copenhagen, Denmark, 2017",
+  "doi": "10.18653/v1/d17-1234",
+  "title": "Affordable On-line Dialogue Policy Learning",
+  "venue": "Proceedings of the 2017 Conference on Empirical Methods in Natural\n          Language Processing",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 175,
+  "entry": "Xu Xiang, Yanmin Qian, Kai Yu. Binary Deep Neural Networks for Speech Recognition In18th Annual Conference of the International Speech Communication Association (InterSpeech), Stockholm, Sweden, 2017",
+  "doi": "10.21437/interspeech.2017-1343",
+  "title": "Binary Deep Neural Networks for Speech Recognition",
+  "venue": "Interspeech 2017",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 176,
+  "entry": "Bo Chen, Jiahao Lai, Kai Yu. Comparison of Modeling Target in LSTM-RNN Duration Model In18th Annual Conference of the International Speech Communication Association (InterSpeech), Stockholm, Sweden, 2017",
+  "doi": "10.21437/interspeech.2017-1152",
+  "title": "Comparison of Modeling Target in LSTM-RNN Duration Model",
+  "venue": "Interspeech 2017",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 177,
+  "entry": "Bo Chen, Tianling Bian, Kai Yu. Discrete Duration Model For Speech Synthesis InAnnual Conference of the International Speech Communication Association (InterSpeech), Stockholm, Sweden, 2017",
+  "doi": "10.21437/interspeech.2017-1144",
+  "title": "Discrete Duration Model for Speech Synthesis",
+  "venue": "Interspeech 2017",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 178,
+  "entry": "Shuai Wang, Yanmin Qian, Kai Yu. What Does the Speaker Embedding Encode? In18th Annual Conference of the International Speech Communication Association (InterSpeech), Stockholm, Sweden, 2017",
+  "doi": "10.21437/interspeech.2017-1125",
+  "title": "What Does the Speaker Embedding Encode?",
+  "venue": "Interspeech 2017",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 179,
+  "entry": "Heinrich Dinkel, Yanmin Qian, Kai Yu. Small-footprint convolutional neural network for spoofing detection In2017 International Joint Conference on Neural Networks(IJCNN), Anchorage, AK, 2017",
+  "doi": "10.1109/ijcnn.2017.7966240",
+  "title": "Small-footprint convolutional neural network for spoofing detection",
+  "venue": "2017 International Joint Conference on Neural Networks (IJCNN)",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.942
+ },
+ {
+  "idx": 180,
+  "entry": "Lu Chen, Runzhe Yang, Cheng Chang, Zihao Ye, Xiang Zhou, Kai Yu. On-line Dialogue Policy Learning with Companion Teaching InThe 15th Conference of the European Chapter of the Association for Computational Linguistics(EACL), Valencia, Spain, 2017",
+  "doi": "10.18653/v1/e17-2032",
+  "title": "On-line Dialogue Policy Learning with Companion Teaching",
+  "venue": "Proceedings of the 15th Conference of the European Chapter of the\n          Association for Computational Linguistics: Volume 2, Short Papers",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 181,
+  "entry": "Heinrich Dinkel, Nanxin Chen, Yanmin Qian, Kai Yu. End-To-End Spoofing Detection With Raw Waveform Cldnns InIEEE International Conference on Acoustics Speech and Signal Processing(ICASSP), New Orleans, USA, 2017",
+  "doi": "10.1109/icassp.2017.7953080",
+  "title": "End-to-end spoofing detection with raw waveform CLDNNS",
+  "venue": "2017 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 182,
+  "entry": "Su Zhu, Kai Yu. Encoder-decoder with Focus-mechanism for Sequence Labelling Based Spoken Language Understanding InIEEE International Conference on Acoustics, Speech and Signal Processing(ICASSP), New Orleans, USA, 2017",
+  "doi": "10.1109/icassp.2017.7953243",
+  "title": "Encoder-decoder with focus-mechanism for sequence labelling based spoken language understanding",
+  "venue": "2017 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 183,
+  "entry": "Zhehuai Chen, Yimeng Zhuang, Kai Yu. Confidence Measures for CTC-based Phone Synchronous Decoding InIEEE International Conference on Acoustics, Speech and Signal Processing(ICASSP), New Orleans, USA, 2017",
+  "doi": "10.1109/icassp.2017.7953078",
+  "title": "Confidence measures for CTC-based phone synchronous decoding",
+  "venue": "2017 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2017,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 184,
+  "entry": "Jiahao Lai, Bo Chen, Tian Tan, Sibo Tong, Kai Yu. Phone-Aware LSTM-RNN for Voice Conversion. In Proc. 13th IEEE International Conference on Signal Processing (ICSP), Chengdu, China, 2016.",
+  "doi": "10.1109/icsp.2016.7877819",
+  "title": "Phone-aware LSTM-RNN for voice conversion",
+  "venue": "2016 IEEE 13th International Conference on Signal Processing (ICSP)",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 185,
+  "entry": "Qi Liu, Tian Tan, Kai Yu. An Investigation on Deep Learning with Beta Stabilizer. In Proc. 13th IEEE International Conference on Signal Processing (ICSP), Chengdu, China, 2016.",
+  "doi": "10.1109/icsp.2016.7877895",
+  "title": "An investigation on deep learning with beta stabilizer",
+  "venue": "2016 IEEE 13th International Conference on Signal Processing (ICSP)",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 186,
+  "entry": "Xueyang Wu, Su Zhu, Yue Wu and Kai Yu. Rich Punctuations Prediction Using Large-scale Deep Learning. In Proc. International Symposium on Chinese Spoken Language Processing (ISCSLP), Tianjin, China, 2016.",
+  "doi": "10.1109/iscslp.2016.7918418",
+  "title": "Rich punctuations prediction using large-scale deep learning",
+  "venue": "2016 10th International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 187,
+  "entry": "Tianxing He, Yu Zhang, Jasha Droppo and Kai Yu. On Training Bi-directional Neural Network Language Model with Noise Contrastive Estimation. In Proc. International Symposium on Chinese Spoken Language Processing (ISCSLP), Tianjin, China, 2016.",
+  "doi": "10.1109/iscslp.2016.7918423",
+  "title": "On training bi-directional neural network language model with noise contrastive estimation",
+  "venue": "2016 10th International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.993
+ },
+ {
+  "idx": 188,
+  "entry": "Yimeng Zhuang, Sibo Tong, Maofan Yin, Yanmin Qian, Kai Yu. Multi-Task JointLearning for Robust Voice Activity Detection. In Proc. International Symposium on Chinese Spoken Language Processing (ISCSLP), Tianjin, China, 2016.",
+  "doi": "10.1109/iscslp.2016.7918383",
+  "title": "Multi-task joint-learning for robust voice activity detection",
+  "venue": "2016 10th International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.776
+ },
+ {
+  "idx": 189,
+  "entry": "Da Zheng, Zhehuai Chen, Yue Wu, Kai Yu. Directed Automatic Speech Transcription Error Correction Using Bidirectional LSTM. In Proc. International Symposium on Chinese Spoken Language Processing (ISCSLP), Tianjin, China, 2016.",
+  "doi": "10.1109/iscslp.2016.7918446",
+  "title": "Directed automatic speech transcription error correction using bidirectional LSTM",
+  "venue": "2016 10th International Symposium on Chinese Spoken Language Processing (ISCSLP)",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.973
+ },
+ {
+  "idx": 190,
+  "entry": "Kai Sun, Su Zhu, Lu Chen, Siqiu Yao, Xueyang Wu, Kai Yu. Hybrid Dialogue State Tracking for Real World Human-to-Human Dialogues. In Proc. 17th Annual Conference of the International Speech Communication Association (InterSpeech), San Francisco, America, 2016.",
+  "doi": "10.21437/interspeech.2016-949",
+  "title": "Hybrid Dialogue State Tracking for Real World Human-to-Human Dialogues",
+  "venue": "Interspeech 2016",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 191,
+  "entry": "Yimeng Zhuang, Xuankai Chang, Yanmin Qian, Kai Yu. Unrestricted Vocabulary Keyword Spotting Using LSTM-CTC. In Proc. 17th Annual Conference of the International Speech Communication Association (InterSpeech), San Francisco, America, 2016.",
+  "doi": "10.21437/interspeech.2016-753",
+  "title": "Unrestricted Vocabulary Keyword Spotting Using LSTM-CTC",
+  "venue": "Interspeech 2016",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 192,
+  "entry": "Zhehuai Chen, Wei Deng, Tao Xu, Kai Yu. Phone Synchronous Decoding with CTC Lattice. In Proc. 17th Annual Conference of the International Speech Communication Association (InterSpeech), San Francisco, America, 2016.",
+  "doi": "10.21437/interspeech.2016-831",
+  "title": "Phone Synchronous Decoding with CTC Lattice",
+  "venue": "Interspeech 2016",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 193,
+  "entry": "Maofan Yin, Sunil Sivadas, Kai Yu, Bin Ma. Discriminatively Trained Joint Speaker and Environment Representations for Adaptation of Deep Neural Network Acoustic Models. In Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Shanghai, China, 2016.",
+  "doi": "10.1109/icassp.2016.7472642",
+  "title": "Discriminatively trained joint speaker and environment representations for adaptation of deep neural network acoustic models",
+  "venue": "2016 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 194,
+  "entry": "Sibo Tong, Hao Gu and Kai Yu. A Comparative Study of Robustness of Deep Learning Approaches for VAD. In Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Shanghai, China, 2016.",
+  "doi": "10.1109/icassp.2016.7472768",
+  "title": "A comparative study of robustness of deep learning approaches for VAD",
+  "venue": "2016 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2016,
+  "cited_by_crossref": null,
+  "match_score": 0.929
+ },
+ {
+  "idx": 195,
+  "entry": "Wengong Jin, Tianxing He, Yanmin Qian and Kai Yu. Paragraph Vector based Topic Model for Language Model Adaptation. In Proc. 16th Annual Conference of the International Speech Communication Association (InterSpeech), Dresden, Germany, 2015.",
+  "doi": "10.21437/interspeech.2015-697",
+  "title": "Paragraph vector based topic model for language model adaptation",
+  "venue": "Interspeech 2015",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 196,
+  "entry": "Nanxin Chen, Yanmin Qian and Kai Yu. Multi-Task Learning for Text-dependent Speaker Verication. In Proc. 16th Annual Conference of the International Speech Communication Association (InterSpeech), Dresden, Germany, 2015.",
+  "doi": null,
+  "reason": "title_mismatch(0.74)"
+ },
+ {
+  "idx": 197,
+  "entry": "Nanxin Chen, Yanmin Qian, Heinrich Dinkel, Bo Chen and Kai Yu. Robust Deep Feature for Spoofing Detection - The SJTU System for ASVspoof 2015 Challenge. In Proc. 16th Annual Conference of the International Speech Communication Association (InterSpeech), Dresden, Germany, 2015.",
+  "doi": "10.21437/interspeech.2015-474",
+  "title": "Robust deep feature for spoofing detection — the SJTU system for ASVspoof 2015 challenge",
+  "venue": "Interspeech 2015",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.946
+ },
+ {
+  "idx": 198,
+  "entry": "Bo Chen, Zhehuai Chen, Jiachen Xu and Kai Yu. An Investigation of Context Clustering for Statistical Speech Synthesis with Deep Neural Network. In Proc. 16th Annual Conference of the International Speech Communication Association (InterSpeech), Dresden, Germany, 2015.",
+  "doi": "10.21437/interspeech.2015-127",
+  "title": "An investigation of context clustering for statistical speech synthesis with deep neural network",
+  "venue": "Interspeech 2015",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.993
+ },
+ {
+  "idx": 199,
+  "entry": "Mengxiao Bi, Yanmin Qian, Kai Yu. Very Deep Convolutional Neural Networks for LVCSR. In Proc. 16th Annual Conference of the International Speech Communication Association (InterSpeech), Dresden, Germany, 2015.",
+  "doi": "10.21437/interspeech.2015-656",
+  "title": "Very deep convolutional neural networks for LVCSR",
+  "venue": "Interspeech 2015",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 200,
+  "entry": "Qizhe Xie, Kai Sun, Su Zhu, Lu Chen and Kai Yu. Recurrent Polynomial Network for Dialogue State Tracking with Mismatched Semantic Parsers. In Proc. Annual SIGdial Meeting on Discourse and Dialogue (SIGDIAL), Prague, Czech Republic, 2015.",
+  "doi": "10.18653/v1/w15-4641",
+  "title": "Recurrent Polynomial Network for Dialogue State Tracking with Mismatched Semantic Parsers",
+  "venue": "Proceedings of the 16th Annual Meeting of the Special Interest Group on Discourse and Dialogue",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.945
+ },
+ {
+  "idx": 201,
+  "entry": "Tianxing He, Xu Xiang, Yanmin Qian and Kai Yu. Recurrent Neural Network Language Model with Structured Word Embeddings for Speech Recognition. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Brisbane, Australia, 2015.",
+  "doi": "10.1109/icassp.2015.7179002",
+  "title": "Recurrent neural network language model with structured word embeddings for speech recognition",
+  "venue": "2015 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.993
+ },
+ {
+  "idx": 202,
+  "entry": "Tian Tan, Yanmin Qian, Maofan Yin, Yimeng Zhuang and Kai Yu. Cluster Adaptive Training for Deep Neural Network. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Brisbane, Australia, 2015.",
+  "doi": "10.1109/icassp.2015.7178787",
+  "title": "Cluster adaptive training for deep neural network",
+  "venue": "2015 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 203,
+  "entry": "Yanmin Qian, Maofan Yin, Yongbin You and Kai Yu. Multi-Task Joint-Learning of Deep Neural Networks for Robust Speech Recognition. In Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Scottsdale, Arizona, USA, 2015.",
+  "doi": "10.1109/asru.2015.7404810",
+  "title": "Multi-task joint-learning of deep neural networks for robust speech recognition",
+  "venue": "2015 IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU)",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.95
+ },
+ {
+  "idx": 204,
+  "entry": "Yanmin Qian, Tianxing He, Wei Deng and Kai Yu. Automatic Model Redundancy Reduction for Fast Back-Propagation for Deep Neural Networks in Speech Recognition. In Proc. IEEE International Joint Conference on Neural Networks (IJCNN), Killarney, Ireland, 2015.",
+  "doi": "10.1109/ijcnn.2015.7280335",
+  "title": "Automatic model redundancy reduction for fast back-propagation for deep neural networks in speech recognition",
+  "venue": "2015 International Joint Conference on Neural Networks (IJCNN)",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 205,
+  "entry": "Yongbin You, Yanmin Qian, Tianxing He and Kai Yu. An Investigation on DNNDerided Bottleneck Features for GMM-HMM Based Robust Speech Recognition. In Proc. IEEE China Summit and International Conference on Signal and Information Processing (ChinaSIP), Chengdu, China, 2015.",
+  "doi": "10.1109/chinasip.2015.7230356",
+  "title": "An investigation on DNN-derived bottleneck features for GMM-HMM based robust speech recognition",
+  "venue": "2015 IEEE China Summit and International Conference on Signal and Information Processing (ChinaSIP)",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.909
+ },
+ {
+  "idx": 206,
+  "entry": "Yongbin You, Yanmin Qian and Kai Yu. Local Trajectory Based Speech Enhancement for Robust Speech Recognition With Deep Neural Network. In Proc. IEEE China Summit and International Conference on Signal and Information Processing (ChinaSIP), Chengdu, China, 2015.",
+  "doi": "10.1109/chinasip.2015.7230351",
+  "title": "Local trajectory based speech enhancement for robust speech recognition with deep neural network",
+  "venue": "2015 IEEE China Summit and International Conference on Signal and Information Processing (ChinaSIP)",
+  "year": 2015,
+  "cited_by_crossref": null,
+  "match_score": 0.999
+ },
+ {
+  "idx": 207,
+  "entry": "Yuan Liu, Tianfan Fu, Yuchen Fan, Yanmin Qian and Kai Yu. Speaker Verification with Deep Features. In Proc. IEEE International Joint Conference on Neural Networks (IJCNN), Beijing, China, 2014.",
+  "doi": "10.1109/ijcnn.2014.6889708",
+  "title": "Speaker verification with deep features",
+  "venue": "2014 International Joint Conference on Neural Networks (IJCNN)",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 208,
+  "entry": "Kai Sun, Lu Chen, Su Zhu and Kai Yu. The SJTU System for Dialog State Tracking Challenge",
+  "doi": "10.3115/v1/w14-4343",
+  "title": "The SJTU System for Dialog State Tracking Challenge 2",
+  "venue": "Proceedings of the 15th Annual Meeting of the Special Interest Group on Discourse and Dialogue (SIGDIAL)",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 209,
+  "entry": "Su Zhu, Lu Chen, Kai Sun, Da Zheng and Kai Yu. Semantic parser enhancement for dialogue domain extensions with little data. In Proc. IEEE Spoken Language Technology Workshop (SLT), South Lake Tahoe, USA, 2014.",
+  "doi": "10.1109/slt.2014.7078597",
+  "title": "Semantic parser enhancement for dialogue domain extension with little data",
+  "venue": "2014 IEEE Spoken Language Technology Workshop (SLT)",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.959
+ },
+ {
+  "idx": 210,
+  "entry": "Kai Sun, Lu Chen, Su Zhu and Kai Yu. A Generalized Rule Based Tracker for Dialogue State Tracking. In Proc. IEEE Spoken Language Technology Workshop (SLT), South Lake Tahoe, USA, 2014.",
+  "doi": "10.1109/slt.2014.7078596",
+  "title": "A generalized rule based tracker for dialogue state tracking",
+  "venue": "2014 IEEE Spoken Language Technology Workshop (SLT)",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 211,
+  "entry": "Zhehuai Chen and Kai Yu. An Investigation of Implementation and Performance Analysis of DNN Based Speech Synthesis System. In Proc. IEEE International Conference on Signal Processing (ICSP), Hangzhou, China, 2014.",
+  "doi": "10.1109/icosp.2014.7015070",
+  "title": "An investigation of implementation and performance analysis of DNN based speech synthesis system",
+  "venue": "2014 12th International Conference on Signal Processing (ICSP)",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 1.0
+ },
+ {
+  "idx": 212,
+  "entry": "Sibo Tong, Nanxin Chen, Yanmin Qian and Kai Yu. Evaluating VAD For Automatic Speech Recognition. In Proc. IEEE International Conference on Signal Processing (ICSP), Hangzhou, China, 2014.",
+  "doi": "10.1109/icosp.2014.7015406",
+  "title": "Evaluating vad for automatic speech recognition",
+  "venue": "2014 12th International Conference on Signal Processing (ICSP)",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 213,
+  "entry": "Suliang Bu, Yanmin Qian and Kai Yu. A Novel Dynamic Parameters Calculation Approach For Model Compensation. In Proc. 15th Annual Conference of the International Speech Communication Association (InterSpeech), Singapore, 2014.",
+  "doi": "10.21437/interspeech.2014-159",
+  "title": "A novel dynamic parameters calculation approach for model compensation",
+  "venue": "Interspeech 2014",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.921
+ },
+ {
+  "idx": 214,
+  "entry": "Tianfan Fu, Yanmin Qian, Yuan Liu and Kai Yu. Tandem Deep Features for TextDependent Speaker Verification. In Proc. 15th Annual Conference of the International Speech Communication Association (InterSpeech), Singapore, 2014.",
+  "doi": "10.21437/interspeech.2014-329",
+  "title": "Tandem deep features for text-dependent speaker verification",
+  "venue": "Interspeech 2014",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.795
+ },
+ {
+  "idx": 215,
+  "entry": "Jianwei Niu, Yanmin Qian and Kai Yu. Acoustic Emotion Recognition using Deep Neural Network. In Proc. International Symposium on Chinese Spoken Language Processing (ISCSLP), Florence, Italty, 2014.",
+  "doi": "10.1109/iscslp.2014.6936657",
+  "title": "Acoustic emotion recognition using deep neural network",
+  "venue": "The 9th International Symposium on Chinese Spoken Language Processing",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 216,
+  "entry": "Tianxing He, Yuchen Fan, Yanmin Qian, Tian Tan and Kai Yu. Reshaping Deep Neural Network For Fast Decoding By Node Pruning. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Florence, Italty, 2014.",
+  "doi": "10.1109/icassp.2014.6853595",
+  "title": "Reshaping deep neural network for fast decoding by node-pruning",
+  "venue": "2014 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 217,
+  "entry": "Suliang Bu, Yanmin Qian, Khe Chai Sim, Yongbin You, Kai Yu. Second order vector taylor series based robust speech recognition. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Florence, Italty, 2014.",
+  "doi": "10.1109/icassp.2014.6853902",
+  "title": "Second order vector taylor series based robust speech recognition",
+  "venue": "2014 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 218,
+  "entry": "Wei Deng, Yanmin Qian, Yuchen Fan, Tianfan Fu and Kai Yu. Stochastic data sweeping for fast DNN training. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Florence, Italty, 2014.",
+  "doi": "10.1109/icassp.2014.6853594",
+  "title": "Stochastic data sweeping for fast DNN training",
+  "venue": "2014 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2014,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 219,
+  "entry": "Yanmin Qian, Kai Yu and Jia Liu. Combination of Data Borrowing Strategies for Low-Resource LVCSR. In Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Olomouc, Czech Republic, 2013.",
+  "doi": "10.1109/asru.2013.6707764",
+  "title": "Combination of data borrowing strategies for low-resource LVCSR",
+  "venue": "2013 IEEE Workshop on Automatic Speech Recognition and Understanding",
+  "year": 2013,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 220,
+  "entry": "Kai Yu and Hainan Xu. Cluster Adaptive Training With Factorized Decision Trees For Speech Recognition. In Proc. 14th Annual Conference of the International Speech Communication Association (InterSpeech), Lyon, France, 2013.",
+  "doi": "10.21437/interspeech.2013-335",
+  "title": "Cluster adaptive training with factorized decision trees for speech recognition",
+  "venue": "Interspeech 2013",
+  "year": 2013,
+  "cited_by_crossref": null,
+  "match_score": 0.963
+ },
+ {
+  "idx": 221,
+  "entry": "Peilu Wang, Ruihua Sun, Hai Zhao, Kai Yu. A New Word Language Model Evaluation Metric For Character Based Languages InThe 12th China National Conference on Computational Linguistics(CNNCL), Suzhou, China, 2013",
+  "doi": "10.1007/978-3-642-41491-6_29",
+  "title": "A New Word Language Model Evaluation Metric for Character Based Languages",
+  "venue": "Lecture Notes in Computer Science",
+  "year": 2013,
+  "cited_by_crossref": null,
+  "match_score": 0.929
+ },
+ {
+  "idx": 222,
+  "entry": "Hainan Xu, Yuchen Fan and Kai Yu. Development of the 2012 SJTU HVR System. In Proc. International Conference on Multimodal Interaction (ICMI), Santa Monica, U.S.A., 2012.",
+  "doi": "10.1145/2388676.2388790",
+  "title": "Development of the 2012 SJTU HVR system",
+  "venue": "Proceedings of the 14th ACM international conference on Multimodal interaction",
+  "year": 2012,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 223,
+  "entry": "Kai Yu. Review of F0 modelling and generation in HMM based speech synthesis. In Proc. The 11th International Conference on Signal Processing (ICSP), Beijing, China, 2012.",
+  "doi": "10.1109/icosp.2012.6491559",
+  "title": "Review of F0 modelling and generation in HMM based speech synthesis",
+  "venue": "2012 IEEE 11th International Conference on Signal Processing",
+  "year": 2012,
+  "cited_by_crossref": null,
+  "match_score": 0.971
+ },
+ {
+  "idx": 224,
+  "entry": "Matthew Henderson, Milica Gasic, Blaise Thomson, Pirros Tsiakoulis, Kai Yu, Steve Young. Discriminative Spoken Language Understanding Using Word Confusion Networks. In Proc. IEEE Spoken Language Technology Workshop (SLT), Miami, U.S.A., 2012.",
+  "doi": "10.1109/slt.2012.6424218",
+  "title": "Discriminative spoken language understanding using word confusion networks",
+  "venue": "2012 IEEE Spoken Language Technology Workshop (SLT)",
+  "year": 2012,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 225,
+  "entry": "Milica Gasic, Pirros Tsiakoulis, Matt Henderson, Blaise Thomson, Kai Yu, Eli Tzirkel and Steve Young. The effect of cognitive load on a statistical dialogue system. In Proc. SIGDIAL Workshop on Discourse and Dialogue (SIGDIAL), Seoul, South Korea, 2012.",
+  "doi": null,
+  "reason": "title_mismatch(0.71)"
+ },
+ {
+  "idx": 226,
+  "entry": "Khechai Sim, Shengdong Zhao, Kai Yu and Hank Liao. ICMI’12 Grand Challenge - Haptic Voice Recognition. In Proc. The 14th ACM International Conference on Multimodal Interaction (ICMI), Santa Monica, U.S.A., 2012.",
+  "doi": "10.1145/2388676.2388759",
+  "title": "ICMI'12 grand challenge",
+  "venue": "Proceedings of the 14th ACM international conference on Multimodal interaction",
+  "year": 2012,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 227,
+  "entry": "Milica Gasic, Filip Jurcicek, Blaise Thomson, Kai Yu and Steve Young. On-line policy optimisation of spoken dialogue systems via live interaction with human subjects. In Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), New York, U.S.A., 2011.",
+  "doi": "10.1109/asru.2011.6163950",
+  "title": "On-line policy optimisation of spoken dialogue systems via live interaction with human subjects",
+  "venue": "2011 IEEE Workshop on Automatic Speech Recognition &amp; Understanding",
+  "year": 2011,
+  "cited_by_crossref": null,
+  "match_score": 0.99
+ },
+ {
+  "idx": 228,
+  "entry": "Pirros Tsiakoulis, Milica Gasic, Matthew Henderson, Jorge Prombonas, Blaise Thomson, Kai Yu, Steve Young. Statistical Methods for Building Robust Spoken Dialogue Systems in an Automobile. In Proc. The 4th International Conference on Applied Human Factors and Ergonomics (AHFE), San Francisco, U.S.A., 2012.",
+  "doi": null,
+  "reason": "title_mismatch(0.35)"
+ },
+ {
+  "idx": 229,
+  "entry": "Alan W Black, Susanne Burger, Alistair Conkie, Helen Hastie, Simon Keizer, Oliver Lemon, Nicolas Merigaud, Gabriel Parent, Gabriel Schubiner, Blaise Thomson, Jason D. Williams, Kai Yu, Steve Young, and Maxine Eskenazi. Spoken Dialog Challenge 2010: Comparison of Live and Control Test Results . In Proc. SIGDIAL Workshop on Discourse and Dialogue (SIGDIAL), Portland, Oregon, 2011.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 230,
+  "entry": "Filip Jurcicek, Simon Keizer, Milica Gasic, Francois Mairesse, Blaise Thomson, Kai Yu, and Steve Young. Real user evaluation of spoken dialogue systems using Amazon Mechanical Turk. In Proc. The International Speech Communication Association (InterSpeech), Florence, Italy, 2011.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 231,
+  "entry": "Kai Yu and Steve Young. Joint modelling of voicing label and continuous F0 for HMM based speech synthesis. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Prague, Czech, 2011.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 232,
+  "entry": "Lei Jia, Kai Yu and Bo Xu. Structured precision modelling with Cholesky basis superposition for speech recognition. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Prague, Czech, 2011.",
+  "doi": "10.1109/icassp.2011.5947521",
+  "title": "Structured precision modelling with Cholesky Basis Superposition for speech recognition",
+  "venue": "2011 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+  "year": 2011,
+  "cited_by_crossref": null,
+  "match_score": 0.997
+ },
+ {
+  "idx": 233,
+  "entry": "Blaise Thomson, Kai Yu, Simon Keizer, Milica Gasic, Filip Jurcicek, Francois Mairesse and Steve Young. Bayesian dialogue system for the Let’s Go spoken dialogue challenge. In Proc. IEEE Spoken Language Technology Workshop (SLT), Berkeley, U.S.A., 2010.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 234,
+  "entry": "Blaise Thomson, Filip Jurcicek, Milica Gasic, Simon Keizer, Francois Mairesse, Kai Yu and Steve Young. Parameter learning for POMDP spoken dialogue models. In Proc. IEEE Spoken Language Technology Workshop (SLT), Berkeley, U.S.A., 2010.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 235,
+  "entry": "Kai Yu, Blaise Thomson and Steve Young. From discontinuous to continuous F0 modelling In HMM-based speech synthesis. In The 7th International Society for Compute Association Speech Synthesis Workshop (ISCA SSW7), Kyoto, Japan, 2010.",
+  "doi": null,
+  "reason": "title_mismatch(0.66)"
+ },
+ {
+  "idx": 236,
+  "entry": "Mark Gales and Kai Yu. Canonical state models for automatic speech recognition. In Proc. The International Speech Communication Association (InterSpeech), Makuhari, Japan, 2010.",
+  "doi": "10.21437/interspeech.2010-11",
+  "title": "Canonical state models for automatic speech recognition",
+  "venue": "Interspeech 2010",
+  "year": 2010,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 237,
+  "entry": "Filip Jurcicek, Blaise Thomson, Simon Keizer, Francois Mairesse, Milica Gasic, Kai Yu and Steve Young. Natural Belief-Critic: a reinforcement algorithm for parameter estimation in statistical spoken dialogue systems. In Proc. The International Speech Communication Association (InterSpeech), Makuhari, Japan, 2010.",
+  "doi": "10.21437/interspeech.2010-41",
+  "title": "Natural belief-critic: a reinforcement algorithm for parameter estimation in statistical spoken dialogue systems",
+  "venue": "Interspeech 2010",
+  "year": 2010,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 238,
+  "entry": "Milica Gasic, Filip Jurcicek, Simon Keizer, Francois Mairesse, Blaise Thomson, Kai Yu and Steve Young. Gaussian processes for fast policy optimisation of POMDPbased dialogue managers. In The Annual SIGdial Meeting on Discourse and Dialogue (SIGDIAL), Tokyo, Japan, 2010.",
+  "doi": null,
+  "reason": "title_mismatch(0.31)"
+ },
+ {
+  "idx": 239,
+  "entry": "Simon Keizer, Milica Gasic, Filip Jurcicek, Francois Mairesse, Blaise Thomson, Kai Yu and Steve Young. Parameter estimation for agenda-based user simulation. In The Annual SIGdial Meeting on Discourse and Dialogue (SIGDIAL), Tokyo, Japan, 2010.",
+  "doi": null,
+  "reason": "title_mismatch(0.34)"
+ },
+ {
+  "idx": 240,
+  "entry": "Francois Mairesse, Milica Gasic, Filip Jurcicek, Simon Keizer, Jorge Prombonas, Blaise Thomson, Kai Yu and Steve Young. Phrase-based statistical language generation using graphical models and active learning. In Proc. The Annual Meeting on Association for Computational Linguistics (ACL), Uppsala, Sweden, 2010.",
+  "doi": null,
+  "reason": "title_mismatch(0.49)"
+ },
+ {
+  "idx": 241,
+  "entry": "Kai Yu, Francois Mairesse and Steve Young. Word-level emphasis modelling in HMM-based speech synthesis. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Dallas, U.S.A., 2010.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 242,
+  "entry": "Milica Gasic, Fabrice Lefevre, Filip Jurcicek, Simon Keizer, Francois Mairesse, Blaise Thomson, Kai Yu and Steve Young. Back-off action selection in summary spacebased POMDP dialogue systems. In Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Merano, Italy, 2009.",
+  "doi": null,
+  "reason": "title_mismatch(0.59)"
+ },
+ {
+  "idx": 243,
+  "entry": "Fabrice Lefevre, Milica Gasic, Filip Jurcicek, Simon Keizer, Francois Mairesse, Blaise Thomson, Kai Yu and Steve Young. K-nearest neighbor Monte-Carlo control algorithm for POMDP-based dialogue systems. In Proc. SIGDIAL Workshop on Discourse and Dialogue (SIGDIAL), London, U.K., 2009.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 244,
+  "entry": "Filip Jurcicek, Milica Gasic, Simon Keizer, Francois Mairesse, Blaise Thomson, Kai Yu and Steve Young. Transformation-based learning for semantic parsing. In Proc. The Annual Conference of the International Speech Communication Association (InterSpeech), Brighton, U.K., 2009.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 245,
+  "entry": "Kai Yu, Tomiki Toda, Milica Gasic, Simon Keizer, Francois Mairesse, Blaise Thomson and Steve Young. Probabilistic modelling of F0 in unvoiced regions in HMM based speech synthesis. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Taipei, Taiwan, 2009.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 246,
+  "entry": "Francois Mairesse, Milica Gasic, Filip Jurcicek, Simon Keizer, Blaise Thomson, Kai Yu and Steve Young. Spoken language understanding from unaligned data using discriminative classification models. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Taipei, Taiwan, 2009.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 247,
+  "entry": "Simon Keizer, Milica Gasic, Francois Mairesse, Blaise Thomson, Kai Yu and Steve Young. Modelling user behaviour in the HIS-POMDP dialogue manager. In Proc. IEEE Workshop on Spoken Language Technology (SLT), Goa, India, 2008.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 248,
+  "entry": "Chandra K. Raut, Kai Yu and Mark Gales. Adaptive training using discriminative mapping transforms. In Proc. The Annual Conference of the International Speech Communication Association (InterSpeech), Brisbane, Australia, 2008.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 249,
+  "entry": "Blaise Thomson, Kai Yu, Milica Gasic, Simon Keizer, Francois Mairesse, Jost Schatzmann and Steve Young. Evaluating semantic-level confidence scores with multiple hypotheses. In Proc. The Annual Conference of the International Speech Communication Association (InterSpeech), Brisbane, Australia, 2008.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 250,
+  "entry": "Blaise Thomson, Milica Gasic, Simon Keizer, Francois Mairesse, Jost Schatzmann, Kai Yu and Steve Young. User study of the Bayesian Update of Dialogue State approach to dialogue management. In Proc. The Annual Conference of the International Speech Communication Association (InterSpeech), Brisbane, Australia, 2008.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 251,
+  "entry": "Milica Gasic, Simon Keizer, Francois Mairesse, Jost Schatzmann, Blaise Thomson, Kai Yu and Steve Young. Training and evaluation of the HIS POMDP dialogue system in noise. In Proc. SIGDIAL Workshop on Discourse and Dialogue (SIGDIAL), Columbus, U.S.A., 2008.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 252,
+  "entry": "Kai Yu, Mark Gales, and Philip Woodland. Unsupervised discriminative adaptation using discriminative mapping transforms. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Las Vegas, U.S.A., 2008.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 253,
+  "entry": "Xunying Liu, William Byrne, Mark Gales, Adria Gispert, Marcus Tomalin, Phillip Woodland and Kai Yu. Discriminative language model adaptation for Mandarin broadcast speech transcription and translation. In Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Kyoto, Japan, 2007.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 254,
+  "entry": "Mark Gales, Frank Diehl, Chandra Raut, Marcus Tomalin, Phillip Woodland and Kai Yu. Development of a phonetic system for large vocabulary Arabic speech recognition. In Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Kyoto, Japan, 2007.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 255,
+  "entry": "Kai Yu, Mark Gales, and Philip Woodland. Unsupervised training with directed manual transcription for recognizing Mandarin broadcast audio. In Proc. The Annual Conference of the International Speech Communication Association (InterSpeech), Antwerp, Belgium, 2007.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 256,
+  "entry": "Mark Gales, Xunying Liu, Rohit Sinha, Philip Woodland, Kai Yu, Spyridon Matsoukas, Tim Ng, Kham Nguyen, Long Nguyen, Jean-Luc Gauvain, Lori Lamel, Abdelkhalek Messaoudi. Speech recognition system combination for machine translation. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Honolulu, U.S.A., 2007.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 257,
+  "entry": "Marcus Tomalin, Mark Gales, Xunying Liu, Khe Chai Sim, Rohit Sinha, Lan Wang, Phillip Woodland and Kai Yu. Improving speech transcription for Mandarin-English translation. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Honolulu, U.S.A., 2007.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 258,
+  "entry": "Kai Yu and Mark Gales. Incremental adaptation using Bayesian inference. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Toulouse, France, 2006.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 259,
+  "entry": "Kai Yu and Mark Gales. Bayesian adaptation and adaptively trained systems. In Proc. IEEE Automatic Speech Recognition and Understanding Workshop (ASRU), Cancun, Mexico, 2005.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 260,
+  "entry": "Gunnar Evermann, Ho Yin Chan, Mark Gales, Bin Jia, David Mrva, Philip Woodland, and Kai Yu. Training LVCSR systems on thousands of hours of data. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Philadelphia, U.S.A., 2005.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 261,
+  "entry": "Mark Gales, Bin Jia, Xunying Liu, Khe Chai Sim, Philip Woodland, and Kai Yu. Development of the CUHTK 2004 Mandarin conversational telephone speech transcription system. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Philadelphia, U.S.A., 2005.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 262,
+  "entry": "Xunying Liu, Mark Gales, Khe Chai Sim, and Kai Yu. Investigation of acoustic modelling techniques for LVCSR systems. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Philadelphia, U.S.A., 2005.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 263,
+  "entry": "Kai Yu and Mark Gales. Adaptive training using structured transforms. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Montreal, Canada, 2004.",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 264,
+  "entry": "Sue Tranter, Kai Yu, Gunnar Evermann, and Philip Woodland. Generating and evaluating segmentations for automatic speech recognition of conversational telephone speech. In Proc. IEEE International Conference on Acoustic, Speech and Signal Processing (ICASSP), Montreal, Canada, 2004. Technical Report",
+  "doi": null,
+  "reason": "author_mismatch"
+ },
+ {
+  "idx": 265,
+  "entry": "Kai Yu and Lu Chen. Dialogue state tracking in statistical dialogue management. Technical Report SP2014-108(2014-12), The Institute of Electronics, Information and Communication Engineers (IEICE), 2014.",
+  "doi": null,
+  "reason": "title_mismatch(0.73)"
+ },
+ {
+  "idx": 266,
+  "entry": "Kai Yu and Mark Gales. Bayesian adaptation and adaptive training. Technical Report CUED/F-INFENG/TR542, Cambridge University Engineering Department, 2006.",
+  "doi": null,
+  "reason": "title_mismatch(0.73)"
+ },
+ {
+  "idx": 267,
+  "entry": "Kai Yu and Mark Gales. Discriminative cluster adaptive training. Technical Report CUED/F-INFENG/TR486, Cambridge University Engineering Department, 2004.",
+  "doi": "10.1109/tsa.2005.858555",
+  "title": "Discriminative cluster adaptive training",
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+  "year": 2006,
+  "cited_by_crossref": null,
+  "match_score": 0.92
+ },
+ {
+  "idx": 268,
+  "entry": "Sue Tranter, Kai Yu, Douglas Reynolds, Gunnar Evermann, Do Yeong Kim, and Philip Woodland. An investigation into the interactions between speaker diarization systems and automatic speech transcription. Technical Report CUED/F-INFENG/TR464, Cambridge University Engineering Department, 2003.",
+  "doi": null,
+  "reason": "title_mismatch(0.54)"
+ }
+]

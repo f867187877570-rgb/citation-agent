@@ -1,0 +1,27 @@
+{
+ "target": {
+  "id": "ruiwang",
+  "name_cn": "王瑞",
+  "name_en": "Rui Wang",
+  "affiliation": "上海交通大学 计算机学院（NLP/机器翻译）",
+  "homepage": "https://wangruinlp.github.io/"
+ },
+ "project": "targets_workspace/王瑞_采集",
+ "published_at": "2026-12-07 12:44:22",
+ "files": [
+  "调研报告_王瑞.md",
+  "调研报告_王瑞.docx",
+  "调研报告_王瑞.pdf",
+  "证据表.csv",
+  "evidence.json",
+  "覆盖统计.md",
+  "process/trace.jsonl"
+ ],
+ "stats": {
+  "evidence": 8,
+  "positive": 0,
+  "famous_positive": 0,
+  "checked": 4,
+  "download_failed": 2
+ }
+}

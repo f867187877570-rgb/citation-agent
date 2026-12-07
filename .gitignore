@@ -1,0 +1,36 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 运行时产物（可重新生成，不入库）----
+# 网络响应缓存（S2 / Crossref / OpenCitations），重跑会自动重建
+data/cache/
+**/data/cache/
+# 正文抽取结果（体积大，由 step9 重新下载生成）
+data/fulltext/
+**/data/fulltext/
+# SciCite 数据集（可重新下载：https://s2-research.s3.amazonaws.com/scicite/scicite.tar.gz）
+data/scicite_data/
+data/scicite/
+# 运行日志
+*.log
+**/server.log
+
+# ---- WebUI 运行时 ----
+webui/_payloads/
+webui/_srv_*.txt
+
+# ---- 临时文件 ----
+*.tmp
+*.bak
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
+desktop.ini
+_srv_*.txt
+_chk*.js
+_rebuild_test.log

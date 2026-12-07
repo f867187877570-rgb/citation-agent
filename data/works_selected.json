@@ -1,0 +1,264 @@
+{
+ "rule": {
+  "min_cites": 60,
+  "min_oa": 15,
+  "top_k": 8
+ },
+ "candidates": [
+  {
+   "paper_id": "b4300fbc44973301810017cf917bd6e5b1eadd3f",
+   "doi": "10.1016/j.csl.2009.04.001",
+   "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+   "year": 2010,
+   "s2_cited_by": 549,
+   "crossref_cited_by": 238,
+   "citers_in_contexts": 400,
+   "citers_with_oa": 66,
+   "meets": true
+  },
+  {
+   "paper_id": "8043cbfed66c98d2255ea79254de620837478099",
+   "doi": "10.1109/taslp.2016.2602884",
+   "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+   "year": 2016,
+   "s2_cited_by": 336,
+   "crossref_cited_by": 283,
+   "citers_in_contexts": 336,
+   "citers_with_oa": 97,
+   "meets": true
+  },
+  {
+   "paper_id": "50db74aa7e662b640ccbf37788af62cd8af3e930",
+   "doi": "10.18653/v1/2021.acl-long.198",
+   "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+   "year": 2021,
+   "s2_cited_by": 245,
+   "crossref_cited_by": 109,
+   "citers_in_contexts": 150,
+   "citers_with_oa": 26,
+   "meets": true
+  },
+  {
+   "paper_id": "cbfe9f4674a7224a069c6fb4394e2284eeaa95b9",
+   "doi": "10.1016/j.specom.2015.07.003",
+   "title": "Deep feature for text-dependent speaker verification",
+   "year": 2015,
+   "s2_cited_by": 181,
+   "crossref_cited_by": 121,
+   "citers_in_contexts": 150,
+   "citers_with_oa": 37,
+   "meets": true
+  },
+  {
+   "paper_id": "e81e44772c95e1283f0806c6101c161418ebb883",
+   "doi": "10.1109/apsipaasc47483.2019.9023039",
+   "title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+   "year": 2019,
+   "s2_cited_by": 169,
+   "crossref_cited_by": 117,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 27,
+   "meets": true
+  },
+  {
+   "paper_id": "6acd8bcc2bbf967c24f3e050fda0a273d18b79df",
+   "doi": "10.1023/a:1015244902967",
+   "title": "Kernel Nearest-Neighbor Algorithm",
+   "year": 2002,
+   "s2_cited_by": 156,
+   "crossref_cited_by": 117,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 21,
+   "meets": true
+  },
+  {
+   "paper_id": "713a4babdac190abb2fba619e449105b7f6f0fed",
+   "doi": "10.1609/aaai.v34i05.6250",
+   "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+   "year": 2020,
+   "s2_cited_by": 148,
+   "crossref_cited_by": 57,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 16,
+   "meets": true
+  },
+  {
+   "paper_id": "54dd1600ad9e0b2d5a2899c3b7a7a403087823ae",
+   "doi": "10.18653/v1/2021.emnlp-main.343",
+   "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+   "year": 2021,
+   "s2_cited_by": 139,
+   "crossref_cited_by": 36,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 6,
+   "meets": false
+  },
+  {
+   "paper_id": "d23a831302a2a71894f4307e22cef72a7bd8069a",
+   "doi": "10.1109/tasl.2010.2076805",
+   "title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+   "year": 2011,
+   "s2_cited_by": 135,
+   "crossref_cited_by": 74,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 26,
+   "meets": true
+  },
+  {
+   "paper_id": "92aec98baa6ad60dd137f28b14fbb3aede32c739",
+   "doi": "10.18653/v1/d18-1299",
+   "title": "Towards Universal Dialogue State Tracking",
+   "year": 2018,
+   "s2_cited_by": 129,
+   "crossref_cited_by": 42,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 16,
+   "meets": true
+  },
+  {
+   "paper_id": "87d810fcea61068e8b29f2b75fa1cbb00c190bea",
+   "doi": "10.1109/icassp.2014.6853595",
+   "title": "Reshaping deep neural network for fast decoding by node-pruning",
+   "year": 2014,
+   "s2_cited_by": 122,
+   "crossref_cited_by": 82,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 25,
+   "meets": true
+  },
+  {
+   "paper_id": "93f924fa3d9920edc10469b04c90960c03dce856",
+   "doi": "10.21437/interspeech.2018-1545",
+   "title": "Angular Softmax for Short-Duration Text-independent Speaker Verification",
+   "year": 2018,
+   "s2_cited_by": 103,
+   "crossref_cited_by": 66,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 22,
+   "meets": true
+  },
+  {
+   "paper_id": "3eb8d026cb107619a51b48063a121e28f564b90f",
+   "doi": "10.1145/3474085.3479236",
+   "title": "DEPA",
+   "year": 2021,
+   "s2_cited_by": 89,
+   "crossref_cited_by": 61,
+   "citers_in_contexts": 89,
+   "citers_with_oa": 20,
+   "meets": true
+  },
+  {
+   "paper_id": "02a98583cde1e8478880856162f3884cfb78a963",
+   "doi": "10.1109/icassp.2017.7953080",
+   "title": "End-to-end spoofing detection with raw waveform CLDNNS",
+   "year": 2017,
+   "s2_cited_by": 88,
+   "crossref_cited_by": 48,
+   "citers_in_contexts": 88,
+   "citers_with_oa": 17,
+   "meets": true
+  },
+  {
+   "paper_id": "f73259e33e0ca9372774d121aad351e3e37f457e",
+   "doi": "10.1109/asru.2011.6163950",
+   "title": "On-line policy optimisation of spoken dialogue systems via live interaction with human subjects",
+   "year": 2011,
+   "s2_cited_by": 87,
+   "crossref_cited_by": 22,
+   "citers_in_contexts": 87,
+   "citers_with_oa": 6,
+   "meets": false
+  }
+ ],
+ "selected": [
+  {
+   "paper_id": "b4300fbc44973301810017cf917bd6e5b1eadd3f",
+   "doi": "10.1016/j.csl.2009.04.001",
+   "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+   "year": 2010,
+   "s2_cited_by": 549,
+   "crossref_cited_by": 238,
+   "citers_in_contexts": 400,
+   "citers_with_oa": 66,
+   "meets": true
+  },
+  {
+   "paper_id": "8043cbfed66c98d2255ea79254de620837478099",
+   "doi": "10.1109/taslp.2016.2602884",
+   "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+   "year": 2016,
+   "s2_cited_by": 336,
+   "crossref_cited_by": 283,
+   "citers_in_contexts": 336,
+   "citers_with_oa": 97,
+   "meets": true
+  },
+  {
+   "paper_id": "50db74aa7e662b640ccbf37788af62cd8af3e930",
+   "doi": "10.18653/v1/2021.acl-long.198",
+   "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+   "year": 2021,
+   "s2_cited_by": 245,
+   "crossref_cited_by": 109,
+   "citers_in_contexts": 150,
+   "citers_with_oa": 26,
+   "meets": true
+  },
+  {
+   "paper_id": "cbfe9f4674a7224a069c6fb4394e2284eeaa95b9",
+   "doi": "10.1016/j.specom.2015.07.003",
+   "title": "Deep feature for text-dependent speaker verification",
+   "year": 2015,
+   "s2_cited_by": 181,
+   "crossref_cited_by": 121,
+   "citers_in_contexts": 150,
+   "citers_with_oa": 37,
+   "meets": true
+  },
+  {
+   "paper_id": "e81e44772c95e1283f0806c6101c161418ebb883",
+   "doi": "10.1109/apsipaasc47483.2019.9023039",
+   "title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+   "year": 2019,
+   "s2_cited_by": 169,
+   "crossref_cited_by": 117,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 27,
+   "meets": true
+  },
+  {
+   "paper_id": "6acd8bcc2bbf967c24f3e050fda0a273d18b79df",
+   "doi": "10.1023/a:1015244902967",
+   "title": "Kernel Nearest-Neighbor Algorithm",
+   "year": 2002,
+   "s2_cited_by": 156,
+   "crossref_cited_by": 117,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 21,
+   "meets": true
+  },
+  {
+   "paper_id": "713a4babdac190abb2fba619e449105b7f6f0fed",
+   "doi": "10.1609/aaai.v34i05.6250",
+   "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+   "year": 2020,
+   "s2_cited_by": 148,
+   "crossref_cited_by": 57,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 16,
+   "meets": true
+  },
+  {
+   "paper_id": "d23a831302a2a71894f4307e22cef72a7bd8069a",
+   "doi": "10.1109/tasl.2010.2076805",
+   "title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+   "year": 2011,
+   "s2_cited_by": 135,
+   "crossref_cited_by": 74,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 26,
+   "meets": true
+  }
+ ]
+}

@@ -1,0 +1,4530 @@
+[
+ {
+  "paper_id": "9702aa281204e7a692fb3ecc83981198426ff70d",
+  "doi": "10.1162/tacl_a_00642",
+  "title": "Exploring Human-Like Translation Strategy with Large Language\n                    Models",
+  "year": 2024,
+  "s2_cited_by": 128,
+  "fetched": 100,
+  "citations": [
+   {
+    "citing_paper_id": "2c1a760d40bd4e65550d9e18a12c3b721ae7c73f",
+    "citing_title": "A cross-domain topic recommendation system for enhancing media-academic exchange in cybersecurity",
+    "citing_year": 2026,
+    "citing_venue": "International Journal of Data Science and Analysis",
+    "citing_authors": [
+     {
+      "id": "2145417616",
+      "name": "Ling-Ling Zhang"
+     },
+     {
+      "id": "2230445115",
+      "name": "A. Mashatan"
+     },
+     {
+      "id": "2340658538",
+      "name": "Xing-Wei Yang"
+     },
+     {
+      "id": "22690431",
+      "name": "Morteza Zihayat"
+     }
+    ],
+    "citing_doi": "10.1007/s41060-026-01352-x",
+    "contexts": [
+     "…in natural language processing (NLP) have introduced sophisticated models, including large language models (LLMs), which offer enhanced capabilities in understanding and generating human-like text [42], traditional methods like LDA remain widely used due to their robustness and interpretability."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "365a4e4dc7a6b9be7aae61eea4e9dab98842c1b9",
+    "citing_title": "From Guidelines to Practice: Defining Requirements for AI Red-Teaming Tools",
+    "citing_year": 2026,
+    "citing_venue": "",
+    "citing_authors": [
+     {
+      "id": "2526101836",
+      "name": "G. Tran"
+     },
+     {
+      "id": "2526102068",
+      "name": "Thai Duong Huynh"
+     },
+     {
+      "id": "88684785",
+      "name": "Randolph Loh"
+     },
+     {
+      "id": "2273545967",
+      "name": "Balachandar Gowrisankar"
+     },
+     {
+      "id": "2526358101",
+      "name": "Zi-Hao Wang"
+     },
+     {
+      "id": "2351901594",
+      "name": "Moe Thu Kyaw"
+     },
+     {
+      "id": "2515995289",
+      "name": "Jun Sun"
+     },
+     {
+      "id": "1726025",
+      "name": "A. Kong"
+     },
+     {
+      "id": "2138017",
+      "name": "V. Thing"
+     }
+    ],
+    "citing_doi": null,
+    "contexts": [
+     "They are efficient in text generation, summarization, translation [5–7], and can be effectively applied in a wider range of application scenarios such as code generation, research and education in medicine, automated financial report generation, and forecasting market trends and analysis of…"
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "1b74131875949b5d6f0e6bcf01a02832689bcb75",
+    "citing_title": "Automated terminology enhancement for domain-specific translation using large language models",
+    "citing_year": 2026,
+    "citing_venue": "Scientific Reports",
+    "citing_authors": [
+     {
+      "id": "2274846271",
+      "name": "Yan Huang"
+     },
+     {
+      "id": "2438344755",
+      "name": "Wei Liu"
+     },
+     {
+      "id": "2357704904",
+      "name": "Jia-Yi Wang"
+     },
+     {
+      "id": "7296513",
+      "name": "Hui-Dong Zhu"
+     }
+    ],
+    "citing_doi": "10.1038/s41598-026-77426-4",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "cf4537c44026ab93370a3a968105d4ef2b4ce8ee",
+    "citing_title": "Balanced and efficient federated inference of large language models",
+    "citing_year": 2026,
+    "citing_venue": "Frontiers of Computer Science",
+    "citing_authors": [
+     {
+      "id": "2344242093",
+      "name": "Lu-Lu Zhang"
+     },
+     {
+      "id": "1720763685",
+      "name": "Qian Tao"
+     },
+     {
+      "id": "2315365897",
+      "name": "Zi-Mu Zhou"
+     },
+     {
+      "id": "2315640068",
+      "name": "Yuan-Yuan Zhang"
+     },
+     {
+      "id": "2275119554",
+      "name": "Yu-Xiang Wang"
+     },
+     {
+      "id": "2292033453",
+      "name": "Yong-Xin Tong"
+     }
+    ],
+    "citing_doi": "10.1007/s11704-026-60010-4",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "a0008746c85842c4417a9d20bdd7ba55bde44fe1",
+    "citing_title": "Embedding-based adaptive rejection preference optimization for low-resource machine translation",
+    "citing_year": 2026,
+    "citing_venue": "Language Resources and Evaluation",
+    "citing_authors": [
+     {
+      "id": "2238054495",
+      "name": "Jihad R’baiti"
+     },
+     {
+      "id": "2374055956",
+      "name": "Yassine Rachidy"
+     },
+     {
+      "id": "3068590",
+      "name": "Youssef Hmamouche"
+     },
+     {
+      "id": "2217488845",
+      "name": "A. El Fallah Seghrouchni"
+     }
+    ],
+    "citing_doi": "10.1007/s10579-026-09958-0",
+    "contexts": [
+     "Prompting strategies vary considerably in how translation-relevant knowledge is provided to LLMs, ranging from direct translation instruc - tions (Zhang et al., 2023) and linguistic information (Ramos et al., 2025) to structured contextual guidance (He et al., 2024).",
+     "More recently, LLMs constitute a currently known direction for machine translation across both high-and low-resource languages (Zhang et al., 2023; He et al., 2024).",
+     "MAPS, for example, extracts keywords, topics, and relevant demonstrations before translation (He et al., 2024), whereas CompTra decomposes sentences, retrieves relevant in-context examples, and recombines their translations (Zebaze et al., 2025).",
+     "Existing studies have improved their translation capabilities through prompting and in-context learning (He et al., 2024; Zebaze et al., 2025; Ramos et al., 2025), fine-tuning (Xu et al., 2024a; Jasonarson & Steingrimsson, 2025), hybrid LLM–NMT systems (Wu et al., 2025)."
+    ],
+    "intents": [],
+    "is_influential": true
+   },
+   {
+    "citing_paper_id": "cb609fd5cc26ac222b1771000ec9173486055073",
+    "citing_title": "Breaking Babel: A Self-Evolving Multi-Agent System for Long-Form Subtitle Translation",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2304364004",
+      "name": "Hai-Bo Jin"
+     },
+     {
+      "id": "2506238673",
+      "name": "Xin-Jie Li"
+     },
+     {
+      "id": "50178247",
+      "name": "Najmeh Sadoughi"
+     },
+     {
+      "id": "2499575686",
+      "name": "Yang Liu"
+     },
+     {
+      "id": "2455183223",
+      "name": "Yi-Bo Wang"
+     },
+     {
+      "id": "2340402124",
+      "name": "Zhu Liu"
+     },
+     {
+      "id": "2510549287",
+      "name": "Yu-Zong Liu"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2609.38660",
+    "contexts": [
+     "MAPS (He et al., 2024), TransAgents (Wu et al., 2024), TEaR (Feng et al., 2025), and DRT (Wang et al., 2025b) decompose translation into complementary processes such as knowledge elicitation, generation, estimation, criticism, and refinement.",
+     "…2024; Nguyen et al., 2025; Zhang et al., 2026; Acikgoz et al., 2026; Chen et al., 2026), improve model reasoning through self-generated supervision (Zelikman et al., 2022; Zeng et al., 2025; Tian et al., 2024), or evolve persistent memory at inference time (Suzgun et al., 2025; Wei et al., 2025).",
+     "Existing systems mainly use role-based collaboration for generation, evaluation, and refinement (He et al., 2024; Wu et al., 2024; Feng et al., 2025; Wang et al., 2025b; Li et al., 2025; Wang et al., 2025a), or introduce persistent context for document and subtitle translation (Wang et al., 2025d;…"
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "3ee1117f58cebaea3dab355efc92c3c2db13e670",
+    "citing_title": "Can AI translate culture? An empirical assessment of LLMs’ translation of Chinese legal culture-specific items",
+    "citing_year": 2026,
+    "citing_venue": "Cogent Social Sciences",
+    "citing_authors": [
+     {
+      "id": "2483623255",
+      "name": "Feng-Qi Li"
+     },
+     {
+      "id": "2500574610",
+      "name": "Fengyang Lyu"
+     }
+    ],
+    "citing_doi": "10.1080/23311886.2026.2732524",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "94603da12d935753c02a666751a281581f95f324",
+    "citing_title": "Deep learning-based automatic evaluation model for translation quality of master of translation and interpreting",
+    "citing_year": 2026,
+    "citing_venue": "Discover Artificial Intelligence",
+    "citing_authors": [
+     {
+      "id": "2327707090",
+      "name": "Biao Li"
+     },
+     {
+      "id": "2459076491",
+      "name": "Xiao-Tong Wang"
+     },
+     {
+      "id": "2327723103",
+      "name": "Jianxun Guo"
+     },
+     {
+      "id": "2212243617",
+      "name": "Ji-Lin Chang"
+     },
+     {
+      "id": "2327613007",
+      "name": "Lei Zhang"
+     },
+     {
+      "id": "2328262398",
+      "name": "Chun Ding"
+     }
+    ],
+    "citing_doi": "10.1007/s44163-026-01711-4",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "b80caf8b4e8a2d3c55fffc7f20e0c9a0d2c460ee",
+    "citing_title": "The role of diversity in few-shot learning for multi-label classification of legal documents",
+    "citing_year": 2026,
+    "citing_venue": "Artificial Intelligence and Law",
+    "citing_authors": [
+     {
+      "id": "2202949949",
+      "name": "Subinay Adhikary"
+     },
+     {
+      "id": "1698027",
+      "name": "Debasis Ganguly"
+     },
+     {
+      "id": "2259947412",
+      "name": "Dwaipayan Roy"
+     },
+     {
+      "id": "2202950444",
+      "name": "S. Guha"
+     },
+     {
+      "id": "2259942564",
+      "name": "Kripabandhu Ghosh"
+     }
+    ],
+    "citing_doi": "10.1007/s10506-026-09530-9",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "ddcae244a3ec7f442346b58105777a2cfa71de0e",
+    "citing_title": "Beyond the surface: uncovering trainee translators’ reading processes during GenAI translation quality evaluation tasks",
+    "citing_year": 2026,
+    "citing_venue": "The Interpreter and Translator Trainer",
+    "citing_authors": [
+     {
+      "id": "2287880344",
+      "name": "Heng-Tian Zhang"
+     },
+     {
+      "id": "21516156",
+      "name": "Xing-Cheng Ma"
+     },
+     {
+      "id": "2240248967",
+      "name": "Yu-Jie Huang"
+     },
+     {
+      "id": "51077325",
+      "name": "De-Chao Li"
+     }
+    ],
+    "citing_doi": "10.1080/1750399x.2026.2716777",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "5e0cc9eceb32cf4b682d200058670df9c18e7315",
+    "citing_title": "Evaluating accuracy and fluency in machine and human translation: a genre-based multidimensional quality metrics (MQM) study in an English as a foreign language (EFL) context",
+    "citing_year": 2026,
+    "citing_venue": "Cogent Arts &amp; Humanities",
+    "citing_authors": [
+     {
+      "id": "52060589",
+      "name": "E. Junining"
+     },
+     {
+      "id": "69913216",
+      "name": "S. Zainuddin"
+     }
+    ],
+    "citing_doi": "10.1080/23311983.2026.2712059",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "40ad9001effe8a28f321a6952d054966c46ebfb3",
+    "citing_title": "Research on Translator Cognitive Process Simulation and Translation Practice Using Neural Network-Based Large Language Models",
+    "citing_year": 2026,
+    "citing_venue": "2026 8th International Conference on Artificial Intelligence Technologies and Applications (ICAITA)",
+    "citing_authors": [
+     {
+      "id": "2493995300",
+      "name": "Xiang Yan"
+     }
+    ],
+    "citing_doi": "10.1109/icaita71179.2026.11737038",
+    "contexts": [
+     "Insufficient attention has been paid to the comprehension, planning, production, monitoring, and revision activities that translators undertake during the translation process [2]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "391ac4184c7df88c2b80497e08450d2aec17c9ad",
+    "citing_title": "Evaluating the limits of machine translation for poetry: a multidimensional framework",
+    "citing_year": 2026,
+    "citing_venue": "International Journal of Data Science and Analysis",
+    "citing_authors": [
+     {
+      "id": "2396544674",
+      "name": "Beatriz Ribeiro Borges"
+     },
+     {
+      "id": "2624729",
+      "name": "P. Gabriel"
+     },
+     {
+      "id": "1821547",
+      "name": "E. Faria"
+     }
+    ],
+    "citing_doi": "10.1007/s41060-026-01206-6",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "6394cff5e1880455d0ca6279f469302252787d93",
+    "citing_title": "Beyond multi–agent translation: engineering fidelity in legislative text translation via hierarchical control",
+    "citing_year": 2026,
+    "citing_venue": "Artificial Intelligence and Law",
+    "citing_authors": [
+     {
+      "id": "2393375588",
+      "name": "Ling-Yi Meng"
+     },
+     {
+      "id": "2445697004",
+      "name": "Zi-Yang Lian"
+     },
+     {
+      "id": "2392339642",
+      "name": "Hao Wang"
+     },
+     {
+      "id": "2216718276",
+      "name": "Qi Yang"
+     },
+     {
+      "id": "2447885192",
+      "name": "Yu-Qian Chen"
+     },
+     {
+      "id": "2447525736",
+      "name": "Mohammed Idlkaid"
+     }
+    ],
+    "citing_doi": "10.1007/s10506-026-09529-2",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "04354eff0592a90cd23bb80ad73b6ef62a8e4337",
+    "citing_title": "Intent Engine: Natural-Language Intent Translation for Intent-Driven Orchestration in the Compute Continuum",
+    "citing_year": 2026,
+    "citing_venue": "Journal of systems architecture",
+    "citing_authors": [
+     {
+      "id": "2401847700",
+      "name": "Koushikur Islam"
+     },
+     {
+      "id": "145034579",
+      "name": "R. Calheiros"
+     }
+    ],
+    "citing_doi": "10.1016/j.sysarc.2026.103938",
+    "contexts": [
+     "Recent advances in large pre-trained language models (PLMs) and large language models (LLMs) have demonstrated strong capabilities in natural language understanding and reasoning [16, 17]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "33776fbd44ad0efd0b97c8bb32ad206717b8ec03",
+    "citing_title": "DeepTrans Studio:Turning Expert Interventions into Shared Team Knowledge in Agentic Translation Workflows",
+    "citing_year": 2026,
+    "citing_venue": "Proceedings of the 2026 Companion of the Computer-Supported Cooperative Work and Social Computing",
+    "citing_authors": [
+     {
+      "id": "2445697004",
+      "name": "Zi-Yang Lian"
+     },
+     {
+      "id": "2445679214",
+      "name": "Qing-Ya Zhang"
+     },
+     {
+      "id": "2445899724",
+      "name": "Hao Wang"
+     },
+     {
+      "id": "2496679355",
+      "name": "Hui Xiong"
+     },
+     {
+      "id": "2216718276",
+      "name": "Qi Yang"
+     },
+     {
+      "id": "2393375588",
+      "name": "Ling-Yi Meng"
+     },
+     {
+      "id": "2445793440",
+      "name": "Xiao-Yi Gu"
+     },
+     {
+      "id": "2298344454",
+      "name": "Rui Wang"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2606.29727",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "9e797edd92db2f8fd889b5d923b6beb67eef6eac",
+    "citing_title": "Context-Aware Prompting for Japanese–Thai Literary Translation in a Low-Resource Setting",
+    "citing_year": 2026,
+    "citing_venue": "International Joint Conference on Computer Science and Software Engineering",
+    "citing_authors": [
+     {
+      "id": "2448956321",
+      "name": "Korawit Sikkhamarn"
+     },
+     {
+      "id": "3302783",
+      "name": "Sirion Vittayakorn"
+     }
+    ],
+    "citing_doi": "10.1109/jcsse68839.2026.11597007",
+    "contexts": [
+     "4) Post-editing from basic prompting extends the basic prompting setting by feeding the Japanese source together with the LLM-generated draft back to the model for a second-pass revision [10], [11].",
+     "Beyond basic prompting, prior studies suggest that LLMs can support more human-like translation strategies and that LLM-based post-editing can improve translation output in some settings [10], [11]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "aba340eaa558838e9be8bf3fca7fd8ec01ff963d",
+    "citing_title": "Machine Translation in Natural Language Processing (1948–2025): a Systematic Survey of Methods, Benchmarks, Neural Machine Translation Advances, Challenges and Future Directions",
+    "citing_year": 2026,
+    "citing_venue": "SN Computer Science",
+    "citing_authors": [
+     {
+      "id": "2443715709",
+      "name": "C. B. Lavanya"
+     },
+     {
+      "id": "2447033",
+      "name": "H. S. Nagendraswamy"
+     },
+     {
+      "id": "2299131657",
+      "name": "K. N. Manjunath"
+     },
+     {
+      "id": "2486990546",
+      "name": "M. Pavan Kumar"
+     }
+    ],
+    "citing_doi": "10.1007/s42979-026-05181-4",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "10a1f2ecdb62345206bdfe9315fefff8dbb8d807",
+    "citing_title": "Enhancing EFL Learners’ Competence in Translating Chinese Multiword Expressions: A Process-Oriented Instructional Model for the AI Era",
+    "citing_year": 2026,
+    "citing_venue": "Arab World English Journal",
+    "citing_authors": [
+     {
+      "id": "2070066385",
+      "name": "L. Lou"
+     },
+     {
+      "id": "2373867099",
+      "name": "Shaolong Liu"
+     }
+    ],
+    "citing_doi": "10.24093/awej/vol17no2.11",
+    "contexts": [
+     "The second is the principle of efficient interaction, that is, guiding AI to generate higher-quality translations by designing precise prompts and carrying out iterative adjustments (He et al., 2023).",
+     "…and structural characteristics of MWEs (Jiang & Siyanova-Chanturia, 2023; Villavicencio & Idiart, 2019), the second is to explore their translation strategies (Wang, 2024), the third is to study how to improve students’ sensitivity to MWEs through teaching method innovation (He, 2023; Hsu, 2025)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "3bed91d7ed535f91c8c87c020b4a796d2ff00e68",
+    "citing_title": "Bridging theory and practice in AI-driven supply chains: Prioritizing LLM adoption challenges and SCOR-based applications",
+    "citing_year": 2026,
+    "citing_venue": "International Journal of Production Economics",
+    "citing_authors": [
+     {
+      "id": "2004625966",
+      "name": "H. Sonar"
+     },
+     {
+      "id": "103290868",
+      "name": "Nikhil Ghag"
+     },
+     {
+      "id": "2065214715",
+      "name": "Isha Sharma"
+     }
+    ],
+    "citing_doi": "10.1016/j.ijpe.2026.110008",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "d483be2ddca48e735b7aebfa0c66a10f432de402",
+    "citing_title": "Retrieve, Refine, and Translate: LLM-Based Translation for Low-Resource Languages",
+    "citing_year": 2026,
+    "citing_venue": "IEEE International Joint Conference on Neural Network",
+    "citing_authors": [
+     {
+      "id": "2516242797",
+      "name": "Shi-Bo Zhang"
+     },
+     {
+      "id": "2516168927",
+      "name": "Mieradilijiang Maimaiti"
+     },
+     {
+      "id": "2516258735",
+      "name": "Zheng-Yi Guo"
+     },
+     {
+      "id": "2516254386",
+      "name": "De-Zhi Wang"
+     },
+     {
+      "id": "2377858460",
+      "name": "Wu Le"
+     },
+     {
+      "id": "2516257318",
+      "name": "Zhuo-Fei Xie"
+     },
+     {
+      "id": "2516250372",
+      "name": "Jia-Wei Chen"
+     },
+     {
+      "id": "1962368",
+      "name": "Wushouer Silamu"
+     }
+    ],
+    "citing_doi": "10.1109/ijcnn69854.2026.11728949",
+    "contexts": [
+     "…explored various strategies to enhance LLM-based machine translation, such as incorporating multi-aspect linguistic knowledge to elicit translation [6], applying lexical constraints to enhance the precision of rare words through multilingual dictionary chains [7], and decomposing complex sentences…",
+     "• MAPS [6] prompts LLMs with multiple types of knowledge and dynamically selects the most effective to guide the translation process."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "152996487e638aaa425ed978e048a45f246a0dd4",
+    "citing_title": "Translation Analytics for Freelancers II: Benchmarking Local LLMs for Confidential Translation Workflows",
+    "citing_year": 2026,
+    "citing_venue": "European Association for Machine Translation Conferences/Workshops",
+    "citing_authors": [
+     {
+      "id": "145097854",
+      "name": "Yuri Balashov"
+     },
+     {
+      "id": "2439657880",
+      "name": "Rex VanHorn"
+     },
+     {
+      "id": "2354328927",
+      "name": "Ming-Xing Xu"
+     },
+     {
+      "id": "2439658227",
+      "name": "Austin Downes"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2605.31452",
+    "contexts": [
+     "…strategies have continued to push LLM translation quality upward (Zhang et al., 2023; Peng et al., 2023; Garcia et al., 2023; Vilar et al., 2023; He et al., 2024; Briva-Iglesias et al., 2024; Briakou et al., 2024; Chen et al., 2024; Berger et al., 2024; Aldosari and Altuwairesh, 2025; Feng et…"
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "4d214babb442905f399479643ef4321e1532ee0a",
+    "citing_title": "El traductor al mando: la integración de la IA en la enseñanza de la traducción mediante la investigación basada en el diseño",
+    "citing_year": 2026,
+    "citing_venue": "redit - Revista Electrónica de Didáctica de la Traducción y la Interpretación",
+    "citing_authors": [
+     {
+      "id": "1783500538",
+      "name": "Nuria Brufau-Alvira"
+     },
+     {
+      "id": "2491355975",
+      "name": "Alexandra Santamaría Urbieta"
+     }
+    ],
+    "citing_doi": "10.24310/redit.20.2026.23540",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "2629bb9097e9812d935879dd9acc440dee560efb",
+    "citing_title": "Large language model based machine translation for universal multilingual understanding and translation quality enhancement",
+    "citing_year": 2026,
+    "citing_venue": "Discover Computing",
+    "citing_authors": [
+     {
+      "id": "2102870492",
+      "name": "Priyanka Suram"
+     },
+     {
+      "id": "48178257",
+      "name": "Debajyoty Banik"
+     },
+     {
+      "id": "2218192858",
+      "name": "Arpita Sharma"
+     }
+    ],
+    "citing_doi": "10.1007/s10791-026-10027-x",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "6a10dd64464b76c2b7aa1291af232830df1d90c4",
+    "citing_title": "ГЕНЕРАЦІЯ ТА УПРАВЛІННЯ SAAS-ДОКУМЕНТАЦІЄЮ ЗА ДОПОМОГОЮ ВЕЛИКИХ МОВНИХ МОДЕЛЕЙ: АВТОМАТИЗАЦІЯ ЖИТТЄВОГО ЦИКЛУ ТЕХНІЧНОГО КОНТЕНТУ",
+    "citing_year": 2026,
+    "citing_venue": "Grail of Science",
+    "citing_authors": [
+     {
+      "id": "2312382773",
+      "name": "N. Romankiv"
+     },
+     {
+      "id": "2499156659",
+      "name": "Дмитро Едуардович Ситніков"
+     }
+    ],
+    "citing_doi": "10.36074/grail-of-science.17.04.2026.069",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "4f2d410ff12c87742b9c59519ded82dfbe71c21b",
+    "citing_title": "How Students Prompt in LLM‐Assisted Translation: Behaviors, Outcomes, and Experiences",
+    "citing_year": 2026,
+    "citing_venue": "International Journal of Applied Linguistics",
+    "citing_authors": [
+     {
+      "id": "2392155179",
+      "name": "Chen-Jing Li"
+     },
+     {
+      "id": "35856578",
+      "name": "Zeyu Lyu"
+     },
+     {
+      "id": "2352761589",
+      "name": "Hulin Ren"
+     }
+    ],
+    "citing_doi": "10.1111/ijal.70184",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "f158006e049b3a1c74cb2341fcce78045c7f5a53",
+    "citing_title": "Should We be Pedantic About Reasoning Errors in Machine Translation?",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2301455661",
+      "name": "Calvin Bao"
+     },
+     {
+      "id": "2954727",
+      "name": "Marine Carpuat"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2604.09890",
+    "contexts": [
+     "He et al. (2024) induces the model to consider translation-related knowledge before producing the final translation.",
+     "…knowledge before generation (Briakou et al., 2024), decomposing translation into multiple steps like translating phrases before combining them (He et al., 2024) or as drafting, refinement, and proofreading (Briakou et al., 2024; Li et al., 2025; Feng et al., 2025), or broadly coordinating…"
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "bab3036368d1b4321447e9c6707a885e7362aaa0",
+    "citing_title": "Cross-Lingual Attention Distillation With Personality-Informed Generative Augmentation for Multilingual Personality Recognition",
+    "citing_year": 2026,
+    "citing_venue": "IEEE Transactions on Cognitive and Developmental Systems",
+    "citing_authors": [
+     {
+      "id": "2326914098",
+      "name": "Jing Jie Tan"
+     },
+     {
+      "id": "47594946",
+      "name": "Ban-Hoe Kwan"
+     },
+     {
+      "id": "2290574666",
+      "name": "D. Ng"
+     },
+     {
+      "id": "2073463",
+      "name": "Y. Hum"
+     },
+     {
+      "id": "3116547",
+      "name": "N. Kawarazaki"
+     },
+     {
+      "id": "2562784",
+      "name": "K. Takano"
+     },
+     {
+      "id": "9081716",
+      "name": "Anissa Mokraoui"
+     }
+    ],
+    "citing_doi": "10.1109/tcds.2026.3682672",
+    "contexts": [
+     "Recent research has demonstrated that decoder-only LLMs exhibit advanced translation capabilities, surpassing classical translation algorithms in certain contexts understood only by native speakers [25], [26]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "76fcf3c8bdf8bd949abccd05fb376f7c7a143204",
+    "citing_title": "Prompting as thinking",
+    "citing_year": 2026,
+    "citing_venue": "Translation, Cognition &amp; Behavior",
+    "citing_authors": [
+     {
+      "id": "2279089326",
+      "name": "Shuyin Zhang"
+     }
+    ],
+    "citing_doi": "10.1075/tcb.00099.zha",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "f4cba4c4b6c3b1b5c1b97a803fd630579fc62dc2",
+    "citing_title": "Can we talk to the animals? The ethics of using machine learning to decode animal communication",
+    "citing_year": 2026,
+    "citing_venue": "Topoi",
+    "citing_authors": [
+     {
+      "id": "2427873729",
+      "name": "Marriah Alcantara"
+     },
+     {
+      "id": "2338436713",
+      "name": "Kristin Andrews"
+     }
+    ],
+    "citing_doi": "10.1007/s11245-026-10409-2",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "15da9a3b5324d760833f112257865ec5004c25c1",
+    "citing_title": "A survey on large language models with multilingualism: recent advances and new frontiers",
+    "citing_year": 2026,
+    "citing_venue": "Artificial Intelligence Review",
+    "citing_authors": [
+     {
+      "id": "2281961173",
+      "name": "Kai-Yu Huang"
+     },
+     {
+      "id": "2007643794",
+      "name": "Fengran Mo"
+     },
+     {
+      "id": "2385595614",
+      "name": "Xinyu Zhang"
+     },
+     {
+      "id": "2273825239",
+      "name": "Hong-Liang Li"
+     },
+     {
+      "id": "2292026092",
+      "name": "You Li"
+     },
+     {
+      "id": "2186280840",
+      "name": "Yuanchi Zhang"
+     },
+     {
+      "id": "2336798985",
+      "name": "Wei-Jian Yi"
+     },
+     {
+      "id": "2302701835",
+      "name": "Yu-Long Mao"
+     },
+     {
+      "id": "2389924872",
+      "name": "Jincheng Liu"
+     },
+     {
+      "id": "2239055610",
+      "name": "Yuzhuang Xu"
+     },
+     {
+      "id": "2273905521",
+      "name": "Ji-Nan Xu"
+     },
+     {
+      "id": "2261086903",
+      "name": "Jian-Yun Nie"
+     },
+     {
+      "id": "2296050383",
+      "name": "Yang Liu"
+     }
+    ],
+    "citing_doi": "10.1007/s10462-026-11534-5",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "90909a2a4fc9f7cf62fa8f8337480d4334be1f2f",
+    "citing_title": "English and Chinese Semantic Asymmetry between LLM-based Translation and Human Translation",
+    "citing_year": 2026,
+    "citing_venue": "ICON",
+    "citing_authors": [
+     {
+      "id": "2290000227",
+      "name": "Xue-Yan Zhang"
+     },
+     {
+      "id": "2117098148",
+      "name": "Zili Chen"
+     },
+     {
+      "id": "2057732716",
+      "name": "Na-Na Jin"
+     }
+    ],
+    "citing_doi": "10.1109/icnlp69856.2026.11527998",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "8a360039008bb748011575b6fe40a1888c81184f",
+    "citing_title": "Evaluating literary translation by large language models: a multidimensional quality assessment of Shen Congwen’s Border Town",
+    "citing_year": 2026,
+    "citing_venue": "Humanities and Social Sciences Communications",
+    "citing_authors": [
+     {
+      "id": "2319719014",
+      "name": "Wei Yang"
+     },
+     {
+      "id": "2461693778",
+      "name": "Ming-Xing Yang"
+     }
+    ],
+    "citing_doi": "10.1057/s41599-026-06868-y",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "76e62d5f54cc16e53153a293271bbb98c5b8052c",
+    "citing_title": "Who's afraid of AI-powered translation?",
+    "citing_year": 2026,
+    "citing_venue": "Across Languages and Cultures",
+    "citing_authors": [
+     {
+      "id": "2403657385",
+      "name": "Jia Li"
+     },
+     {
+      "id": "2329877287",
+      "name": "Xianyao Hu"
+     }
+    ],
+    "citing_doi": "10.1556/084.2026.01190",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "7921b4e545450df4ad6191ff85ba76c6c7ac9f39",
+    "citing_title": "Socratic Elenchus-inspired multi-agent debate for mitigating hallucinations in large language models",
+    "citing_year": 2026,
+    "citing_venue": "Expert systems with applications",
+    "citing_authors": [
+     {
+      "id": "2265218505",
+      "name": "Jia-Cheng Huang"
+     },
+     {
+      "id": "152178771",
+      "name": "Tao Han"
+     },
+     {
+      "id": "2284398158",
+      "name": "Ning Yu"
+     },
+     {
+      "id": "2284360812",
+      "name": "Xiao-Yin Yi"
+     }
+    ],
+    "citing_doi": "10.1016/j.eswa.2026.132208",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "b92d9f0d84b6bccc8cdd6f594927c3a52a50536a",
+    "citing_title": "The rise of hallucination in large language models: systematic reviews, performance analysis and challenges",
+    "citing_year": 2026,
+    "citing_venue": "Cluster Computing",
+    "citing_authors": [
+     {
+      "id": "71947274",
+      "name": "Shamsu Abdullahi"
+     },
+     {
+      "id": "3074983",
+      "name": "K. U. Danyaro"
+     },
+     {
+      "id": "1721261",
+      "name": "Haruna Chiroma"
+     }
+    ],
+    "citing_doi": "10.1007/s10586-025-05891-z",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "131c18d2abcdae3e5cc18c44265d38a8e8ff7407",
+    "citing_title": "Make Every Draft Count: Hidden State based Speculative Decoding",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2336337380",
+      "name": "Yue-Tao Chen"
+     },
+     {
+      "id": "2479496209",
+      "name": "Xu-Liang Wang"
+     },
+     {
+      "id": "2359997325",
+      "name": "Xin Zheng"
+     },
+     {
+      "id": "2374268801",
+      "name": "Ming Li"
+     },
+     {
+      "id": "2155301848",
+      "name": "Peng Wang"
+     },
+     {
+      "id": "2344984554",
+      "name": "Hong Xu"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2602.21224",
+    "contexts": [
+     "Large language models (LLMs) have demonstrated remarkable capabilities and become the core of various next-generation applications such as machine translation [12,36], conversational chatbots [30,31], code assistants [10,17] and autonomous agents [2, 35]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "1db49241bafac05b7df4ddd674dd488d82dfd36b",
+    "citing_title": "Beyond BLEU: GPT-5, Human Judgment, and Classroom Validation for Multidimensional Machine Translation Evaluation",
+    "citing_year": 2026,
+    "citing_venue": "Digit.",
+    "citing_authors": [
+     {
+      "id": "2091985971",
+      "name": "Shalawati Shalawati"
+     },
+     {
+      "id": "2300959458",
+      "name": "A. Nasution"
+     },
+     {
+      "id": "27670133",
+      "name": "Winda Monika"
+     },
+     {
+      "id": "1391883039",
+      "name": "Tatum Derin"
+     },
+     {
+      "id": "3170717",
+      "name": "Aytuğ Onan"
+     },
+     {
+      "id": "2348164024",
+      "name": "Yohei Murakami"
+     }
+    ],
+    "citing_doi": "10.3390/digital6010008",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "1b260317c5487a16536e313277371e1ff88bf303",
+    "citing_title": "NorwAI's Large Language Models: Technical Report",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "1755274",
+      "name": "J. Gulla"
+     },
+     {
+      "id": "2155812927",
+      "name": "Peng Liu"
+     },
+     {
+      "id": "7559523",
+      "name": "Le-Mei Zhang"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2601.03034",
+    "contexts": [
+     "Large Language Models (LLMs) have become foundational technologies in Natural Language Processing (NLP), demonstrating remarkable capabilities in tasks such as text generation [1, 2] , summarization [3, 4], translation [5], and reasoning [6]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "da3976cb73c5f3ad8e88580307dca9c3563ee2a2",
+    "citing_title": "Impact of Automatic Post-Editing and Prompting Strategies on the Linguistic Features of English-to-French Editorial Translations",
+    "citing_year": 2025,
+    "citing_venue": "Tradumàtica tecnologies de la traducció",
+    "citing_authors": [
+     {
+      "id": "2402247652",
+      "name": "Valentin Scourneau"
+     }
+    ],
+    "citing_doi": "10.5565/rev/tradumatica.533",
+    "contexts": [
+     "23 67 generated translations (He et al., 2024; Hendy et al., 2023; Jiao et al., 2023; Peng et al., 2023; Vilar et al., 2023; Wang et al., 2023; Yamada, 2024)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "50219f7a8cb2bb008dc4d0396abdeda1d1ddd438",
+    "citing_title": "Natural vs artificial intelligence and neural machine translation in specialised translation: A comparative study",
+    "citing_year": 2025,
+    "citing_venue": "Studies in Linguistics, Culture and FLT",
+    "citing_authors": [
+     {
+      "id": "2007268489",
+      "name": "Irina Stoyanova-Georgieva"
+     }
+    ],
+    "citing_doi": "10.46687/xzww6164",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "b7c1d567e0b0f0b4a51f566489c13eb828645abe",
+    "citing_title": "Quantum Translation: A New Heuristic for Cognitive Uncertainty in the AI Era",
+    "citing_year": 2025,
+    "citing_venue": "Kajian Linguistik dan Sastra",
+    "citing_authors": [
+     {
+      "id": "2343299421",
+      "name": "Nurul Widiatul Ihsan"
+     },
+     {
+      "id": "2428751214",
+      "name": "Jiehan Ashara Halim"
+     },
+     {
+      "id": "2428740567",
+      "name": "Claudya Fritsca"
+     },
+     {
+      "id": "73428790",
+      "name": "Refika Andriani"
+     }
+    ],
+    "citing_doi": "10.23917/kls.v10i2.13587",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "0e815533bc811099107e39c7bc647287fa9b138b",
+    "citing_title": "Integrating human–AI collaboration into translation education: A comprehensive protocol for assessment, diagnosis, and strategy development",
+    "citing_year": 2025,
+    "citing_venue": "PLoS ONE",
+    "citing_authors": [
+     {
+      "id": "2319628790",
+      "name": "Xiaobin Ren"
+     },
+     {
+      "id": "2307556686",
+      "name": "Ruo-Xuan Wang"
+     }
+    ],
+    "citing_doi": "10.1371/journal.pone.0338089",
+    "contexts": [
+     "At the same time, international research has generated valuable insights into interactive machine translation systems and their technical performance, highlighting improvements in translation quality and user interaction [18–20]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "15c011db935a56fa6e0ff5f8ad2f8c599d752550",
+    "citing_title": "DKF: Domain knowledge fusion in progressive incremental learning for multi-domain machine translation",
+    "citing_year": 2025,
+    "citing_venue": "Expert systems with applications",
+    "citing_authors": [
+     {
+      "id": "2266470465",
+      "name": "Zhi-Bo Man"
+     },
+     {
+      "id": "2285211195",
+      "name": "Yu-Jie Zhang"
+     },
+     {
+      "id": "2144038136",
+      "name": "Yuan-Meng Chen"
+     },
+     {
+      "id": "2479469389",
+      "name": "Yu-Feng Chen"
+     },
+     {
+      "id": "2307388742",
+      "name": "Ji-Nan Xu"
+     }
+    ],
+    "citing_doi": "10.1016/j.eswa.2025.130838",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "6fc0d0fef5436fd52d08134c72a607e6e077893b",
+    "citing_title": "Exploring the Efficacy of Large Language Models for Synthetic Data Generation in Laser-Accelerated Ion Beam Studies",
+    "citing_year": 2025,
+    "citing_venue": "2025 3rd International Conference on Foundation and Large Language Models (FLLM)",
+    "citing_authors": [
+     {
+      "id": "2413086213",
+      "name": "Fabian Menne"
+     },
+     {
+      "id": "2478238726",
+      "name": "T. Zoller"
+     },
+     {
+      "id": "2340442",
+      "name": "K. Schaaff"
+     }
+    ],
+    "citing_doi": "10.1109/fllm67465.2025.11391024",
+    "contexts": [
+     "LLMs are nowadays used in a variety of tasks beyond text generation, including summarization [12], translation [13], and even code generation [14]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "f94ba53746d2a5061f577f7285e5dd43a517ae64",
+    "citing_title": "Low-Resource Machine Translation Model Based on Hybrid Retrieval Enhancement and Dual Feedback Memory Mechanism",
+    "citing_year": 2025,
+    "citing_venue": "2025 5th International Conference on Computer Science, Electronic Information Engineering and Intelligent Control Technology (CEI)",
+    "citing_authors": [
+     {
+      "id": "2281981461",
+      "name": "Shi-Yong Xiong"
+     },
+     {
+      "id": "6975483",
+      "name": "Z. Pang"
+     },
+     {
+      "id": "2407647986",
+      "name": "Yang Cheng"
+     }
+    ],
+    "citing_doi": "10.1109/cei66465.2025.11398435",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "55908375a53d573fd89a03ee18cbf1d1d067bad5",
+    "citing_title": "Intelligence Foundation Model: A New Perspective to Approach Artificial General Intelligence",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "8811761",
+      "name": "Bo-Rui Cai"
+     },
+     {
+      "id": "2135948002",
+      "name": "Yao Zhao"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2511.10119",
+    "contexts": [
+     "…(LLMs), e.g., ChatGPT [5], DeepSeek [6], and Gemini [7], which approximate human ability in text processing and have demonstrated impressive capabilities across a wide range of natural language tasks, e.g., question answering [8], translation [9], summarization [10], and code generation [11]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "fded019d3813519fa3d6836c36606cbaf2c4601e",
+    "citing_title": "Detection of AI-Generated texts with BERT variants",
+    "citing_year": 2025,
+    "citing_venue": "International Conference on Emerging eLearning Technologies and Applications",
+    "citing_authors": [
+     {
+      "id": "2266302166",
+      "name": "V. Balara"
+     },
+     {
+      "id": "2489775",
+      "name": "K. Machová"
+     }
+    ],
+    "citing_doi": "10.1109/iceta67772.2025.11280096",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "d065983749461a05e8c99ca7fe8161df400bb7df",
+    "citing_title": "AgentPRM: Process Reward Models for LLM Agents via Step-Wise Promise and Progress",
+    "citing_year": 2025,
+    "citing_venue": "The Web Conference",
+    "citing_authors": [
+     {
+      "id": "2218237934",
+      "name": "Zhi-Heng Xi"
+     },
+     {
+      "id": "2305114125",
+      "name": "Chen-Yang Liao"
+     },
+     {
+      "id": "2277412897",
+      "name": "Guan-Yu Li"
+     },
+     {
+      "id": "2391873065",
+      "name": "Ya-Jie Yang"
+     },
+     {
+      "id": "2240538633",
+      "name": "Wen-Xiang Chen"
+     },
+     {
+      "id": "2262654002",
+      "name": "Zhi-Hao Zhang"
+     },
+     {
+      "id": "2188630983",
+      "name": "Bing Wang"
+     },
+     {
+      "id": "2219131195",
+      "name": "Sen-Jie Jin"
+     },
+     {
+      "id": "2212175381",
+      "name": "Yuhao Zhou"
+     },
+     {
+      "id": "2360012529",
+      "name": "Jian Guan"
+     },
+     {
+      "id": "2290396574",
+      "name": "Wei Wu"
+     },
+     {
+      "id": "2279023445",
+      "name": "Tao Ji"
+     },
+     {
+      "id": "2067331064",
+      "name": "Tao Gui"
+     },
+     {
+      "id": "2257376355",
+      "name": "Qi Zhang"
+     },
+     {
+      "id": "2257129989",
+      "name": "Xuan-Jing Huang"
+     }
+    ],
+    "citing_doi": "10.1145/3774904.3792551",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "d0c3a1164fdc8aa3b8351436fb6e7467a36de5ed",
+    "citing_title": "A Survey of Adaptation of Large Language Models to Idea and Hypothesis Generation: Downstream Task Adaptation, Knowledge Distillation Approaches and Challenges",
+    "citing_year": 2025,
+    "citing_venue": "ACM Computing Surveys",
+    "citing_authors": [
+     {
+      "id": "144382748",
+      "name": "O. N. Oyelade"
+     },
+     {
+      "id": "2278492370",
+      "name": "Hui Wang"
+     },
+     {
+      "id": "145471565",
+      "name": "K. Rafferty"
+     }
+    ],
+    "citing_doi": "10.1145/3774628",
+    "contexts": [
+     "Another similar perspective to improving novelty is the use of interpretability capabilities of LLMs [ 253 ]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "2199edcabec63276f3ba153c8708ea15bc6e75ae",
+    "citing_title": "Hierarchical Frequency Tagging Probe (HFTP): A Unified Approach to Investigate Syntactic Structure Representations in Large Language Models and the Human Brain",
+    "citing_year": 2025,
+    "citing_venue": "Neural Information Processing Systems",
+    "citing_authors": [
+     {
+      "id": "2386569673",
+      "name": "Jing-Min An"
+     },
+     {
+      "id": "2365134100",
+      "name": "Yi-Long Song"
+     },
+     {
+      "id": "2175454277",
+      "name": "Ruo-Lin Yang"
+     },
+     {
+      "id": "2329822909",
+      "name": "Nai Ding"
+     },
+     {
+      "id": "2261179870",
+      "name": "Lingxi Lu"
+     },
+     {
+      "id": "2350852725",
+      "name": "Yuxuan Wang"
+     },
+     {
+      "id": "2328314257",
+      "name": "Wei Wang"
+     },
+     {
+      "id": "2064599490",
+      "name": "Chu Zhuang"
+     },
+     {
+      "id": "2239390175",
+      "name": "Qian Wang"
+     },
+     {
+      "id": "2385789608",
+      "name": "Fang Fang"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2510.13255",
+    "contexts": [
+     "Their success in understanding, translation, and summarization has led to claims of human-like fluency, particularly in generating text that conforms to surface syntactic regularities [Mahowald et al., 2024, He et al., 2024, Van Veen et al., 2024]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "2b63ed4fcc98e5557a8e88bf38ebd3ea647d6932",
+    "citing_title": "LLM Reasoning for Machine Translation: Synthetic Data Generation over Thinking Tokens",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2216716005",
+      "name": "A. Zebaze"
+     },
+     {
+      "id": "48983885",
+      "name": "Rachel Bawden"
+     },
+     {
+      "id": "2257930562",
+      "name": "Benoît Sagot"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2510.11919",
+    "contexts": [
+     "For instance, we reach up to 3.5 BLEU and 2.0 MetricX gains with MAPS.",
+     "…2024; Zebaze et al., 2025c), and various prompting strategies have also been developed for MT such as “Multi-Aspect Prompt-ing and Selection” (MAPS; He et al., 2024), “Translating Step-by-Step” (SBYS; Briakou et al., 2024), “Translate, Estimate, and Refine” (TEaR; Feng et al., 2025b), and…",
+     "In addition to the above scenarios, we consider IOFT-B O A (best of all) which is IOFT where the target is the best between the ground truth and translations embedded into the traces obtained across all the prompting strategies considered (MAPS, SBYS, TEaR, Self-Refine and CompTra).",
+     "For MAPS, SBYS, TEaR and Self-Refine, IOFT-M AX (in red) works better than C O TFT (i.e. with the traces) and IOFT (Figure 5).",
+     "As mentioned in Section 2, they generally involve multiple steps, (see the five other boxes of Figure 1): – MAPS : a modular process comprising source analysis (extraction of keywords, topics, and relevant demonstrations) and corresponding translation attempts (each inspired by the extracted information), complemented by zero-shot translation.",
+     "We report the results of applying GRPO on checkpoints obtained after C O TFT with MAPS, SBYS, TEaR and Self-Refine in Appendix B.8.",
+     "Building on the experiments presented in Section 6.2, we apply GRPO to the final checkpoints (checkpoint-5000) under three additional configurations: C O TFT with MAPS, SBYS, TEaR, and Self-Refine.",
+     "ICL and the use of few-shot examples (including their selection and order, their number and quality) greatly impact the quality of MT outputs (Agrawal et al., 2023; Moslem et al., 2023; Hendy et al., 2023; Baw-den & Yvon, 2023; Mu et al., 2023; Zhu et al., 2024; Bouthors et al., 2024; Zebaze et al., 2025c), and various prompting strategies have also been developed for MT such as “Multi-Aspect Prompt-ing and Selection” (MAPS; He et al., 2024), “Translating Step-by-Step” (SBYS; Briakou et al., 2024), “Translate, Estimate, and Refine” (TEaR; Feng et al., 2025b), and “Compositional Transla-tion” (CompTra; Zebaze et al., 2025a).",
+     "We consider five modular prompting strategies: MAPS, SBYS, TEaR, Self-Refine and CompTra.",
+     "For instance, MAPS (He et al., 2024) prompts the LLM to analyze the source and extract three translation-related aspects—keywords, topics, and relevant demonstra-tions—each used to generate a candidate translation, with the final output selected from these and the zero-shot attempt.",
+     "For MAPS, SBYS, TEaR and Self-Refine, IOFT-M AX generally works better than C O TFT-M AX (Figure 6)."
+    ],
+    "intents": [],
+    "is_influential": true
+   },
+   {
+    "citing_paper_id": "25d397bd96049b61d0e5135053d8a77fc44289e2",
+    "citing_title": "A Decoder-Only Generative Framework for Low-Resource English-Telugu Neural Machine Translation",
+    "citing_year": 2025,
+    "citing_venue": "2025 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA)",
+    "citing_authors": [
+     {
+      "id": "2399050635",
+      "name": "Panja Naga Lamxi"
+     },
+     {
+      "id": "2345018343",
+      "name": "Ramesh Dadi"
+     }
+    ],
+    "citing_doi": "10.1109/icidca66325.2025.11280420",
+    "contexts": [
+     "In this work, He et al. (2024) introduced MAPS a multi-aspect prompting system that works with large language models (LLMs), and that gained significant improvements in fluency and adequacy by modeling human decision-making behaviors."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "b8673fb89868c152b2278a33ccf6339c6892fe17",
+    "citing_title": "Knowledge Graph-Guided Multi-Agent Distillation for Reliable Industrial Question Answering with Datasets",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2370939268",
+      "name": "Ji-Qun Pan"
+     },
+     {
+      "id": "2370931469",
+      "name": "Zhen-Ke Duan"
+     },
+     {
+      "id": "2371050884",
+      "name": "Jiani Tu"
+     },
+     {
+      "id": "2384445702",
+      "name": "Anzhi Cheng"
+     },
+     {
+      "id": "2370956493",
+      "name": "Yanqing Wang"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2510.06240",
+    "contexts": [
+     "When agents process large amounts of data, Rerank optimizes the information retrieval process by removing irrelevant nodes and reordering relevant nodes [19, 20].",
+     "MAS Protocol (MAPS) designs communication protocols, collaboration strategies, and resource allocation methods among agents to achieve optimal performance in Multi-agent systems within specific task domains [20, 21]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "8b72397489607776a42917b8ad882435725b0217",
+    "citing_title": "Exploring the Impact of Diverse Feedback Sources on Learners’ Performance, Motivation, and Preference in a Translation Course: Tutor, Peer, and GPT Insight",
+    "citing_year": 2025,
+    "citing_venue": "Thinking Skills and Creativity",
+    "citing_authors": [
+     {
+      "id": "2387885265",
+      "name": "Li Zhang"
+     },
+     {
+      "id": "2146625636",
+      "name": "Ling Li"
+     },
+     {
+      "id": "2374450515",
+      "name": "Jin-Hua Jiang"
+     },
+     {
+      "id": "2248009742",
+      "name": "Bin Zou"
+     }
+    ],
+    "citing_doi": "10.1016/j.tsc.2025.102042",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "aa260d61e37348d106b0a817294b2d0690ecd6f5",
+    "citing_title": "Hala Technical Report: Building Arabic-Centric Instruction & Translation Models at Scale",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2496206377",
+      "name": "Hasan Abed Al Kader Hammoud"
+     },
+     {
+      "id": "2378708254",
+      "name": "Mohamad Zbib"
+     },
+     {
+      "id": "2931652",
+      "name": "Bernard Ghanem"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2509.14008",
+    "contexts": [
+     "Creative strategies, such as searching for keywords / topics with multiple generations of candidates and selection [33], further improve quality."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "17680bee366446a8d819a5a83c27de055e2779f4",
+    "citing_title": "Refining Translations with Large Language Models: A Constraint-Aware Iterative Prompting Approach",
+    "citing_year": 2025,
+    "citing_venue": "Data Intelligence",
+    "citing_authors": [
+     {
+      "id": "2330974561",
+      "name": "Shangfeng Chen"
+     },
+     {
+      "id": "2272233006",
+      "name": "Xia-Yang Shi"
+     },
+     {
+      "id": "2330547517",
+      "name": "Pu Li"
+     },
+     {
+      "id": "2309661093",
+      "name": "Jingjing Liu"
+     },
+     {
+      "id": "2301618956",
+      "name": "Yinlin Li"
+     }
+    ],
+    "citing_doi": "10.3724/2096-7004.di.2025.0130",
+    "contexts": [
+     "A prominent approach involves the incorporation of bilingual dictionaries or lexical constraints into the prompting process [12, 13]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "7a4ba622fd4ce494b2d77dec8450d3e02200decc",
+    "citing_title": "Toward Federated Large Language Models: Motivations, Methods, and Future Directions",
+    "citing_year": 2025,
+    "citing_venue": "IEEE Communications Surveys and Tutorials",
+    "citing_authors": [
+     {
+      "id": "2280875272",
+      "name": "Yu-Jun Cheng"
+     },
+     {
+      "id": "1500427707",
+      "name": "Wei-Ting Zhang"
+     },
+     {
+      "id": "2280288248",
+      "name": "Zhe-Wei Zhang"
+     },
+     {
+      "id": "2284405052",
+      "name": "Chuan Zhang"
+     },
+     {
+      "id": "2274278449",
+      "name": "Sheng-Jin Wang"
+     },
+     {
+      "id": "2292027725",
+      "name": "Shi-Wen Mao"
+     }
+    ],
+    "citing_doi": "10.1109/comst.2024.3503680",
+    "contexts": [
+     "…assistance not only to areas directly linked to language processing (e.g., search engines [17], service support [18], and multi-language translation [19], [20]), but also prove beneﬁcial in broader contexts such as code generation [21], chatbot [22], ﬁnance [23], and legal consul-tation [24]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "094503a0d6e28011581b25c8a0d779f06cbcf83b",
+    "citing_title": "Psychology-Driven Enhancement of Humour Translation",
+    "citing_year": 2025,
+    "citing_venue": "International Conference on Neural Information Processing",
+    "citing_authors": [
+     {
+      "id": "2372291100",
+      "name": "Yu-Chen Su"
+     },
+     {
+      "id": "2116513959",
+      "name": "Yong-Hua Zhu"
+     },
+     {
+      "id": "2261894564",
+      "name": "Yang Chen"
+     },
+     {
+      "id": "1413955731",
+      "name": "Diana Benavides-Prado"
+     },
+     {
+      "id": "2280960277",
+      "name": "Michael J. Witbrock"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2507.09259",
+    "contexts": [
+     "With the advent of large language models (LLMs) such as ChatGPT 4 and GPT-4 [1], translation has become a prominent domain where LLMs demonstrate remarkable capacity and competence [42, 15].",
+     "MAPS [15] is selected as the baseline for the generality analysis based on the comprehensive metrics evaluated in the experiment:",
+     "Additionally, we use DUAL-REFLECT [5] and MAPS [15], which are the state-of-the-art translation approaches, as our baselines."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "cc7446233b74b160f4dc0124606fd215a8b6e4e2",
+    "citing_title": "GNN-CNN: An Efficient Hybrid Model of Convolutional and Graph Neural Networks for Text Representation",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2293528930",
+      "name": "Fardin Rastakhiz"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2507.07414",
+    "contexts": [
+     "These capabilities underpin a wide array of real-world applications, from machine translation [He et al., 2024, Li et al., 2024b] and spam detection [Maurya et al., 2023, Yadav and Kaur, 2023] to more sophisticated uses in healthcare, finance, and education."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "4e5bddfac55ccd7ead49273137be8445250103b9",
+    "citing_title": "Application of intelligent translation system based on machine translation in English education curriculum reform",
+    "citing_year": 2025,
+    "citing_venue": "Discover Artificial Intelligence",
+    "citing_authors": [
+     {
+      "id": "2237410946",
+      "name": "Sha Guo"
+     }
+    ],
+    "citing_doi": "10.1007/s44163-025-00387-6",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "cadd707353c6923b38d766698bea4d6b7adcd927",
+    "citing_title": "A multi-agent system based on HNC for domain-specific machine translation",
+    "citing_year": 2025,
+    "citing_venue": "Scientific Reports",
+    "citing_authors": [
+     {
+      "id": "2319250141",
+      "name": "Ming Li"
+     },
+     {
+      "id": "2156563942",
+      "name": "Ke-Liang Zhang"
+     }
+    ],
+    "citing_doi": "10.1038/s41598-025-03414-9",
+    "contexts": [
+     "However, individual LLMs frequently suffer from issues such as hallucinations, text length constraints, and suboptimal performance in complex logical reasoning 23,24 ."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "42081fa0362909c848343117c4d71e3ad7f41e81",
+    "citing_title": "Advanced Sign Language Video Generation with Compressed and Quantized Multi-Condition Tokenization",
+    "citing_year": 2025,
+    "citing_venue": "Neural Information Processing Systems",
+    "citing_authors": [
+     {
+      "id": "2210292133",
+      "name": "Cong Wang"
+     },
+     {
+      "id": "2266838038",
+      "name": "Zexuan Deng"
+     },
+     {
+      "id": "3226550",
+      "name": "Zhiwei Jiang"
+     },
+     {
+      "id": "1784263",
+      "name": "Yafeng Yin"
+     },
+     {
+      "id": "2257001630",
+      "name": "Fei Shen"
+     },
+     {
+      "id": "79673584",
+      "name": "Zi-Feng Cheng"
+     },
+     {
+      "id": "98443092",
+      "name": "Shiping Ge"
+     },
+     {
+      "id": "2134666842",
+      "name": "Shi-Wei Gan"
+     },
+     {
+      "id": "2054919499",
+      "name": "Qing Gu"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2506.15980",
+    "contexts": [
+     "COMET is widely used for machine translation tasks [19, 1, 24] and is considered more suitable than BLEU and ROUGE."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "9675615d534357124fd46cd938babb943c10ccbc",
+    "citing_title": "TACTIC: Translation Agents with Cognitive-Theoretic Interactive Collaboration",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2323808383",
+      "name": "Weiya Li"
+     },
+     {
+      "id": "2308067938",
+      "name": "Junjie Chen"
+     },
+     {
+      "id": "2378725190",
+      "name": "Bei Li"
+     },
+     {
+      "id": "2386131465",
+      "name": "Bo-Yang Liu"
+     },
+     {
+      "id": "2278221257",
+      "name": "Zichen Wen"
+     },
+     {
+      "id": "2306512041",
+      "name": "Nuanqiao Shan"
+     },
+     {
+      "id": "2384530494",
+      "name": "Xiao-Qian Liu"
+     },
+     {
+      "id": "2343727759",
+      "name": "An-Ping Liu"
+     },
+     {
+      "id": "2313013232",
+      "name": "Huajie Liu"
+     },
+     {
+      "id": "2372451184",
+      "name": "Hugo Song"
+     },
+     {
+      "id": "2345873335",
+      "name": "Lin-Feng Zhang"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2506.08403",
+    "contexts": [
+     "He et al. [18] introduced a human-like translation framework in which LLMs first identify keywords, topics, and relevant examples from the source text."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "1114d807c33d44c9c3bea898f3e7a16aeb0ac5b3",
+    "citing_title": "Provoking Multi-modal Few-Shot LVLM via Exploration-Exploitation In-Context Learning",
+    "citing_year": 2025,
+    "citing_venue": "Computer Vision and Pattern Recognition",
+    "citing_authors": [
+     {
+      "id": "2366646181",
+      "name": "Cheng Chen"
+     },
+     {
+      "id": "2354340288",
+      "name": "Yun-Peng Zhai"
+     },
+     {
+      "id": "151469503",
+      "name": "Yifan Zhao"
+     },
+     {
+      "id": "2237951623",
+      "name": "Jin-Yang Gao"
+     },
+     {
+      "id": "2265900833",
+      "name": "Bo-Lin Ding"
+     },
+     {
+      "id": "2333521509",
+      "name": "Jia Li"
+     }
+    ],
+    "citing_doi": "10.1109/cvpr52734.2025.00362",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "e86589df7a1e6a87e39622933e70c85aa40ee17a",
+    "citing_title": "Evaluating different translation methods: a case study of Chinese graduate students in an MTI program",
+    "citing_year": 2025,
+    "citing_venue": "Cogent Arts &amp; Humanities",
+    "citing_authors": [
+     {
+      "id": "2055852843",
+      "name": "Ting-Ting Lei"
+     },
+     {
+      "id": "2352738869",
+      "name": "J. van de Weijer"
+     }
+    ],
+    "citing_doi": "10.1080/23311983.2025.2511386",
+    "contexts": [
+     "although the latest technology of neural machine translation (nMT) has been claimed to be very close to ‘human-like’ already (he et al., 2024; Wang et al., 2024), many problems (eg lexical errors, grammatical errors, etc.) are still common in MT output. at the moment, human involvement in…"
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "f38ccdfb6243573c7f55ca86338485d3124dfaae",
+    "citing_title": "Does LLM translation align with translation universals? A cross-genre simplification study on English-Chinese translation based on dependency grammar",
+    "citing_year": 2025,
+    "citing_venue": "PLoS ONE",
+    "citing_authors": [
+     {
+      "id": "2362862436",
+      "name": "Zeyuan Jiang"
+     }
+    ],
+    "citing_doi": "10.1371/journal.pone.0324830",
+    "contexts": [
+     "In contrast, human translators, through strategies such as analyzing context, keywords, and themes, can more effectively address highly complex texts, demonstrating the advantage of humans over LLMs in active cognitive engagement [52]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "01a379bb7ab0a46bfa9da011a7afd51cc59d320d",
+    "citing_title": "Translation in the Wild",
+    "citing_year": 2025,
+    "citing_venue": "Inf.",
+    "citing_authors": [
+     {
+      "id": "145097854",
+      "name": "Yuri Balashov"
+     }
+    ],
+    "citing_doi": "10.3390/info16121077",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "e3fed506325e3c47d5891410df36c8be89dcf276",
+    "citing_title": "Mutarjim: Advancing Bidirectional Arabic-English Translation with a Small Language Model",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2356548347",
+      "name": "Khalil Hennara"
+     },
+     {
+      "id": "2358261756",
+      "name": "Muhammad Hreden"
+     },
+     {
+      "id": "2356549324",
+      "name": "Mohamed Motasim Hamed"
+     },
+     {
+      "id": "2356549346",
+      "name": "Zeina Aldallal"
+     },
+     {
+      "id": "2356549350",
+      "name": "S. Chrouf"
+     },
+     {
+      "id": "2356549273",
+      "name": "Safwan AlModhayan"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2505.17894",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "5b252e7ad9f3d54c6a17d67e4ca90d88d9b2bfe4",
+    "citing_title": "ALEF: An Enhanced Approach to Arabic-English Bilingual Translation",
+    "citing_year": 2025,
+    "citing_venue": "International Conference on Machine Learning Technologies",
+    "citing_authors": [
+     {
+      "id": "2314031740",
+      "name": "Abdul Muqsit Abbasi"
+     },
+     {
+      "id": "2385682911",
+      "name": "Ibrahim Chhipa"
+     },
+     {
+      "id": "2385675591",
+      "name": "Asad Anwer"
+     },
+     {
+      "id": "2327761410",
+      "name": "S. Farooq"
+     },
+     {
+      "id": "2320625991",
+      "name": "Hassan Berry"
+     },
+     {
+      "id": "2312820323",
+      "name": "Sonu Kumar"
+     },
+     {
+      "id": "2006045736",
+      "name": "Mohammed Mahmood"
+     },
+     {
+      "id": "2498487188",
+      "name": "Areeb Ur Rehman"
+     },
+     {
+      "id": "2385675891",
+      "name": "Bahram K. Baloch"
+     },
+     {
+      "id": "2385733250",
+      "name": "Sundar Ali"
+     }
+    ],
+    "citing_doi": "10.1109/icmlt65785.2025.11193298",
+    "contexts": [
+     "He et al. [13] explore human-like translation strategies using large language models, while Khoshafah [14] evaluated ChatGPT’s performance in Arabic-English translation, finding it effective for simple content but requiring human intervention for complex texts."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "c00a3b8e7bca375bb79a67017115694cdccd51dc",
+    "citing_title": "Learning to Reason via Mixture-of-Thought for Logical Reasoning",
+    "citing_year": 2025,
+    "citing_venue": "International Conference on Learning Representations",
+    "citing_authors": [
+     {
+      "id": "2328084495",
+      "name": "Tong Zheng"
+     },
+     {
+      "id": "2362153468",
+      "name": "Lichang Chen"
+     },
+     {
+      "id": "2115659424",
+      "name": "S. Han"
+     },
+     {
+      "id": "2362091067",
+      "name": "R. McCoy"
+     },
+     {
+      "id": "2214208405",
+      "name": "Heng Huang"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2505.15817",
+    "contexts": [
+     "To address this, some work uses varied prompts—by task type [3], difficulty [30], or strategy [2, 31]—and agent-based prompting via multi-agent debate [7, 32] or self-reflection [33] to elicit diverse CoTs."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "dd8557f7fb596d5a6717fa8801f7787ef79da542",
+    "citing_title": "Multilingual Prompt Engineering in Large Language Models: A Survey Across NLP Tasks",
+    "citing_year": 2025,
+    "citing_venue": "IEEE Access",
+    "citing_authors": [
+     {
+      "id": "1491705917",
+      "name": "Shubham Vatsal"
+     },
+     {
+      "id": "2311890970",
+      "name": "Harsh Dubey"
+     },
+     {
+      "id": "2362320835",
+      "name": "Aditi Singh"
+     }
+    ],
+    "citing_doi": "10.1109/access.2026.3702852",
+    "contexts": [
+     "31.",
+     "Notably, a striking imbalance emerges as most NLP tasks are heavily concentrated in high-resource languages, as evidenced by the consistently higher counts in the left column for tasks such as Named Entity Recognition (42 languages), Context-Free Question-Answering (54) and Summarization (31).",
+     "Rerank : The prompting technique discussed in [31] closely resembles the Basic prompting method, utilizing the same prompt structure.",
+     "Summarization : Summarization is a key NLP task that focuses on generating concise and coherent summaries that retain the essential information from longer input texts.",
+     "XLT consistently outperforms En-CoT, Basic and Translate-En prompting methods across multiple datasets in Mathematical Problem Solving, Causal Reasoning, Natural Language Inference, Paraphrasing, Context-Free Question Answering, Summarization and Machine Translation, using various LLMs. 9.",
+     "For instance, the Indo-European family exhibits the broadest coverage, especially dominating tasks such as Machine Translation (with 78 unique languages), Contextual Question-Answering, Summarization, and Named Entity Recognition.",
+     "Code-Mixing Summarization : Code-Mixing Summa-rization aims to generate concise and coherent summaries from code-mixed input texts, texts that contain lexical and syntactic elements from two or more languages within the same utterance or document.",
+     "Conversely, [26] finds that En-Basic performs better for tasks like Mathematical Problem Solving, Causal Reasoning, Natural Language Inference, Paraphrasing, Context-Free Question Answering and Summarization.",
+     "In [31], the authors investigate whether LLMs can be guided to mimic professional human translators by taking preparatory steps before translating a given test datapoint."
+    ],
+    "intents": [],
+    "is_influential": true
+   },
+   {
+    "citing_paper_id": "0bf80a04735501ad2be480a6ade45c3dafff91f2",
+    "citing_title": "\"I Love the Internet Again\": Exploring the Interaction Inception of \"TikTok Refugees\" Flocking into RedNote",
+    "citing_year": 2025,
+    "citing_venue": "CHI Extended Abstracts",
+    "citing_authors": [
+     {
+      "id": "2260652566",
+      "name": "Kang-Yu Yuan"
+     },
+     {
+      "id": "2152828828",
+      "name": "Li Zhang"
+     },
+     {
+      "id": "2214739220",
+      "name": "Hanfang Lyu"
+     },
+     {
+      "id": "2358784292",
+      "name": "Zi-Qi Pan"
+     },
+     {
+      "id": "2145784475",
+      "name": "Yuan-Hao Zhang"
+     },
+     {
+      "id": "2299106618",
+      "name": "Jun-Ze Li"
+     },
+     {
+      "id": "2160726944",
+      "name": "Bingcan Guo"
+     },
+     {
+      "id": "2299184700",
+      "name": "Jia-Xiong Hu"
+     },
+     {
+      "id": "2153930262",
+      "name": "Qing-Yu Guo"
+     },
+     {
+      "id": "2280887223",
+      "name": "Xiao-Juan Ma"
+     }
+    ],
+    "citing_doi": "10.1145/3706599.3719738",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "e93e656359879a6f1d2968dcab23b58918007f9b",
+    "citing_title": "Multilingual Contextualization of Large Language Models for Document-Level Machine Translation",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2266895775",
+      "name": "Miguel Moura Ramos"
+     },
+     {
+      "id": "2282214698",
+      "name": "Patrick Fernandes"
+     },
+     {
+      "id": "5112699",
+      "name": "Sweta Agrawal"
+     },
+     {
+      "id": "2254383708",
+      "name": "André F. T. Martins"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2504.12140",
+    "contexts": [
+     "…(LLMs) have demonstrated strong performance across a wide range of natural language processing tasks (Ouyang et al., 2022; Sanh et al., 2021; Wei et al., 2021; Touvron et al., 2023; Jiang et al., 2023), including machine translation (MT) (Zhang et al., 2023; He et al., 2024; Hendy et al., 2023)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "5455fa93aad65b309e7dfbfc3d4275046bd16ba7",
+    "citing_title": "Bridging the linguistic divide: a survey on leveraging large language models for machine translation",
+    "citing_year": 2025,
+    "citing_venue": "Language Resources and Evaluation",
+    "citing_authors": [
+     {
+      "id": "146259959",
+      "name": "Baban Gain"
+     },
+     {
+      "id": "2581564070",
+      "name": "Dibyanayan Bandyopadhayay"
+     },
+     {
+      "id": "2273344233",
+      "name": "A. Ekbal"
+     },
+     {
+      "id": "2344722005",
+      "name": "Trilok Nath Singh"
+     }
+    ],
+    "citing_doi": "10.1007/s10579-026-09919-7",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "fddd386820dadfa0c26949a1a1286057b6336d74",
+    "citing_title": "A comprehensive overview of LLM-based approaches for machine translation",
+    "citing_year": 2025,
+    "citing_venue": "Indonesian Journal of Electrical Engineering and Computer Science",
+    "citing_authors": [
+     {
+      "id": "2327877957",
+      "name": "B. Kumar"
+     },
+     {
+      "id": "2522583680",
+      "name": "Varalakshmi Murugesan"
+     }
+    ],
+    "citing_doi": "10.11591/ijeecs.v38.i1.pp344-356",
+    "contexts": [
+     "In the efforts to advance MT with LLMs [6]-[11], researchers have explored efficient fine-tuning strategies, prompting approaches, multi-lingual models, low-resource settings, and domain adaptation techniques to get more fluent and quality translations."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "e8cd808fff182325de7627e79a51b2709742ee85",
+    "citing_title": "New Trends for Modern Machine Translation with Large Reasoning Models",
+    "citing_year": 2025,
+    "citing_venue": "International Conference on Language Resources and Evaluation",
+    "citing_authors": [
+     {
+      "id": "2349802912",
+      "name": "Sinuo Liu"
+     },
+     {
+      "id": "2266387313",
+      "name": "Chenyang Lyu"
+     },
+     {
+      "id": "2327995656",
+      "name": "Minghao Wu"
+     },
+     {
+      "id": "2302342302",
+      "name": "Long-Yue Wang"
+     },
+     {
+      "id": "2305289815",
+      "name": "Wei-Hua Luo"
+     },
+     {
+      "id": "2304530663",
+      "name": "Kai-Fu Zhang"
+     },
+     {
+      "id": "2333894346",
+      "name": "Zi-Fu Shang"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2503.10351",
+    "contexts": [
+     "…NMT systems that rely on extensive parallel corpora, LLMs excel in zero-shot and few-shot translation scenarios, often achieving performance comparable to supervised systems (Jiao et al., 2023; Robinson et al., 2023; Moslem et al., 2023; Pang et al., 2024; Lyu et al., 2024; Zhang et al., 2025).",
+     "Beyond their translation capabilities, LLMs have demonstrated remarkable versatility in tasks such as style transfer, summarization, and question answering (Bang et al., 2023; Laskar et al., 2023; Li et al., 2023a), opening new avenues for MT research (He et al., 2023, 2024)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "2c18db1baeadb0aecb961b87bfb7c34dec964d9c",
+    "citing_title": "Compositional Translation: A Novel LLM-based Approach for Low-resource Machine Translation",
+    "citing_year": 2025,
+    "citing_venue": "Conference on Empirical Methods in Natural Language Processing",
+    "citing_authors": [
+     {
+      "id": "2216716005",
+      "name": "A. Zebaze"
+     },
+     {
+      "id": "2257930562",
+      "name": "Benoît Sagot"
+     },
+     {
+      "id": "48983885",
+      "name": "Rachel Bawden"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2503.04554",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "05b8086bd3658d4aa86152a6107abfd16ece303f",
+    "citing_title": "Science Across Languages: Assessing LLM Multilingual Translation of Scientific Papers",
+    "citing_year": 2025,
+    "citing_venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+    "citing_authors": [
+     {
+      "id": "2220505621",
+      "name": "H. Kleidermacher"
+     },
+     {
+      "id": "2357014651",
+      "name": "James Y. Zou"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2502.17882",
+    "contexts": [
+     "…translations that adapt to user feedback in real time (Moslem et al., 2023a), non-English monolingual corpora fine-tuning (Xu et al., 2023), and fine-tuning to emulate professional human translation strategies such as analyzing specific parts of a sentence before translating (He et al., 2024)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "713977a13795ea46a3bea82afe7af28874cac83e",
+    "citing_title": "FedGPL: Gradient Priority-based Federated Learning Enhancement for In-Vehicle Language Models",
+    "citing_year": 2025,
+    "citing_venue": "ACM Transactions on Autonomous and Adaptive Systems",
+    "citing_authors": [
+     {
+      "id": "2311846296",
+      "name": "Hao-Miao Yang"
+     },
+     {
+      "id": "2148605808",
+      "name": "Dong-Yun Xue"
+     },
+     {
+      "id": "2321659459",
+      "name": "Tianyi Wang"
+     },
+     {
+      "id": "145735809",
+      "name": "J. Kwak"
+     },
+     {
+      "id": "39497058",
+      "name": "Hyunsung Kim"
+     }
+    ],
+    "citing_doi": "10.1145/3717835",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "cc1adc975d62a3559fa363fed4f8338bb0d05397",
+    "citing_title": "CITER: Collaborative Inference for Efficient Large Language Model Decoding with Token-Level Routing",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2283848842",
+      "name": "Wenhao Zheng"
+     },
+     {
+      "id": "2375412354",
+      "name": "Yi-Xiao Chen"
+     },
+     {
+      "id": "2326213085",
+      "name": "Weitong Zhang"
+     },
+     {
+      "id": "2324487615",
+      "name": "Souvik Kundu"
+     },
+     {
+      "id": "2504325356",
+      "name": "Yun Li"
+     },
+     {
+      "id": "100468503",
+      "name": "Zhengzhong Liu"
+     },
+     {
+      "id": "143977260",
+      "name": "E. Xing"
+     },
+     {
+      "id": "2254303011",
+      "name": "Hong-Yi Wang"
+     },
+     {
+      "id": "2287977579",
+      "name": "Huaxiu Yao"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2502.01976",
+    "contexts": [
+     "In this section, we describe our C ollaborative I nference with T oken-l E vel R outing (CITER) framework that uses token-level routing to accelerate the inference of language models."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "15773d3b3104312b009bfa61a0d0e9ea15837311",
+    "citing_title": "Integration of web scraping, fine-tuning, and data enrichment in a continuous monitoring context via large language model operations",
+    "citing_year": 2025,
+    "citing_venue": "International Journal of Electrical and Computer Engineering (IJECE)",
+    "citing_authors": [
+     {
+      "id": "2274157766",
+      "name": "Anas Bodor"
+     },
+     {
+      "id": "2279211566",
+      "name": "Meriem Hnida"
+     },
+     {
+      "id": "39795031",
+      "name": "N. Daoudi"
+     }
+    ],
+    "citing_doi": "10.11591/ijece.v15i1.pp1027-1037",
+    "contexts": [
+     "LLMs are used in various language-related applications [26]: a. Automatic translation [27]: LLMs can translate texts from one language to another with impressive accuracy. b. Text generation [28]: LLMs can generate blog articles, summaries, or product descriptions based on a set of keywords or…"
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "3eadeada86853ee6b04847064318032f555e17c9",
+    "citing_title": "A survey of multilingual large language models",
+    "citing_year": 2025,
+    "citing_venue": "Patterns",
+    "citing_authors": [
+     {
+      "id": "49169076",
+      "name": "Li-Bo Qin"
+     },
+     {
+      "id": "2133447633",
+      "name": "Qiguang Chen"
+     },
+     {
+      "id": "2295681570",
+      "name": "Yu-Hang Zhou"
+     },
+     {
+      "id": "2295678203",
+      "name": "Zhi Chen"
+     },
+     {
+      "id": "2295785468",
+      "name": "Ying-Hui Li"
+     },
+     {
+      "id": "2266754933",
+      "name": "Lizi Liao"
+     },
+     {
+      "id": "2266810224",
+      "name": "Min Li"
+     },
+     {
+      "id": "2256319",
+      "name": "W. Che"
+     },
+     {
+      "id": "2284755458",
+      "name": "Philip S. Yu"
+     }
+    ],
+    "citing_doi": "10.1016/j.patter.2024.101118",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "e032bf94fb879d04f75c9667995b30ba88417425",
+    "citing_title": "Reasoning‐Guided LLM Translation Optimization: A Framework Using Multidimensional Postediting Feedback",
+    "citing_year": 2025,
+    "citing_venue": "International Journal of Intelligent Systems",
+    "citing_authors": [
+     {
+      "id": "2291583762",
+      "name": "Yan Huang"
+     },
+     {
+      "id": "2323785747",
+      "name": "Xiaogang Zang"
+     },
+     {
+      "id": "2263462640",
+      "name": "Chen-Yang Ji"
+     },
+     {
+      "id": "2345411903",
+      "name": "Zhuo Chen"
+     }
+    ],
+    "citing_doi": "10.1155/int/9971702",
+    "contexts": [
+     "Machine Translation (MT) is a prime domain where these advancements are evident, with LLMs often surpassing traditional statistical and neural MT systems by leveraging deeper contextual understanding and capturing nuanced linguistic features [5–7]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "d4fc8c9438024874a80dd5825a1f54dd57d3d78e",
+    "citing_title": "SceneLLM: Implicit Language Reasoning in LLM for Dynamic Scene Graph Generation",
+    "citing_year": 2024,
+    "citing_venue": "Pattern Recognition",
+    "citing_authors": [
+     {
+      "id": "2146207112",
+      "name": "Hang Zhang"
+     },
+     {
+      "id": "2304164958",
+      "name": "Zhuoling Li"
+     },
+     {
+      "id": "2336527702",
+      "name": "Jun Liu"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2412.11026",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "b9ea577c7a2ca218d6f0c3dbca109fcc8171c38b",
+    "citing_title": "Evaluating Quality and Readability of AI-generated Information on Living Kidney Donation",
+    "citing_year": 2024,
+    "citing_venue": "Transplantation Direct",
+    "citing_authors": [
+     {
+      "id": "3960065",
+      "name": "V. Villani"
+     },
+     {
+      "id": "2316895725",
+      "name": "Hong Nguyen"
+     },
+     {
+      "id": "5893706",
+      "name": "K. Shanmugarajah"
+     }
+    ],
+    "citing_doi": "10.1097/txd.0000000000001740",
+    "contexts": [
+     "26 In recent studies, ChatGPT achieved passing scores in the United States Medical Licensing Examination examination and provided answers to medical questions that outperformed physicians’ answers in both quality and empathy."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "cd8ce9a1c182268d4aad19b2267c8bd8d8254ac0",
+    "citing_title": "Digital health literacy and use of patient portals among Spanish-preferred patients in the United States: a cross-sectional assessment",
+    "citing_year": 2024,
+    "citing_venue": "Frontiers in Public Health",
+    "citing_authors": [
+     {
+      "id": "52421271",
+      "name": "L. Philpot"
+     },
+     {
+      "id": "3500907",
+      "name": "Priya Ramar"
+     },
+     {
+      "id": "6198086",
+      "name": "Daniel L. Roellinger"
+     },
+     {
+      "id": "2334926208",
+      "name": "Margaret A. McIntee"
+     },
+     {
+      "id": "1897965",
+      "name": "J. Ebbert"
+     }
+    ],
+    "citing_doi": "10.3389/fpubh.2024.1455395",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "0619cd71e01fffb83bdaa96a298a2f95db4c0cf1",
+    "citing_title": "TabLinkLLM: An LLM-Based Approach for Entity Linking in Tabular Data",
+    "citing_year": 2024,
+    "citing_venue": "2024 IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology (WI-IAT)",
+    "citing_authors": [
+     {
+      "id": "38511032",
+      "name": "Iroshani Jayawardene"
+     },
+     {
+      "id": "1565656201",
+      "name": "Roberto Avogadro"
+     },
+     {
+      "id": "153750193",
+      "name": "A. Soylu"
+     },
+     {
+      "id": "66215591",
+      "name": "D. Roman"
+     }
+    ],
+    "citing_doi": "10.1109/wi-iat62293.2024.00035",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "6ab841d9f251ac0c4a377205f3da679d7cf3c4ac",
+    "citing_title": "A Context-aware Framework for Translation-mediated Conversations",
+    "citing_year": 2024,
+    "citing_venue": "Transactions of the Association for Computational Linguistics",
+    "citing_authors": [
+     {
+      "id": "2094983239",
+      "name": "José Pombal"
+     },
+     {
+      "id": "5112699",
+      "name": "Sweta Agrawal"
+     },
+     {
+      "id": "2092110577",
+      "name": "Emmanouil Zaranis"
+     },
+     {
+      "id": "2282214698",
+      "name": "Patrick Fernandes"
+     },
+     {
+      "id": "2331707554",
+      "name": "André F. T. Martins"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2412.04205",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "094b0a04e2ada92a175405b6c950f381b3ea1285",
+    "citing_title": "Blockchain Meets LLMs: A Living Survey on Bidirectional Integration",
+    "citing_year": 2024,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2376092204",
+      "name": "Jian Gong"
+     },
+     {
+      "id": "2332460294",
+      "name": "Peiqi Yan"
+     },
+     {
+      "id": "2305876863",
+      "name": "Yue Zhang"
+     },
+     {
+      "id": "2333879029",
+      "name": "Hongli An"
+     },
+     {
+      "id": "2332600390",
+      "name": "Logan Liu"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2411.16809",
+    "contexts": [
+     "In the ﬁeld of machine translation, [56] large language models can achieve more accurate and natural language conversion, effectively improving the efﬁciency of cross-language communication."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "7b4ad8f561a079f9f2c16e834e19d13f713ddcb8",
+    "citing_title": "An assessment of large language models for OpenMP-based code parallelization: a user perspective",
+    "citing_year": 2024,
+    "citing_venue": "Journal of Big Data",
+    "citing_authors": [
+     {
+      "id": "143886865",
+      "name": "M. Mišić"
+     },
+     {
+      "id": "2145003327",
+      "name": "Matija Dodović"
+     }
+    ],
+    "citing_doi": "10.1186/s40537-024-01019-z",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "8ba13b56bd686d7899f56674f3b1573e87e1970a",
+    "citing_title": "Evaluating large language models for software testing",
+    "citing_year": 2024,
+    "citing_venue": "Comput. Stand. Interfaces",
+    "citing_authors": [
+     {
+      "id": "2266811741",
+      "name": "Yi-Hao Li"
+     },
+     {
+      "id": "2191788816",
+      "name": "Pan Liu"
+     },
+     {
+      "id": "2328428602",
+      "name": "Haiyang Wang"
+     },
+     {
+      "id": "2331267125",
+      "name": "Jie Chu"
+     },
+     {
+      "id": "2244667174",
+      "name": "W. Wong"
+     }
+    ],
+    "citing_doi": "10.1016/j.csi.2024.103942",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "11ad4ccaf40a1c72f393a44f8ca727645c34d583",
+    "citing_title": "Generating Diverse Negations from Affirmative Sentences",
+    "citing_year": 2024,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2062851097",
+      "name": "Dianka Gissell Vasquez"
+     },
+     {
+      "id": "2548003290",
+      "name": "Afroditi Papadaki"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2411.00056",
+    "contexts": [
+     "LLMs have excelled in various tasks [2, 9, 17, 42], but they consistently struggle with understanding negated sentences [15], which limits their reasoning abilities [39] and sometimes worsens with the model size.",
+     "Recent advancements in natural language processing (NLP) have enhanced various applications such as text generation [42], translation [9] and summarization [2], but handling negation remains a significant challenge [13]."
+    ],
+    "intents": [
+     "background"
+    ],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "676249718345ab1e716d0a789084c085cab576c7",
+    "citing_title": "Embedding-based classifiers can detect prompt injection attacks",
+    "citing_year": 2024,
+    "citing_venue": "CAMLIS",
+    "citing_authors": [
+     {
+      "id": "1452343097",
+      "name": "Md. Ahsan Ayub"
+     },
+     {
+      "id": "2263442133",
+      "name": "Subhabrata Majumdar"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2410.22284",
+    "contexts": [
+     "Large Language Models (LLMs) have been widely adopted to streamline daily tasks that need automation, such as text (including code) generation [1, 2], text summarization [3], sentiment analysis [4], AI chatbots [5], and machine translation [6]."
+    ],
+    "intents": [
+     "background"
+    ],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "102cc45c506725c5ad2c2ae91b1a2d0e3489e4b6",
+    "citing_title": "Enhancing RAG Pipeline Performance with Translation-Based Embedding Strategies for Non-English Documents",
+    "citing_year": 2024,
+    "citing_venue": "2024 Innovations in Intelligent Systems and Applications Conference (ASYU)",
+    "citing_authors": [
+     {
+      "id": "2254525895",
+      "name": "Can Iscan"
+     },
+     {
+      "id": "2332932524",
+      "name": "Muhammet Furkan Ozara"
+     },
+     {
+      "id": "39811324",
+      "name": "A. Akbulut"
+     }
+    ],
+    "citing_doi": "10.1109/asyu62119.2024.10756977",
+    "contexts": [
+     "These advancements highlight the necessity of high-quality translation models and sophisticated methods for effective RAG systems [18]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "4ce8721f6165ee586ac7dbbfa6f3b4f4c5a46a41",
+    "citing_title": "Study on an Intelligent English Translation Method Using an Improved Convolutional Neural Network Model",
+    "citing_year": 2024,
+    "citing_venue": "Int. J. e Collab.",
+    "citing_authors": [
+     {
+      "id": "2311421236",
+      "name": "Li-Jie Su"
+     }
+    ],
+    "citing_doi": "10.4018/ijec.357556",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "615d80aeae843ec23155ae67ce873452d1244cb9",
+    "citing_title": "DelTA: An Online Document-Level Translation Agent Based on Multi-Level Memory",
+    "citing_year": 2024,
+    "citing_venue": "International Conference on Learning Representations",
+    "citing_authors": [
+     {
+      "id": "2306069252",
+      "name": "Yutong Wang"
+     },
+     {
+      "id": "2279915145",
+      "name": "Jia-Li Zeng"
+     },
+     {
+      "id": "2256344322",
+      "name": "Xue-Bo Liu"
+     },
+     {
+      "id": "2287830150",
+      "name": "Derek F. Wong"
+     },
+     {
+      "id": "33427918",
+      "name": "Fan-Dong Meng"
+     },
+     {
+      "id": "2265517237",
+      "name": "Jie Zhou"
+     },
+     {
+      "id": "2306158062",
+      "name": "Min Zhang"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2410.08143",
+    "contexts": [
+     "Numerous studies have been carried out to further unleash LLMs’ potential for MT (Ghazvininejad et al., 2023; Peng et al., 2023; Zeng et al., 2024; He et al., 2024; Sun et al., 2024; Wang et al., 2024c; Liu et al., 2024)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "2048a1136b36d0d4bcfda5de31a4fab867084f08",
+    "citing_title": "Towards Assessing Generative AI Based Empathic Systems",
+    "citing_year": 2024,
+    "citing_venue": "IEEE International Conference on Systems, Man and Cybernetics",
+    "citing_authors": [
+     {
+      "id": "2886506",
+      "name": "A. Ayesh"
+     },
+     {
+      "id": "1398090111",
+      "name": "M. Arevalillo-Herráez"
+     },
+     {
+      "id": "2556411168",
+      "name": "Asma Zoghlami"
+     }
+    ],
+    "citing_doi": "10.1109/smc54092.2024.10831539",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "d7b728e58a1c6f5031d0af5bd87c68af3981d7e4",
+    "citing_title": "CPR: Mitigating Large Language Model Hallucinations with Curative Prompt Refinement",
+    "citing_year": 2024,
+    "citing_venue": "IEEE International Conference on Systems, Man and Cybernetics",
+    "citing_authors": [
+     {
+      "id": "2341396684",
+      "name": "Jungwoo Shim"
+     },
+     {
+      "id": "2154622976",
+      "name": "Yeong-Joon Ju"
+     },
+     {
+      "id": "2257098510",
+      "name": "Ji-Hoon Park"
+     },
+     {
+      "id": "2339467966",
+      "name": "Seong-Whan Lee"
+     }
+    ],
+    "citing_doi": "10.1109/smc54092.2024.10830938",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "25bd0a4f971e1a0e3b119243fb4766f481f664ca",
+    "citing_title": "Tibetan-Chinese Machine Translation Enhanced on Cross-Lingual Pre-Trained Model",
+    "citing_year": 2024,
+    "citing_venue": "IEEE International Conference on Systems, Man and Cybernetics",
+    "citing_authors": [
+     {
+      "id": "2243488579",
+      "name": "Mingjun Zhou"
+     },
+     {
+      "id": "2123643983",
+      "name": "Quzong Gesang"
+     },
+     {
+      "id": "26673675",
+      "name": "Nuo Qun"
+     },
+     {
+      "id": "6295933",
+      "name": "Tashi Nyima"
+     },
+     {
+      "id": "2576859565",
+      "name": "Dongrub Rinchen"
+     }
+    ],
+    "citing_doi": "10.1109/smc54092.2024.11169736",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   }
+  ]
+ },
+ {
+  "paper_id": "1154ef4ba126a2adae3a8568f93fa72031dc693f",
+  "doi": "10.18653/v1/2025.emnlp-main.844",
+  "title": "Draft Model Knows When to Stop: Self-Verification Speculative Decoding for Long-Form Generation",
+  "year": 2025,
+  "s2_cited_by": 25,
+  "fetched": 25,
+  "citations": [
+   {
+    "citing_paper_id": "ea90a930924ac050be0c6e36e8c31ad87256776a",
+    "citing_title": "CurveK: Throughput-Curve Estimation for Batched Speculative Decoding",
+    "citing_year": 2026,
+    "citing_venue": "",
+    "citing_authors": [
+     {
+      "id": "2292239822",
+      "name": "Guang-Hui Wang"
+     },
+     {
+      "id": "2114186529",
+      "name": "Ting Ma"
+     },
+     {
+      "id": "16546250",
+      "name": "Zhi-Yong Yang"
+     },
+     {
+      "id": "2117414713",
+      "name": "Zi-Tai Wang"
+     },
+     {
+      "id": "2152969691",
+      "name": "Mei-Zhen Liu"
+     },
+     {
+      "id": "2302790680",
+      "name": "Jin-Feng Li"
+     },
+     {
+      "id": "2268374655",
+      "name": "Long-Tao Huang"
+     },
+     {
+      "id": "2364825721",
+      "name": "Hui Xue"
+     },
+     {
+      "id": "2147289313",
+      "name": "Hai-Wen Hong"
+     },
+     {
+      "id": "2336829628",
+      "name": "Qian-Qian Xu"
+     },
+     {
+      "id": "2279863252",
+      "name": "Qing-Ming Huang"
+     }
+    ],
+    "citing_doi": null,
+    "contexts": [
+     "…methods select the draft length k based on arm-level rewards (Hou et al., 2025; Li et al., 2025a; Sridhar et al., 2025), draft-side statistics (Mamou et al., 2024; Agrawal et al., 2024; Zhang et al., 2025; Huang et al., 2026), or acceptance estimates (Liu et al., 2024b, 2025a; Huang et al., 2025)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "f1c5f58c147394dd9bd6404d231e39cb5abcc758",
+    "citing_title": "CCAMoE: Cache-Conditioned Adaptive Inference for Offloaded MoE",
+    "citing_year": 2026,
+    "citing_venue": "",
+    "citing_authors": [
+     {
+      "id": "2293669198",
+      "name": "Xuan Zhang"
+     },
+     {
+      "id": "2293671123",
+      "name": "Hai-Sheng Tan"
+     },
+     {
+      "id": "2340977604",
+      "name": "Han Tian"
+     },
+     {
+      "id": "2311577246",
+      "name": "Jia-Liang Huang"
+     },
+     {
+      "id": "2588672874",
+      "name": "Yu-Teng Wang"
+     }
+    ],
+    "citing_doi": null,
+    "contexts": [
+     "Building on SVIP’s entropy-based estimate [47], we scale its mismatch coefficient by reroute disturbance.",
+     "SVIP [47] estimates token acceptance using an approximate lower bound, denoted here by ̂𝛽 = 1 − √𝑐𝐻 , where 𝐻 is the natural-log entropy of the unfiltered draft-token softmax and 𝑐 is a fixed draft–target mismatch coefficient."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "476e73c5a7b549577fc4889b1e11a607f55f9bae",
+    "citing_title": "Speculative Acceptance Does Not Decay with Position: A Full-Length Diagnostic on Long Chain-of-Thought with Independent Drafts",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2516888678",
+      "name": "Zhi-Ming Meng"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2610.30644",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "d20738c834c67f8c4ad93fd60d62ee509aebf5e3",
+    "citing_title": "Adaptive Multi-Token Prediction: How far should we go?",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2286427310",
+      "name": "Emile Anand"
+     },
+     {
+      "id": "2381378231",
+      "name": "Mohammed Rehan Parwani"
+     },
+     {
+      "id": "2264360369",
+      "name": "Xin-Yuan Cao"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2610.28619",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "9a4869f061b8f7eaec74f748f09ed73f38d9621e",
+    "citing_title": "ReAnchor: Reusing Rejected Verifier States for Diffusion Drafting",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2334018527",
+      "name": "Sanghyun Lee"
+     },
+     {
+      "id": "2515798312",
+      "name": "Wonjin Nam"
+     },
+     {
+      "id": "2306767330",
+      "name": "Seung-Ho Jang"
+     },
+     {
+      "id": "48173961",
+      "name": "Jaeho Lee"
+     },
+     {
+      "id": "2515992673",
+      "name": "Jiho Park"
+     },
+     {
+      "id": "2509126270",
+      "name": "Jaewoo Lee"
+     },
+     {
+      "id": "2393958126",
+      "name": "Seungryong Kim"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2610.26531",
+    "contexts": [
+     "Unlike autoregressive drafters, which can extend proposals one token at a time and stop when further drafting is unlikely to be worthwhile (Huang et al., 2024; Zhang et al., 2025), block diffusion drafters generate a fixed-length block determined by their training configuration."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "2740a10f4a0ee3ddf07285be6ab15b11b30b88d4",
+    "citing_title": "SP2ec: Adaptive Self-Speculative Decoding for Vision-Language Models",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2320344314",
+      "name": "Yu-Qi Huang"
+     },
+     {
+      "id": "2336920667",
+      "name": "Xing-Yao Li"
+     },
+     {
+      "id": "2151814184",
+      "name": "Yun-Long Hou"
+     },
+     {
+      "id": "2326162492",
+      "name": "Feng-Zhuo Zhang"
+     },
+     {
+      "id": "143807221",
+      "name": "Jia-Chun Pan"
+     },
+     {
+      "id": "2325947958",
+      "name": "Vincent Y. F. Tan"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2610.18735",
+    "contexts": [
+     "Recent adaptive methods adjust candidate length, stopping rules, or draft–verify schedules [Huang et al., 2024, Liu et al., 2025b, Zhang et al., 2025b], use bandit-or entropy-based stopping [Sridhar et al., 2025, Agrawal et al., 2024], adaptive n-gram or draft-verification schemes [Ou et al., 2024,…"
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "91706080538c3ae04b58a961c97a8aa48e1752d9",
+    "citing_title": "DLoop: Looped Speculative Decoding",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2707832",
+      "name": "Geonmo Gu"
+     },
+     {
+      "id": "3086596",
+      "name": "Byeongho Heo"
+     },
+     {
+      "id": "100707516",
+      "name": "HeeJae Jun"
+     },
+     {
+      "id": "3266781",
+      "name": "Yoohoon Kang"
+     },
+     {
+      "id": "2289994685",
+      "name": "Sang-Min Lee"
+     },
+     {
+      "id": "2325167785",
+      "name": "Sangdoo Yun"
+     },
+     {
+      "id": "2086576",
+      "name": "Dongyoon Han"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2610.07659",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "90f533447ff0d2da22af3c25053eb0d95bf41d79",
+    "citing_title": "AgSpec: Pushing the Limits of Retrieval-Based Speculative Decoding in Coding Agent Pipelines",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2472687652",
+      "name": "Sumin Lee"
+     },
+     {
+      "id": "2158892171",
+      "name": "Sukmin Cho"
+     },
+     {
+      "id": "2341877423",
+      "name": "Seungjae Lim"
+     },
+     {
+      "id": "2269037186",
+      "name": "Youngjin Kwon"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2610.01108",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "3e633060a582bc2db845f1851a35b39f217d2410",
+    "citing_title": "The Limits of Speculation: Bounding Speculative Decoding in Mixture-of-Experts",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2501958043",
+      "name": "A. Amankulov"
+     },
+     {
+      "id": "2505452849",
+      "name": "Denis Mamatin"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2609.22156",
+    "contexts": [
+     "…budget from the acceptance history of previous rounds, SVIP ties stopping to draft entropy, TETRIS optimizes token selection under batching, and AdaEAGLE explicitly predicts an adaptive structure (Mamou et al., 2024; Gautam et al., 2025; Zhang et al., 2024b; Wu et al., 2025; Zhang et al., 2024a)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "fe149c33cfdfcd36f2afe5fd1b8884a0d038583a",
+    "citing_title": "A Sparse Glimpse of the Whole: Train-Free Self-Speculative Decoding",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2453404836",
+      "name": "Yue Liu"
+     },
+     {
+      "id": "2454704455",
+      "name": "Yuan Zeng"
+     },
+     {
+      "id": "145381999",
+      "name": "Min Lyu"
+     },
+     {
+      "id": "2446380442",
+      "name": "Ruilin Liu"
+     },
+     {
+      "id": "2448350310",
+      "name": "Yu Guo"
+     },
+     {
+      "id": "2276180939",
+      "name": "Yin-Long Xu"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2607.27735",
+    "contexts": [
+     "79 × end-to-end speedup across multiple tasks and model scales while preserving full-KV verification."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "8e9f9cc05be2b275796180593b55d32fda750dc5",
+    "citing_title": "Runtime-Controlled Evaluation of Speculative Decoding Methods",
+    "citing_year": 2026,
+    "citing_venue": "Electronics",
+    "citing_authors": [
+     {
+      "id": "2220591222",
+      "name": "Sungkyun Kim"
+     },
+     {
+      "id": "2186400721",
+      "name": "Jaemin Kim"
+     },
+     {
+      "id": "2741855",
+      "name": "Yeongpil Cho"
+     },
+     {
+      "id": "2296490384",
+      "name": "Jiwon Seo"
+     }
+    ],
+    "citing_doi": "10.3390/electronics15143179",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "a0a1caedf8e185cb854d85d7125a6a3c223245b9",
+    "citing_title": "MemSpec: Memory-Aware Runtime for Adaptive Draft Scheduling in Speculative Decoding on Edge Devices",
+    "citing_year": 2026,
+    "citing_venue": "ACM SIGPLAN Conference on Languages, Compilers, and Tools for Embedded Systems",
+    "citing_authors": [
+     {
+      "id": "2296083815",
+      "name": "Eunjeong Kim"
+     },
+     {
+      "id": "1864057686",
+      "name": "Y. Jeon"
+     },
+     {
+      "id": "153523396",
+      "name": "Myeonggyun Han"
+     }
+    ],
+    "citing_doi": "10.1145/3814943.3816174",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "a940c4031b42bf6d09612d3a50ebb185d487fcda",
+    "citing_title": "TAPS: Target-Aware Prefix Tree Selection for Diffusion-Drafted Speculative Decoding",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2324332122",
+      "name": "Zhuo Wang"
+     },
+     {
+      "id": "2203201991",
+      "name": "Jun Huang"
+     },
+     {
+      "id": "2312172377",
+      "name": "Xin-Yu Chen"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2606.00487",
+    "contexts": [
+     "Representative methods reduce wasted computation through early rejection, adaptive stopping, dynamic lookahead, or entropy-based draft con-trol (Pan et al., 2025; Zhang et al., 2025; Mamou et al., 2024; Liu et al., 2025)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "45a17f67e6fd56a356cd2970982d80b32d882378",
+    "citing_title": "PipeSD: An Efficient Cloud-Edge Collaborative Pipeline Inference Framework with Speculative Decoding",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2326420508",
+      "name": "Yu Han"
+     },
+     {
+      "id": "2266165602",
+      "name": "Yun-Qi Gao"
+     },
+     {
+      "id": "2385446371",
+      "name": "Bing Hu"
+     },
+     {
+      "id": "3202702",
+      "name": "Mahdi Boloursaz Mashhadi"
+     },
+     {
+      "id": "2368401349",
+      "name": "Yi-Tong Duan"
+     },
+     {
+      "id": "144621298",
+      "name": "P. Xiao"
+     },
+     {
+      "id": "2339102102",
+      "name": "Yanfeng Zhang"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2605.13319",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "3c98dfe5ea50bf7ff2f4f2055fad507ccbfd9ac6",
+    "citing_title": "AHASD: Asynchronous Heterogeneous Architecture for LLM Adaptive Drafting Speculative Decoding on Mobile Devices",
+    "citing_year": 2026,
+    "citing_venue": "Design Automation Conference",
+    "citing_authors": [
+     {
+      "id": "2388184299",
+      "name": "Zi-Rui Ma"
+     },
+     {
+      "id": "2113847264",
+      "name": "Zhi-Hua Fan"
+     },
+     {
+      "id": "2267687832",
+      "name": "Wen-Xing Li"
+     },
+     {
+      "id": "2259722181",
+      "name": "Hai-Bin Wu"
+     },
+     {
+      "id": "2220239154",
+      "name": "Fu-Lin Zhang"
+     },
+     {
+      "id": "2108611493",
+      "name": "Wen-Ming Li"
+     },
+     {
+      "id": "2244319389",
+      "name": "Xiao-Chun Ye"
+     }
+    ],
+    "citing_doi": "10.1145/3770743.3803965",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "cb28854312fca6494a741a057f7dc02c697cd449",
+    "citing_title": "FASER: Fine-Grained Phase Management for Speculative Decoding in Dynamic LLM Serving",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2038743",
+      "name": "Wen-Yan Chen"
+     },
+     {
+      "id": "1491233056",
+      "name": "Cheng-Zhi Lu"
+     },
+     {
+      "id": "2149202574",
+      "name": "Yan-Ying Lin"
+     },
+     {
+      "id": "8000917",
+      "name": "Dmitrii Ustiugov"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2604.20503",
+    "contexts": [
+     "Existing SD systems mainly optimize performance through coarse-grained strategies, such as improving draft efficiency, increasing token acceptance, reducing the number of tokens sent for verification, or splitting requests into micro-batches to overlap draft and target execution [31, 55]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "176df1c2a7a2baccfb4457886da9d424744d5a5f",
+    "citing_title": "SMART: When is it Actually Worth Expanding a Speculative Tree?",
+    "citing_year": 2026,
+    "citing_venue": "European Conference on Computer Vision",
+    "citing_authors": [
+     {
+      "id": "2329312843",
+      "name": "Li-Fu Wang"
+     },
+     {
+      "id": "2221116622",
+      "name": "Pan Zhou"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2604.09731",
+    "contexts": [
+     "TapOut [29] and SVIP [36] rely on per-token heuristics such as entropy or confidence scores to determine when to stop drafting."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "3b0375d7784230665b4a05f74f02dfb36c55ade4",
+    "citing_title": "TIDE: Temporal Incremental Draft Engine for Self-Improving LLM Inference",
+    "citing_year": 2026,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2109242774",
+      "name": "Jiyoung Park"
+     },
+     {
+      "id": "2112588285",
+      "name": "Hankyu Jang"
+     },
+     {
+      "id": "2381149648",
+      "name": "Changseok Song"
+     },
+     {
+      "id": "2368000676",
+      "name": "W. Jung"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2602.05145",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "bd9914e3c727a2ed76fa402b305e5c561595b106",
+    "citing_title": "Pacer: Blockwise Pre-Verification for Speculative Decoding With Adaptive Length",
+    "citing_year": 2026,
+    "citing_venue": "IEEE Transactions on Audio, Speech, and Language Processing",
+    "citing_authors": [
+     {
+      "id": "2283452280",
+      "name": "Si-Tuo Zhang"
+     },
+     {
+      "id": "2372426097",
+      "name": "Yi-Fan Zhang"
+     },
+     {
+      "id": "35460116",
+      "name": "Zichen Zhu"
+     },
+     {
+      "id": "2281481101",
+      "name": "Hankun Wang"
+     },
+     {
+      "id": "2087451371",
+      "name": "Da Ma"
+     },
+     {
+      "id": "2118333",
+      "name": "Danyang Zhang"
+     },
+     {
+      "id": "2281715543",
+      "name": "Lu Chen"
+     },
+     {
+      "id": "2281719276",
+      "name": "Kai Yu"
+     }
+    ],
+    "citing_doi": "10.1109/taslpro.2026.3705693",
+    "contexts": [
+     "Several works have attempted to address this challenge by leveraging inherent outputs of draft models, such as token probabilities or entropy, to estimate token acceptance rates [2], [4], [17], [27], [35], [52], [65].",
+     "Works by [2], [4], [17], [27], [31], [34], [35], [52],[63],[65]proposedeterminingdraft-stoppingcriteriausing intrinsicoutputsfromdraftmodels,suchastokenprobability,en-tropyorrecentproﬁlingbehaviors,toestimatedraftacceptance rates."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "46295f0ac974a620ac50d17e160dd3523817e69a",
+    "citing_title": "MARS: Unleashing the Power of Speculative Decoding via Margin-Aware Verification",
+    "citing_year": 2026,
+    "citing_venue": "Annual Meeting of the Association for Computational Linguistics",
+    "citing_authors": [
+     {
+      "id": "2394815437",
+      "name": "Jing-Wei Song"
+     },
+     {
+      "id": "2334735071",
+      "name": "Xinyu Wang"
+     },
+     {
+      "id": "2404417190",
+      "name": "Hanbin Wang"
+     },
+     {
+      "id": "2307987785",
+      "name": "Xiao-Xuan Lei"
+     },
+     {
+      "id": "2372754771",
+      "name": "Tian-Yu Shi"
+     },
+     {
+      "id": "2406996857",
+      "name": "Shixin Han"
+     },
+     {
+      "id": "2377561790",
+      "name": "Eric Yang"
+     },
+     {
+      "id": "2353854723",
+      "name": "Xiao-Wen Chang"
+     },
+     {
+      "id": "2375142075",
+      "name": "Lynn Ai"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2601.15498",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "88e67dcb93fb4983ad3b6ccebfde1934741d23be",
+    "citing_title": "TapOut: A Bandit-Based Approach to Dynamic Speculative Decoding",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2390488873",
+      "name": "Aditya Sridhar"
+     },
+     {
+      "id": "2325902410",
+      "name": "Nish Sinnadurai"
+     },
+     {
+      "id": "2136205",
+      "name": "S. Lie"
+     },
+     {
+      "id": "51153332",
+      "name": "Vithursan Thangarasa"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2511.02017",
+    "contexts": [
+     "On a) MT-Bench, the bandit quickly identifies SVIP as the dominant strategy and its learned value significantly pulls ahead, with roughly a 0.2 value gap be-tween SVIP and other arms.",
+     "Thus, a static threshold across all prompts and positions in the drafting sequence, such as the one used in SVIP (Zhang et al., 2025), is suboptimal.",
+     "Training-free methods propose entropy-based stopping criteria (Zhang et al., 2025; Agrawal et al., 2024), while training-based methods train a classifier model to make probabilistic stopping decisions (Mamou et al., 2024; Huang et al., 2025).",
+     "We evaluate our method against several existing training-free baselines, including Max-Confidence (MC), SVIP (Zhang et al., 2025), and AdaEDL (Agrawal et al., 2024).",
+     "Further, as shown in Figure 6, the order of arm values exactly matches the order of speedup gains that each baseline obtains in Table 3 for Gemma3 on HumanEval (e.g., AdaEDL > MC > SVIP).",
+     "Training-free works either use token-level signals, such as entropy (Zhang et al., 2025; Agrawal et al., 2024), to make stopping decisions or completely modify the speculative decoding paradigm to run draft and target models in parallel (Liu et al., 2025; Shen et al., 2025).",
+     "SVIPDifference and Logit-Margin are new techniques which we describe in Appendix A.1.",
+     "This mirrors the large performance gap between SVIP and other base-line techniques found in our main results (Table 3)."
+    ],
+    "intents": [],
+    "is_influential": true
+   },
+   {
+    "citing_paper_id": "5913b974de7b4c604eec46778acabebed343e8df",
+    "citing_title": "Speculative Verification: Exploiting Information Gain to Refine Speculative Decoding",
+    "citing_year": 2025,
+    "citing_venue": "arXiv.org",
+    "citing_authors": [
+     {
+      "id": "2220591222",
+      "name": "Sungkyun Kim"
+     },
+     {
+      "id": "2186400721",
+      "name": "Jaemin Kim"
+     },
+     {
+      "id": "2382919622",
+      "name": "Dogyung Yoon"
+     },
+     {
+      "id": "2111246288",
+      "name": "Jiho Shin"
+     },
+     {
+      "id": "2108522497",
+      "name": "Junyeol Lee"
+     },
+     {
+      "id": "2296490384",
+      "name": "Jiwon Seo"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2509.24328",
+    "contexts": [
+     "In this paper, we propose speculative verification (SV), an approach to reliably predict speculation accuracy and maintain SD’s performance gains.",
+     "SPIN[13] runs multiple draft models in parallel on separate GPUs and selects the best output for verification."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "53dffa01bace0389de77366b21173cf22644e04d",
+    "citing_title": "DSDE: Dynamic Speculative Decoding with KLD Stability for Real-World Serving",
+    "citing_year": 2025,
+    "citing_venue": "BigData Congress [Services Society]",
+    "citing_authors": [
+     {
+      "id": "2361203100",
+      "name": "Mingyu Yang"
+     },
+     {
+      "id": "2244582351",
+      "name": "Jae-Young Choi"
+     },
+     {
+      "id": "2315310512",
+      "name": "Kihyo Moon"
+     },
+     {
+      "id": "2315301769",
+      "name": "Min-Sung Jang"
+     },
+     {
+      "id": "2361260234",
+      "name": "Eunjoo Jeon"
+     }
+    ],
+    "citing_doi": "10.1109/bigdata66926.2025.11400767",
+    "contexts": [
+     "Building on this line of entropy-based adaptation, SVIP [15] derives a theoretical lower bound on acceptance probability by linking draft entropy with KL–TVD inequalities, yielding a practical entropy-thresholding rule for draft length control."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "22f41aed18fac4db42da63c26cc98e8792ac63bd",
+    "citing_title": "EDSD: Entropy-Driven Design for Faster Speculative Decoding",
+    "citing_year": 2026,
+    "citing_venue": "Annual Meeting of the Association for Computational Linguistics",
+    "citing_authors": [
+     {
+      "id": "2354382127",
+      "name": "Longkai Cheng"
+     },
+     {
+      "id": "2415836127",
+      "name": "Ximing Wang"
+     },
+     {
+      "id": "2323235253",
+      "name": "Jian Zhu"
+     },
+     {
+      "id": "2314110211",
+      "name": "Kai-Lai Shao"
+     },
+     {
+      "id": "2314192630",
+      "name": "Chao Chen"
+     },
+     {
+      "id": "2371426133",
+      "name": "Haixiang Hu"
+     }
+    ],
+    "citing_doi": "10.18653/v1/2026.acl-long.2145",
+    "contexts": [
+     "Existing SD methods have begun to exploit entropy at the verification stage: for example, SVIP (Zhang et al., 2025b) discards draft tokens whose entropy exceeds a threshold to avoid redundant verification, and FLY (Li et al., 2025a) leverages entropy-based gating to relax strict token matching."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "1c052dc64b887eb0bc785e5f6518239a0dac95cd",
+    "citing_title": "Verification: Exploiting Information Gain for Speculative Decoding",
+    "citing_year": null,
+    "citing_venue": "",
+    "citing_authors": [
+     {
+      "id": "2220591222",
+      "name": "Sungkyun Kim"
+     },
+     {
+      "id": "2186400721",
+      "name": "Jaemin Kim"
+     },
+     {
+      "id": "2382919622",
+      "name": "Dogyung Yoon"
+     },
+     {
+      "id": "2108522497",
+      "name": "Junyeol Lee"
+     },
+     {
+      "id": "2296490384",
+      "name": "Jiwon Seo"
+     },
+     {
+      "id": "2058365883",
+      "name": "Jacob Austin"
+     },
+     {
+      "id": "2624088",
+      "name": "A. Odena"
+     },
+     {
+      "id": "2312143447",
+      "name": "Maxwell Nye"
+     },
+     {
+      "id": "40377863",
+      "name": "Maarten Bosma"
+     },
+     {
+      "id": "47407464",
+      "name": "H. Michalewski"
+     },
+     {
+      "id": "35363891",
+      "name": "David Dohan"
+     },
+     {
+      "id": "122064392",
+      "name": "Ellen Jiang"
+     },
+     {
+      "id": "2261410956",
+      "name": "Carrie J. Cai"
+     },
+     {
+      "id": "1740154",
+      "name": "M. Terry"
+     },
+     {
+      "id": "6062736",
+      "name": "K. Cobbe"
+     },
+     {
+      "id": "13622184",
+      "name": "Vineet Kosaraju"
+     },
+     {
+      "id": "2275251620",
+      "name": "Mo Bavarian"
+     },
+     {
+      "id": "2292054802",
+      "name": "Mark Chen"
+     },
+     {
+      "id": "2307453621",
+      "name": "Heewoo Jun"
+     },
+     {
+      "id": "40527594",
+      "name": "L. Kaiser"
+     },
+     {
+      "id": "2421761309",
+      "name": "Matthias Plappert"
+     },
+     {
+      "id": "2065005836",
+      "name": "Jerry Tworek"
+     },
+     {
+      "id": "2286540856",
+      "name": "Jacob Hilton"
+     },
+     {
+      "id": "7406311",
+      "name": "Reiichiro Nakano"
+     },
+     {
+      "id": "2242286342",
+      "name": "C. Hesse"
+     },
+     {
+      "id": "88227604",
+      "name": "Konstantin Donhauser"
+     },
+     {
+      "id": "2268317429",
+      "name": "Charles Arnal"
+     },
+     {
+      "id": "2249759469",
+      "name": "Mohammad Pezeshki"
+     },
+     {
+      "id": "2253474399",
+      "name": "Vivien Cabannes"
+     },
+     {
+      "id": "1401804750",
+      "name": "D. Lopez-Paz"
+     },
+     {
+      "id": "2278430853",
+      "name": "Mostafa Elhoushi"
+     },
+     {
+      "id": "1519979046",
+      "name": "Akshat Shrivastava"
+     },
+     {
+      "id": "2145259939",
+      "name": "Diana Liskovich"
+     },
+     {
+      "id": "2276204019",
+      "name": "Basil Hosmer"
+     },
+     {
+      "id": "46240090",
+      "name": "Bram Wasti"
+     },
+     {
+      "id": "1891108",
+      "name": "Liangzhen Lai"
+     },
+     {
+      "id": "2253468963",
+      "name": "Anas Mahmoud"
+     },
+     {
+      "id": "2064056189",
+      "name": "Bilge Acun"
+     },
+     {
+      "id": "2216074086",
+      "name": "Saurabh Agarwal"
+     },
+     {
+      "id": "2356742559",
+      "name": "Ahmed Roman"
+     },
+     {
+      "id": "2057450366",
+      "name": "A. Aly"
+     },
+     {
+      "id": "2282555057",
+      "name": "Beidi Chen"
+     },
+     {
+      "id": "2253786890",
+      "name": "Carole-Jean Wu"
+     },
+     {
+      "id": "2451083027",
+      "name": "Layerskip"
+     },
+     {
+      "id": "2233294011",
+      "name": "Aaron Grattafiori"
+     },
+     {
+      "id": "2479521",
+      "name": "Abhimanyu Dubey"
+     },
+     {
+      "id": "2369482",
+      "name": "Abhinav Jauhri"
+     },
+     {
+      "id": "2299944289",
+      "name": "Abhinav Pandey"
+     },
+     {
+      "id": "89942851",
+      "name": "Abhishek Kadian"
+     },
+     {
+      "id": "2313916217",
+      "name": "Ahmad Al-Dahle"
+     },
+     {
+      "id": "2313924937",
+      "name": "Aiesha Letman"
+     },
+     {
+      "id": "2313975817",
+      "name": "Akhil Mathur"
+     },
+     {
+      "id": "14279694",
+      "name": "Alan Schelten"
+     },
+     {
+      "id": "2238885972",
+      "name": "Xiaoxuan Liu"
+     },
+     {
+      "id": "2451083174",
+      "name": "Cade Daniel"
+     },
+     {
+      "id": "2451261490",
+      "name": "Lang-Xiang Hu"
+     },
+     {
+      "id": "2239096468",
+      "name": "Woosuk Kwon"
+     },
+     {
+      "id": "2141335450",
+      "name": "Zhuo-Han Li"
+     },
+     {
+      "id": "145272357",
+      "name": "Xiangxi Mo"
+     },
+     {
+      "id": "144385783",
+      "name": "Alvin Cheung"
+     },
+     {
+      "id": "2254315373",
+      "name": "J. Mamou"
+     },
+     {
+      "id": "2018909",
+      "name": "Oren Pereg"
+     },
+     {
+      "id": "51151949",
+      "name": "Daniel Korat"
+     },
+     {
+      "id": "2077591838",
+      "name": "Moshe Berchansky"
+     },
+     {
+      "id": "2151790441",
+      "name": "Nadav Timor"
+     },
+     {
+      "id": "2134755",
+      "name": "Moshe Wasserblat"
+     },
+     {
+      "id": "2300177208",
+      "name": "Roy Schwartz"
+     }
+    ],
+    "citing_doi": null,
+    "contexts": [
+     "However, this bound is known to be loose (Canonne, 2022; Zhang et al., 2025b), and in practice the target distribution is unavailable during drafting.",
+     "Prior approaches attempt to predict acceptance using the draft model’s internal signals (Agrawal et al., 2024; Zhang et al., 2025b) or past acceptance history (Liu et al., 2024b), but our evaluation shows that these methods become ineffective as batch size increases.",
+     "For SVIP and SmartSpec, draft lengths can vary widely across queries in the same batch, causing a small number of long drafts to incur large drafting overhead.",
+     "We evaluate SV against target-only decoding, standard SD, and five SD variants (including SVIP and Eagle-3).",
+     "To address this limitation, SVIP (Zhang et al., 2025b), AdaEDL (Agrawal et al., 2024), and DISCO (Mamou et al., 2024) propose predicting acceptance based on the entropy of the draft model’s token distribution.",
+     "We compare SV with other state-of-the-art (SOTA) SD variants, including SVIP, SmartSpec, Staged SD, and Eagle-3.",
+     "We also tested entropy-based predictions (e.g. SVIP), which showed limited accuracy (see Section 7.3)."
+    ],
+    "intents": [],
+    "is_influential": true
+   }
+  ]
+ },
+ {
+  "paper_id": "3fb5ac41e3d8195dff2afc31cf88f02676da848e",
+  "doi": "10.18653/v1/2025.acl-long.1165",
+  "title": "Enhancing Machine Translation with Self-Supervised Preference Data",
+  "year": 2025,
+  "s2_cited_by": 10,
+  "fetched": 10,
+  "citations": [
+   {
+    "citing_paper_id": "1f332531614fbb8955ee744e7aaf0eadc6c87282",
+    "citing_title": "STAR : Sentence Translation Alignment Rate for Document-to-Document Machine Translation",
+    "citing_year": 2026,
+    "citing_venue": "Conference on Empirical Methods in Natural Language Processing",
+    "citing_authors": [
+     {
+      "id": "2447289970",
+      "name": "Yi-Chen Dong"
+     },
+     {
+      "id": "2332439420",
+      "name": "Hao Wang"
+     },
+     {
+      "id": "2142998581",
+      "name": "Jun-Hui Li"
+     },
+     {
+      "id": "2334573168",
+      "name": "Lin-Long Xu"
+     },
+     {
+      "id": "2302342302",
+      "name": "Long-Yue Wang"
+     },
+     {
+      "id": "2311312658",
+      "name": "Wei-Hua Luo"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2608.27161",
+    "contexts": [
+     "Various approaches are proposed to construct and leverage these datasets (Agrawal et al., 2024; Yang et al., 2024b; Sun et al., 2025a; Cui et al., 2025; Tang et al., 2025; Wang et al., 2026a)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "6988a3f4c6dfa362917461b14267196d27f5379e",
+    "citing_title": "Cross-Preference Learning for Sentence-Level and Context-Aware Machine Translation",
+    "citing_year": 2026,
+    "citing_venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "citing_authors": [
+     {
+      "id": "2154293431",
+      "name": "Ying Li"
+     },
+     {
+      "id": "2142463242",
+      "name": "Xinglin Lyu"
+     },
+     {
+      "id": "2302280688",
+      "name": "Jun-Hui Li"
+     },
+     {
+      "id": "2186400195",
+      "name": "Jin-Long Yang"
+     },
+     {
+      "id": "1768147214",
+      "name": "Hengchao Shang"
+     },
+     {
+      "id": "2279744107",
+      "name": "Min Zhang"
+     },
+     {
+      "id": "1978838820",
+      "name": "Shi-Min Tao"
+     },
+     {
+      "id": "8884457",
+      "name": "Dai-Meng Wei"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2603.25183",
+    "contexts": [
+     "Third, the ability of CPL to handle extremely long documents or complex discourse phenomena has not been fully explored."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "b36c57925d9e6787ebd0ef061df6167940f206ad",
+    "citing_title": "From jargon to clarity: bridging understanding through graded simplification of legal data",
+    "citing_year": 2026,
+    "citing_venue": "Artificial Intelligence and Law",
+    "citing_authors": [
+     {
+      "id": "2090366206",
+      "name": "Hiranmai Sri Adibhatla"
+     },
+     {
+      "id": "2269460832",
+      "name": "Ananya Mukherjee"
+     },
+     {
+      "id": "2384445962",
+      "name": "Manish Shrivastava"
+     }
+    ],
+    "citing_doi": "10.1007/s10506-026-09503-y",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "77bc5ef057e6aaf80a5b018c7ebdd37b2f8f98f9",
+    "citing_title": "From feedback engagement to literacy development: how translation students learn from multi-sourced feedback in LMS for professional growth",
+    "citing_year": 2026,
+    "citing_venue": "Frontiers in Education",
+    "citing_authors": [
+     {
+      "id": "2422290000",
+      "name": "Ruo-Lan Li"
+     },
+     {
+      "id": "2256913962",
+      "name": "Zi-Ye Qing"
+     }
+    ],
+    "citing_doi": "10.3389/feduc.2025.1715381",
+    "contexts": [],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "a14d9ad658b02202001ae17a62020802b2db73e3",
+    "citing_title": "Towards Human-Free Alignment for Low-Resource Machine Translation: Self-Supervised Preferences Meet Self-Reward Reinforcement Learning",
+    "citing_year": 2025,
+    "citing_venue": "Proceedings of the 2025 5th International Conference on Computational Modeling, Simulation and Data Analysis",
+    "citing_authors": [
+     {
+      "id": "2268195454",
+      "name": "Xiangyi Tong"
+     },
+     {
+      "id": "2302812553",
+      "name": "Ming-Hao Liu"
+     }
+    ],
+    "citing_doi": "10.1145/3796731.3796790",
+    "contexts": [
+     "First, self-supervised preference frameworks such as SSPO are currently designed for moderate-sized models and relatively well-resourced language pairs; it remains unclear how well they transfer to low-resource languages where initial MT quality and error patterns are substantially worse [20].",
+     "Closer to our setting, Sun et al. automatically construct preference data from model generations without human annotation and repeatedly apply DPO, showing that self-supervised preference mining can match or surpass GPT-4o on FLORES and multi-domain MT benchmarks [20].",
+     "…we construct self-supervised preference data from monolingual sentences by generating suboptimal translations, performing model-based error correction, and forming preference pairs ( 𝑥,𝑦 + − ) ; we then apply DPO to obtain a preferred MT model aligned with its self-corrected translations [20].",
+     "Sun et al. propose Self-Supervised Preference Optimization (SSPO), which builds high-quality translation preference pairs from monolingual data and iteratively trains with DPO, eliminating the dependency on stronger teacher models [20]."
+    ],
+    "intents": [],
+    "is_influential": true
+   },
+   {
+    "citing_paper_id": "777065827865558891bcb10c9183e59894f33da3",
+    "citing_title": "Engineering-Centered Quality Assurance in Software Localization: Aligning GUI and MT Evaluation with the McCall Software Quality Model",
+    "citing_year": 2025,
+    "citing_venue": "Emerging Technologies and Engineering Journal",
+    "citing_authors": [
+     {
+      "id": "2393976590",
+      "name": "Sina Alizadeh Tabrizi"
+     }
+    ],
+    "citing_doi": "10.53898/etej2025225",
+    "contexts": [
+     "…and granularity in MQM is crucial for ensuring consistent quality scaling across a wide array of industries beyond finance, including healthcare, legal technology, e-learning, and gaming, where specialized terminology and unique user experiences necessitate bespoke quality criteria [23, 24]."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "45bbd64bcffe9fceb8efe0c82a652d71aea2040c",
+    "citing_title": "$M^2PO$: Multi-Perspective Multi-Pair Preference Optimization for Machine Translation",
+    "citing_year": 2025,
+    "citing_venue": "",
+    "citing_authors": [
+     {
+      "id": "2332439420",
+      "name": "Hao Wang"
+     },
+     {
+      "id": "2334573168",
+      "name": "Lin-Long Xu"
+     },
+     {
+      "id": "2333962400",
+      "name": "Heng Liu"
+     },
+     {
+      "id": "2333882024",
+      "name": "Yang-Yang Liu"
+     },
+     {
+      "id": "2333958548",
+      "name": "Xiao-Hu Zhao"
+     },
+     {
+      "id": "2331615409",
+      "name": "Bo Zeng"
+     },
+     {
+      "id": "2348511773",
+      "name": "Liang-Ying Shao"
+     },
+     {
+      "id": "2447289970",
+      "name": "Yi-Chen Dong"
+     },
+     {
+      "id": "2478682235",
+      "name": "Xin-Wei Wu"
+     },
+     {
+      "id": "2374176392",
+      "name": "Jiang Zhou"
+     },
+     {
+      "id": "2362556529",
+      "name": "Tian-Yu Dong"
+     },
+     {
+      "id": "2300059250",
+      "name": "Xiang-Xiang Zeng"
+     },
+     {
+      "id": "2302342302",
+      "name": "Long-Yue Wang"
+     },
+     {
+      "id": "2305289815",
+      "name": "Wei-Hua Luo"
+     }
+    ],
+    "citing_doi": null,
+    "contexts": [
+     "Crucially, even under a faithful ranking, this specific distribution renders them invisible to standard alignment strategies relying on single best-versus-worst pairs, which typically discard such non-extreme samples (He et al., 2024; Zeng et al., 2024; Sun et al., 2025)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "b9f02452e36d2b5923d8c899aa62eeee2904f9e5",
+    "citing_title": "CUNI-MH and CUNI-EdUKate at the WMT26 General MT Shared Task",
+    "citing_year": 2026,
+    "citing_venue": "Conference on Machine Translation",
+    "citing_authors": [
+     {
+      "id": "2331625014",
+      "name": "Miroslav Hrabal"
+     },
+     {
+      "id": "1838076488",
+      "name": "Josef Jon"
+     },
+     {
+      "id": "2301579359",
+      "name": "Ondřej Bojar"
+     }
+    ],
+    "citing_doi": "10.18653/2026.wmt-main.67",
+    "contexts": [
+     "Unlike our submission from previous year (Hra-bal et al., 2025), we chose not to pre-generate the preference pairs but train in several iterations and generating the pairs using the latest such version of the model, similarly to Sun et al. (2025)."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "203d9ba754b122e2abc8e8767333cdce1974e7eb",
+    "citing_title": "Terminology-Aware Retrieval-Augmented Knowledge Distillation for Biomedical Neural Machine Translation",
+    "citing_year": 2026,
+    "citing_venue": "European Association for Machine Translation Conferences/Workshops",
+    "citing_authors": [
+     {
+      "id": "2315295203",
+      "name": "Maria Zafar"
+     },
+     {
+      "id": "1404347694",
+      "name": "Souhail Bakkali"
+     },
+     {
+      "id": "1748844",
+      "name": "Rejwanul Haque"
+     }
+    ],
+    "citing_doi": null,
+    "contexts": [
+     "Sun et al. (2025) proposed Self-Supervised Preference Optimisation (SSPO) through which LLMs iteratively generate high-quality translation preference data for Direct Preference Optimization (DPO) (Rafailov et al., 2024) training."
+    ],
+    "intents": [],
+    "is_influential": false
+   },
+   {
+    "citing_paper_id": "2026cb042617aa022ee81cab16aff483437d7855",
+    "citing_title": "NHK Submission to WAT 2025: Leveraging Preference Optimization for Article-level Japanese–English News Translation",
+    "citing_year": 2025,
+    "citing_venue": "Workshop on Asian Translation",
+    "citing_authors": [
+     {
+      "id": "40315879",
+      "name": "Hideya Mino"
+     },
+     {
+      "id": "2179244332",
+      "name": "Rei Endo"
+     },
+     {
+      "id": "2888186",
+      "name": "Yoshihiko Kawai"
+     }
+    ],
+    "citing_doi": "10.18653/v1/2025.wat-1.9",
+    "contexts": [
+     "Because of its efficiency and stability, this approach has been widely adopted in various NLP domains (Grattafiori et al., 2024; Wu et al., 2024; Sun et al., 2025)."
+    ],
+    "intents": [],
+    "is_influential": false
+   }
+  ]
+ },
+ {
+  "paper_id": "298b87839ea68e15be3c3674139006f431f58c85",
+  "doi": "10.18653/v1/2022.findings-acl.235",
+  "title": "Synchronous Refinement for Neural Machine Translation",
+  "year": 2022,
+  "s2_cited_by": 1,
+  "fetched": 1,
+  "citations": [
+   {
+    "citing_paper_id": "bf4810017b54e50354cccffd8966121c7166cb17",
+    "citing_title": "Iterative Translation Refinement with Large Language Models",
+    "citing_year": 2023,
+    "citing_venue": "European Association for Machine Translation Conferences/Workshops",
+    "citing_authors": [
+     {
+      "id": "143616669",
+      "name": "Pinzhen Chen"
+     },
+     {
+      "id": "2268575667",
+      "name": "Zhicheng Guo"
+     },
+     {
+      "id": "2259100",
+      "name": "B. Haddow"
+     },
+     {
+      "id": "1702066",
+      "name": "K. Heafield"
+     }
+    ],
+    "citing_doi": "10.48550/arxiv.2306.03856",
+    "contexts": [
+     ", 2016), merging APE into the NMT framework (Pal et al., 2020; Chen et al., 2022), and debiasing translationese in the latent embedding space (Dutta Chowdhury et al.",
+     "Other translation refinement research includes combining statistical and neural systems (Novak et al., 2016; Niehues et al., 2016), merging APE into the NMT framework (Pal et al., 2020; Chen et al., 2022), and debiasing translationese in the latent embedding space (Dutta Chowdhury et al., 2022)."
+    ],
+    "intents": [
+     "methodology"
+    ],
+    "is_influential": false
+   }
+  ]
+ }
+]

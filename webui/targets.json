@@ -1,0 +1,65 @@
+{
+  "note": "调研目标注册表：project 为相对 02_著名学者引用智能体 的路径；'.' 表示主项目自身。ready 可直接调研，not_built 可由 WebUI 触发采集。",
+  "targets": [
+    {
+      "id": "kaiyu",
+      "name_cn": "俞凯",
+      "name_en": "Kai Yu",
+      "aliases": ["俞凯", "kai yu", "k. yu", "yukai"],
+      "affiliation": "上海交通大学 计算机学院 / X-LANCE",
+      "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+      "orcid": "",
+      "s2_author_id": "2281719276",
+      "acl_person": "",
+      "coauthor_hint": [],
+      "project": ".",
+      "status": "ready",
+      "note": "269 条官方清单；8 篇代表作；64 篇正文核查"
+    },
+    {
+      "id": "ruiwang",
+      "name_cn": "王瑞",
+      "name_en": "Rui Wang",
+      "aliases": ["王瑞", "rui wang", "ruiwang"],
+      "affiliation": "上海交通大学 计算机学院（NLP/机器翻译）",
+      "homepage": "https://wangruinlp.github.io/",
+      "orcid": "",
+      "s2_author_id": "2151039787",
+      "acl_person": "rui-wang-2503",
+      "coauthor_hint": ["Zhiwei He", "Hai Zhao", "Yang Han", "Wenhong Zhu"],
+      "project": "targets_workspace/王瑞_采集",
+      "status": "ready",
+      "note": "已采集 15 条种子（ACL 作者页 + S2 档案）"
+    },
+    {
+      "id": "ruiwang_ntu",
+      "name_cn": "王瑞（同名）",
+      "name_en": "Rui Wang (NTU/MSRA)",
+      "aliases": ["rui wang", "王瑞"],
+      "affiliation": "南洋理工大学 / 微软亚洲研究院（同名学者）",
+      "homepage": "",
+      "orcid": "",
+      "s2_author_id": "",
+      "acl_person": "",
+      "coauthor_hint": [],
+      "project": null,
+      "status": "not_built",
+      "note": "同名消歧候选：与上交王瑞不是同一人，不采集"
+    },
+    {
+      "id": "chenlu",
+      "name_cn": "陈露",
+      "name_en": "Lu Chen",
+      "aliases": ["陈露", "lu chen"],
+      "affiliation": "上海交通大学 计算机学院 / X-LANCE",
+      "homepage": "",
+      "orcid": "",
+      "s2_author_id": "2281715543",
+      "acl_person": "",
+      "coauthor_hint": ["Kai Yu", "Hongshen Xu", "Zichen Zhu", "Ruisheng Cao"],
+      "project": "targets_workspace/04_陈露_采集",
+      "status": "not_built",
+      "note": "备选导师之一；未采集，可在 WebUI 中一键启动采集"
+    }
+  ]
+}
