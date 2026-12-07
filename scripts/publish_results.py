@@ -36,6 +36,7 @@ REG = os.path.join(ROOT, "webui", "targets.json")
 FILE_PATTERNS = [
     "调研报告_*.md", "调研报告_*.docx", "调研报告_*.pdf",
     "证据表.csv", "evidence.json", "覆盖统计.md",
+    "运行输入.md",
 ]
 
 

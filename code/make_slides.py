@@ -219,6 +219,32 @@ def main():
     tx(s, 0.6, 6.9, 12, 0.35, "若不剔除：W1 会被写成「被 POMDP 奠基者反复正面引用」——这正是引文分析最常见的注水",
        size=12, color=ACCENT)
 
+    # 7.5 四个必答问题（课程汇报要求）
+    s = blank(prs)
+    header(s, "答辩四问：证据链如何闭合", "每个结论都能回到「哪一行、哪一句、哪一页」")
+    qa = [
+        ("判断依据在哪",
+         "证据编号 E033–E036 → output/证据表.csv 对应行 → output/evidence.json 原始记录；\n"
+         "代表作筛选依据见 step8 的 R1–R5 规则与 §3.2 表。"),
+        ("原文怎么支撑",
+         "每条证据含「原文短引 + 页码 + 命中方式」；短引由词元序列匹配自动截取，不是人工摘抄。\n"
+         "句子必须自身含引用标记，否则降级为「用途未知」。"),
+        ("下一步为何这样走",
+         "D5：S2 报「Steve Young 多次正面引用」→ 回查作者列表发现是自引 → 剔除；\n"
+         "D4：S2 把 Bengio 挂到语音欺骗论文 → 所有「著名学者」改为过 Crossref 核验。"),
+        ("缺材料时结论怎么调",
+         "19 篇缺全文（29.7%）→ 记为「用途未知」，不计入正向；W1 由「很多正向」降为 0 条，\n"
+         "报告写「本次核查范围内未发现」，并注明「未发现 ≠ 不存在」。"),
+    ]
+    for i, (k, v) in enumerate(qa):
+        y = 1.55 + i * 1.25
+        shp = s.shapes.add_shape(1, Inches(0.6), Inches(y), Inches(2.3), Inches(0.95))
+        shp.fill.solid(); shp.fill.fore_color.rgb = NAVY; shp.line.fill.background()
+        tf = shp.text_frame; tf.paragraphs[0].alignment = PP_ALIGN.CENTER
+        r = tf.paragraphs[0].add_run(); r.text = k
+        r.font.size = Pt(15); r.font.bold = True; r.font.color.rgb = RGBColor(255, 255, 255)
+        tx(s, 3.1, y + 0.02, 9.7, 1.0, v, size=12, color=GRAY)
+
     # 8 结果
     s = blank(prs)
     header(s, "结果与覆盖", "只报核查范围内的事实")
@@ -261,7 +287,8 @@ def main():
         ("4. 智能体的价值在「改动作」　", "8 次证据触发决策：换版本、验身份、剔自引、停扩张"),
     ], size=16)
     tx(s, 0.8, 5.9, 11.8, 1.0,
-       "下一步：扩展开源生态与产业影响维度（GitHub / 思必驰落地）、补全 19 篇缺全文、加可视化看板",
+       "下一步：扩展开源生态与产业影响维度（GitHub / 思必驰落地）、补全 19 篇缺全文、加可视化看板\n"
+       "现场演示说明：所有产物已落盘（data/cache、output/），断网也能复现；需要联网的部分会当场说明。",
        size=13, color=GRAY)
 
     path = os.path.join(OUT, "课堂汇报.pptx")

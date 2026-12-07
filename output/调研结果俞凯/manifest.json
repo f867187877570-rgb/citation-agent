@@ -7,7 +7,7 @@
   "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/"
  },
  "project": ".",
- "published_at": "2026-12-07 12:44:22",
+ "published_at": "2026-12-07 18:33:03",
  "files": [
   "调研报告_俞凯.md",
   "调研报告_俞凯.docx",
@@ -15,6 +15,7 @@
   "证据表.csv",
   "evidence.json",
   "覆盖统计.md",
+  "运行输入.md",
   "process/trace.jsonl",
   "process/full_run.log"
  ],

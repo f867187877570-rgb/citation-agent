@@ -140,6 +140,52 @@ pip install pymupdf pyyaml python-docx python-pptx
 $env:DEEPSEEK_API_KEY = "sk-..."     # 仅当前会话有效；代码与仓库里不保存任何密钥
 ```
 
+### 2.1 模型、配置与输入示例
+
+| 项 | 值 |
+|---|---|
+| 模型 | `deepseek-flash`（引用性质复核、粗粒度态度、对照组实验统一用它；温度 0 或 1，见 §7） |
+| 端点 | `https://api.deepseek.com`（`code/deepseek_client.py`，可改为任意 OpenAI 兼容端点） |
+| 配置 | `code/target.py`：姓名、英文名、别名、机构、主页、ORCID、时间区间、数据源、预算 |
+
+**输入示例**（`code/target.py` 的当前配置）：
+
+```python
+TARGET = {
+    "name_cn": "俞凯", "name_en": "Kai Yu",
+    "affiliation": "上海交通大学 计算机学院 / X-LANCE",
+    "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+    "time_range": [2002, 2026],
+    "sources": ["Semantic Scholar", "Crossref", "OpenCitations", "开放获取全文"],
+    "budget": "免费接口共享配额（S2 限速 6 秒/次）",
+}
+```
+
+```powershell
+cd 02_著名学者引用智能体\code
+python run_agent.py --rebuild      # 用已有 data/ 重跑，约 1–15 分钟
+# 产物：output/证据表.csv、output/evidence.json、output/覆盖统计.md、
+#       output/调研报告_俞凯.md、output/process/trace.jsonl
+```
+
+> 换成王瑞/陈露等目标：改 `code/target.py`（或 `webui/targets.json` 里加一条），
+> 再按 §5 的步骤执行。输入与输出的对应关系另见 `output/运行输入.md`。
+
+### 2.2 提交前清理密钥与凭据（必做）
+
+本仓库不含任何密钥；提交前可再自查一遍：
+
+```powershell
+# 1) 代码与文档里不应出现 sk- 开头的字符串
+Get-ChildItem -Recurse -Include *.py,*.md,*.json,*.html | Select-String -Pattern 'sk-[A-Za-z0-9]{16,}'
+# 2) 环境变量里也不应残留
+echo $env:DEEPSEEK_API_KEY
+# 3) 缓存与日志不入库（.gitignore 已排除 data/cache、*.log、webui/_payloads）
+git status --short
+```
+
+> 本次提交前实测：上述扫描 0 命中；`git ls-files` 中无 `.env`、无密钥文件、无 `data/cache`。
+
 ---
 
 ## 3 三种运行模式
@@ -277,3 +323,18 @@ negative=指出缺陷/失败/不如；unknown=上下文不足。不得编造上�
 | arXiv / ACL Anthology | 开放获取 PDF | 4–8 线程，失败即跳过并记录 |
 
 所有响应缓存在 `data/cache/`（约 990 个文件），**重跑不重复消耗配额**，也让每个数字可以离线复算。
+
+---
+
+## 9 与《提交材料与汇报要求》的对应
+
+按 `著名学者引用智能体设计.docx` 第四节的四类提交材料逐项对应：
+
+| 课程要求 | 对应产物 | 位置 / 说明 |
+|---|---|---|
+| 课程设计报告 PDF（正文 6–8 页；含任务与范围、系统设计、运行结果、代表作案例分析、局限、成员分工及 AI 使用说明；调研报告与证据表放附录） | `课程设计报告.pdf` | `output/`，正文 8 页 + 附录 1 页；章节 1–7 与要求一一对应，附录 A/B 放调研报告与证据表 |
+| 系统输出与证据：原始调研报告、对应输入、证据表、覆盖统计、代表性过程记录 | 调研报告 / 输入 / 证据表 / 覆盖统计 / 过程记录 | `output/调研报告_俞凯.pdf`、`output/运行输入.md`、`output/证据表.csv`、`output/覆盖统计.md`、`output/process/trace.jsonl`；人工修改见 `data/manual_fixes.json` 与证据表"人工修正"列 |
+| 代码与运行说明：模型、依赖、配置、运行命令、输入示例；提示词或脚本；清理密钥 | 本仓库 + `README_系统说明.md` | 见 §2（模型/依赖/配置）、§2.1（输入示例）、§3（运行命令）、§7（完整提示词）；§2.2 为提交前密钥自查 |
+| 课堂汇报材料：幻灯片 + 现场展示，内容与实现一致 | `课堂汇报.pptx` | `output/`，11 页；第 6 页为完整案例（含原文短句），第 7 页为证据触发的决策，第 8 页为"答辩四问" |
+
+课堂汇报的主线（与幻灯片一致）：目标老师输入 → 代表作筛选（第 4 页）→ 高影响力正向引用发现（第 6 页）→ 原文证据（短句 + 页码）→ 一次由证据触发的决策（第 7 页）→ 四个必答问题（第 8 页）。
