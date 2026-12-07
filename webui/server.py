@@ -59,6 +59,134 @@ def cand(t: dict, runnable: bool, reason: str = "") -> dict:
         "runnable": runnable, "reason": reason}
 
 
+AUTHOR_CACHE = os.path.join(HERE, "_author_cache.json")
+
+
+def _load_author_cache() -> dict:
+    try:
+        return json.load(open(AUTHOR_CACHE, encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def openalex_author(name: str) -> dict:
+    """用 OpenAlex 补机构信息（S2 的作者检索经常不返回 affiliations）。
+
+    只接受归一化姓名完全一致的第一条结果；结果写入本地缓存，避免重复请求。
+    """
+    key = re.sub(r"[\s\-_.·]", "", (name or "")).lower()
+    if not key:
+        return {}
+    cache = _load_author_cache()
+    if key in cache:
+        return cache[key]
+    info = {}
+    try:
+        url = ("https://api.openalex.org/authors?"
+               + urllib.parse.urlencode({"search": name, "per-page": 5,
+                                         "mailto": "citation-agent@example.com"}))
+        req = urllib.request.Request(url, headers={"User-Agent": "citation-agent/1.0"})
+        with urllib.request.urlopen(req, timeout=12) as r:
+            data = json.load(r).get("results") or []
+        for a in data:
+            if re.sub(r"[\s\-_.·]", "", (a.get("display_name") or "")).lower() != key:
+                continue
+            insts = a.get("last_known_institutions") or []
+            info = {
+                "affiliation": (insts[0].get("display_name") if insts else "") or "",
+                "works": a.get("works_count"),
+                "cited": a.get("cited_by_count"),
+                "openalex": a.get("id"),
+            }
+            break
+    except Exception:
+        info = {}
+    cache[key] = info
+    try:
+        json.dump(cache, open(AUTHOR_CACHE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    except Exception:
+        pass
+    return info
+
+
+def s2_candidates(q: str) -> tuple[list[dict], str]:
+    """按姓名联网检索作者；返回 (候选列表, 状态说明)。
+
+    每个候选带上：单位、主页、论文数/引用数/h-index、被引最高的 3 篇代表作。
+    同名人数由返回结果里同名（归一化后相同）的候选数决定。
+    """
+    code_dir = os.path.join(BASE, "code")
+    if code_dir not in sys.path:
+        sys.path.insert(0, code_dir)
+    try:
+        import s2_client as s2
+    except Exception as e:
+        return [], f"无法加载 Semantic Scholar 客户端：{e}"
+
+    try:
+        raw = s2.author_search(q, limit=8)
+    except Exception as e:
+        msg = str(e)
+        if "429" in msg or "Too Many" in msg:
+            return [], "Semantic Scholar 暂时限流（429），请稍后重试或改用英文名"
+        return [], f"联网检索失败：{type(e).__name__}"
+
+    # 去重（同一 authorId 只保留一次），并按被引数排序
+    seen, rows = set(), []
+    for a in raw:
+        aid = a.get("authorId")
+        if not aid or aid in seen:
+            continue
+        seen.add(aid)
+        rows.append(a)
+    rows.sort(key=lambda a: a.get("citationCount") or 0, reverse=True)
+
+    # 同名判定：归一化姓名完全一致（去空格/连字符/大小写）
+    def key(n):
+        return re.sub(r"[\s\-_.·]", "", (n or "")).lower()
+
+    qk = key(q)
+    exact = [a for a in rows if key(a.get("name")) == qk]
+    pool = exact if exact else rows[:3]
+
+    out = []
+    for a in pool[:8]:
+        papers = a.get("papers") or []
+        papers = [p for p in papers if p.get("title")]
+        papers.sort(key=lambda p: p.get("citationCount") or 0, reverse=True)
+        top = [{"title": p.get("title"), "year": p.get("year"), "venue": p.get("venue"),
+                "cites": p.get("citationCount")} for p in papers[:3]]
+        if not top:                      # 搜索接口没返回 papers 时补一次
+            try:
+                top = s2.author_top_papers(a["authorId"], k=3)
+            except Exception:
+                top = []
+        aff = "；".join([x for x in (a.get("affiliations") or []) if x]) or ""
+        extra = ""
+        if not aff:                       # S2 没给机构 → 用 OpenAlex 补
+            oa = openalex_author(a.get("name") or "")
+            if oa.get("affiliation"):
+                aff = oa["affiliation"]
+                extra = f"（OpenAlex：{oa.get('works')} 篇 / {oa.get('cited')} 次引用）"
+        if not aff:
+            aff = "（机构未登记）"
+        out.append({
+            "id": f"s2:{a['authorId']}", "name_cn": "", "name_en": a.get("name"),
+            "affiliation": aff, "homepage": a.get("homepage") or "",
+            "s2_author_id": str(a["authorId"]), "acl_person": "",
+            "status": "not_built", "project": None, "runnable": False,
+            "note": (f"{a.get('paperCount') or '?'} 篇 / {a.get('citationCount') or '?'} 次引用 / "
+                     f"h-index {a.get('hIndex') if a.get('hIndex') is not None else '?'}"
+                     + (f" ｜ 同名 {len(exact)} 位" if len(exact) > 1 else "") + extra),
+            "papers": top,
+            "reason": "S2 候选：点击「启动采集」拉取种子后即可调研",
+        })
+    if not out:
+        return [], f"Semantic Scholar 未检索到「{q}」的作者档案"
+    tag = f"找到 {len(exact)} 位同名学者" if exact else "未找到完全同名的档案，以下为最接近的 3 条"
+    return out, tag
+
+
 def resolve(q: str) -> dict:
     nq = norm(q)
     if not nq:
@@ -79,38 +207,20 @@ def resolve(q: str) -> dict:
         return {"kind": "choose", "reason": f"「{q}」匹配到 {len(hits)} 个候选，请选择具体目标",
                 "candidates": [cand(t, t["status"] == "ready",
                                     "" if t["status"] == "ready" else "同名/未建库") for t in hits]}
-    # 没有本地命中：尝试 Semantic Scholar 作者检索，把候选给用户点选
-    remote = s2_candidates(q)
+    # 没有本地命中：联网按姓名检索作者（含单位、主页、代表作）
+    remote, note = s2_candidates(q)
+    if len(remote) == 1:
+        return {"kind": "resolved", "target": remote[0],
+                "hint": f"{note}，可直接「启动采集」"}
     if remote:
         return {"kind": "choose",
-                "reason": f"本地未收录「{q}」，以下是 Semantic Scholar 上的候选（尚未建库，需先采集种子）",
+                "reason": f"「{q}」：{note}。请按单位与代表作选择具体学者",
                 "candidates": remote}
+    if note:
+        return {"kind": "choose", "reason": note,
+                "candidates": [cand(t, t["status"] == "ready") for t in TARGETS]}
     return {"kind": "choose", "reason": f"未找到「{q}」。可先选一个已建库目标，或换用英文名/机构名",
             "candidates": [cand(t, t["status"] == "ready") for t in TARGETS]}
-
-
-def s2_candidates(q: str) -> list[dict]:
-    try:
-        import urllib.parse
-        import urllib.request
-        url = ("https://api.semanticscholar.org/graph/v1/author/search?"
-               + urllib.parse.urlencode({"query": q, "limit": 8,
-                                         "fields": "name,affiliations,paperCount,citationCount,hIndex"}))
-        req = urllib.request.Request(url, headers={"User-Agent": "citation-agent-webui/1.0"})
-        with urllib.request.urlopen(req, timeout=12) as r:
-            data = json.load(r).get("data") or []
-    except Exception:
-        return []
-    out = []
-    for a in data[:8]:
-        out.append({
-            "id": f"s2:{a.get('authorId')}", "name_cn": "", "name_en": a.get("name"),
-            "affiliation": "；".join(a.get("affiliations") or []) or "（未知机构）",
-            "homepage": "", "status": "not_built", "note":
-                f"{a.get('paperCount')} 篇 / {a.get('citationCount')} 次引用 / h-index {a.get('hIndex')}",
-            "project": None, "runnable": False,
-            "reason": "S2 候选：需先运行 step0/step1 采集种子后才能调研"})
-    return out
 
 
 # ---------------- 运行 ----------------

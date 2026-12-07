@@ -1608,7 +1608,7 @@
   "arxiv_id": null,
   "fetch_url": "https://www.mdpi.com/2079-9292/14/19/3910/pdf?version=1759246965",
   "status": "download_failed",
-  "error": "RemoteDisconnected: Remote end closed connection without response",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "match": "none",
   "page": null,
   "section": "",
@@ -2126,7 +2126,7 @@
   "arxiv_id": null,
   "fetch_url": "https://www.mdpi.com/1424-8220/20/23/6784/pdf",
   "status": "download_failed",
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": "URLError: <urlopen error _ssl.c:1011: The handshake operation timed out>",
   "match": "none",
   "page": null,
   "section": "",
@@ -2909,6 +2909,58 @@
   "work": "W6",
   "work_title": "Kernel Nearest-Neighbor Algorithm",
   "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "f6061cea6f39e32a4913375713e151d66c8f8ea1",
+  "citing_doi": "10.3390/a19010037",
+  "citing_title": "A Survey of Six Classical Classifiers, Including Algorithms, Methodological Characteristics, Foundational Variants, and Recent Advances",
+  "citing_year": 2026,
+  "citing_authors": [
+   {
+    "id": "2397375219",
+    "name": "A. Alshammari"
+   },
+   {
+    "id": "2352525756",
+    "name": "G. Bencsik"
+   },
+   {
+    "id": "2402765703",
+    "name": "A. Ali"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": "",
+  "role": "unknown",
+  "role_method": "no_fulltext",
+  "famous_name": null,
+  "famous_h": null,
+  "famous_verified": false,
+  "self_citation": false,
+  "famous_title": "",
+  "manual_fix": false,
+  "strength": "无",
+  "counts_as_positive": false,
+  "evidence_id": "E045"
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
   "citing_paper_id": "29c28f0d2f93ce124049654bd5d6ec6e842fc9b7",
   "citing_doi": "10.3390/s26030998",
   "citing_title": "Multi-Target Tracking with Collaborative Roadside Units Under Foggy Conditions",
@@ -2973,117 +3025,7 @@
   "manual_fix": false,
   "strength": "无",
   "counts_as_positive": false,
-  "evidence_id": "E045"
- },
- {
-  "work": "W6",
-  "work_title": "Kernel Nearest-Neighbor Algorithm",
-  "work_doi": "10.1023/a:1015244902967",
-  "citing_paper_id": "f6061cea6f39e32a4913375713e151d66c8f8ea1",
-  "citing_doi": "10.3390/a19010037",
-  "citing_title": "A Survey of Six Classical Classifiers, Including Algorithms, Methodological Characteristics, Foundational Variants, and Recent Advances",
-  "citing_year": 2026,
-  "citing_authors": [
-   {
-    "id": "2397375219",
-    "name": "A. Alshammari"
-   },
-   {
-    "id": "2352525756",
-    "name": "G. Bencsik"
-   },
-   {
-    "id": "2402765703",
-    "name": "A. Ali"
-   }
-  ],
-  "contexts": [],
-  "intents": [],
-  "is_influential": false,
-  "oa_pdf": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
-  "arxiv_id": null,
-  "fetch_url": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
-  "status": "download_failed",
-  "error": "HTTPError: HTTP Error 403: Forbidden",
-  "match": "none",
-  "page": null,
-  "section": "",
-  "quote": "",
-  "window": "",
-  "text_file": null,
-  "sentence": "",
-  "has_marker": false,
-  "bib_check": "no_text",
-  "bib_detail": "",
-  "role": "unknown",
-  "role_method": "no_fulltext",
-  "famous_name": null,
-  "famous_h": null,
-  "famous_verified": false,
-  "self_citation": false,
-  "famous_title": "",
-  "manual_fix": false,
-  "strength": "无",
-  "counts_as_positive": false,
   "evidence_id": "E046"
- },
- {
-  "work": "W6",
-  "work_title": "Kernel Nearest-Neighbor Algorithm",
-  "work_doi": "10.1023/a:1015244902967",
-  "citing_paper_id": "7077abd270d84944570be80e5bc319d11745a5b9",
-  "citing_doi": "10.3390/bioengineering12030310",
-  "citing_title": "CBR-Net: A Multisensory Emotional Electroencephalography (EEG)-Based Personal Identification Model with Olfactory-Enhanced Video Stimulation",
-  "citing_year": 2025,
-  "citing_authors": [
-   {
-    "id": "2048019664",
-    "name": "Rui Ouyang"
-   },
-   {
-    "id": "2280506023",
-    "name": "Minchao Wu"
-   },
-   {
-    "id": "2320736607",
-    "name": "Zhao Lv"
-   },
-   {
-    "id": "2154713229",
-    "name": "Xiao-Pei Wu"
-   }
-  ],
-  "contexts": [
-   "For classification, commonly used machine learning methods include k-nearest neighbors (KNN) [16], linear discriminant analysis (LDA) [17], and support vector machines (SVM), etc."
-  ],
-  "intents": [],
-  "is_influential": false,
-  "oa_pdf": "https://doi.org/10.3390/bioengineering12030310",
-  "arxiv_id": null,
-  "fetch_url": "https://doi.org/10.3390/bioengineering12030310",
-  "status": "download_failed",
-  "error": "HTTPError: HTTP Error 403: Forbidden",
-  "match": "none",
-  "page": null,
-  "section": "",
-  "quote": "",
-  "window": "",
-  "text_file": null,
-  "sentence": "",
-  "has_marker": false,
-  "bib_check": "no_text",
-  "bib_detail": "",
-  "role": "unknown",
-  "role_method": "no_fulltext",
-  "famous_name": null,
-  "famous_h": null,
-  "famous_verified": false,
-  "self_citation": false,
-  "famous_title": "",
-  "manual_fix": false,
-  "strength": "无",
-  "counts_as_positive": false,
-  "evidence_id": "E047"
  },
  {
   "work": "W6",
@@ -3127,6 +3069,64 @@
   "fetch_url": "https://doi.org/10.1016/j.autcon.2025.106509",
   "status": "download_failed",
   "error": "not_pdf(2750B)",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": "",
+  "role": "unknown",
+  "role_method": "no_fulltext",
+  "famous_name": null,
+  "famous_h": null,
+  "famous_verified": false,
+  "self_citation": false,
+  "famous_title": "",
+  "manual_fix": false,
+  "strength": "无",
+  "counts_as_positive": false,
+  "evidence_id": "E047"
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "7077abd270d84944570be80e5bc319d11745a5b9",
+  "citing_doi": "10.3390/bioengineering12030310",
+  "citing_title": "CBR-Net: A Multisensory Emotional Electroencephalography (EEG)-Based Personal Identification Model with Olfactory-Enhanced Video Stimulation",
+  "citing_year": 2025,
+  "citing_authors": [
+   {
+    "id": "2048019664",
+    "name": "Rui Ouyang"
+   },
+   {
+    "id": "2280506023",
+    "name": "Minchao Wu"
+   },
+   {
+    "id": "2320736607",
+    "name": "Zhao Lv"
+   },
+   {
+    "id": "2154713229",
+    "name": "Xiao-Pei Wu"
+   }
+  ],
+  "contexts": [
+   "For classification, commonly used machine learning methods include k-nearest neighbors (KNN) [16], linear discriminant analysis (LDA) [17], and support vector machines (SVM), etc."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://doi.org/10.3390/bioengineering12030310",
+  "arxiv_id": null,
+  "fetch_url": "https://doi.org/10.3390/bioengineering12030310",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
   "match": "none",
   "page": null,
   "section": "",
@@ -3194,7 +3194,7 @@
   "arxiv_id": null,
   "fetch_url": "https://hal.science/hal-03626466",
   "status": "download_failed",
-  "error": "not_pdf(12550B)",
+  "error": "not_pdf(12549B)",
   "match": "none",
   "page": null,
   "section": "",
@@ -4127,7 +4127,7 @@
   "arxiv_id": null,
   "fetch_url": "https://zenodo.org/record/1159656",
   "status": "download_failed",
-  "error": "not_pdf(64100B)",
+  "error": "not_pdf(64448B)",
   "match": "none",
   "page": null,
   "section": "",

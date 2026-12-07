@@ -138,6 +138,40 @@ def author(aid: str, fields: str = "name,affiliations,paperCount,citationCount,h
     return get_json(url)
 
 
+AUTHOR_SEARCH_FIELDS = (
+    "name,affiliations,homepage,paperCount,citationCount,hIndex,"
+    "papers.title,papers.year,papers.venue,papers.citationCount"
+)
+
+
+def author_search(query: str, limit: int = 8, fields: str = AUTHOR_SEARCH_FIELDS):
+    """按姓名检索作者，返回候选列表（含单位、主页、代表作）。
+
+    先用带 papers 的字段；若服务端不支持嵌套字段（400），退回基础字段，
+    由调用方再按需补代表作。结果走统一的磁盘缓存。
+    """
+    def _q(f):
+        url = f"{S2}/author/search?" + urllib.parse.urlencode(
+            {"query": query, "limit": limit, "fields": f}
+        )
+        return (get_json(url) or {}).get("data") or []
+
+    try:
+        return _q(fields)
+    except Exception:
+        if fields == AUTHOR_SEARCH_FIELDS:
+            return _q("name,affiliations,homepage,paperCount,citationCount,hIndex")
+        raise
+
+
+def author_top_papers(aid: str, k: int = 3):
+    """取某作者被引最高的 k 篇论文（用于同名候选的代表作展示）。"""
+    got = author_papers(aid, limit=100, fields="title,year,venue,citationCount")
+    got = [p for p in got if p.get("title")]
+    got.sort(key=lambda p: p.get("citationCount") or 0, reverse=True)
+    return got[:k]
+
+
 def author_papers(aid: str, limit: int = 500, fields: str = S2_PAPER_FIELDS):
     url = f"{S2}/author/{aid}/papers?" + urllib.parse.urlencode(
         {"limit": limit, "fields": fields}

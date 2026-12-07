@@ -2519,43 +2519,6 @@
   "bib_detail": ""
  },
  {
-  "work": "W5",
-  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
-  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
-  "citing_paper_id": "689ec1fd3c93ad938610182360e292c833f757ec",
-  "citing_doi": "10.1109/taslp.2023.3260711",
-  "citing_title": "Attentive Training: A New Training Framework for Speech Enhancement",
-  "citing_year": 2023,
-  "citing_authors": [
-   {
-    "id": "144707709",
-    "name": "Ashutosh Pandey"
-   },
-   {
-    "id": "38053687",
-    "name": "D. Wang"
-   }
-  ],
-  "contexts": [],
-  "intents": [],
-  "is_influential": false,
-  "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602021/pdf/nihms-1890721.pdf",
-  "arxiv_id": null,
-  "fetch_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602021/pdf/nihms-1890721.pdf",
-  "status": "download_failed",
-  "error": "not_pdf(1817B)",
-  "match": "none",
-  "page": null,
-  "section": "",
-  "quote": "",
-  "window": "",
-  "text_file": null,
-  "sentence": "",
-  "has_marker": false,
-  "bib_check": "no_text",
-  "bib_detail": ""
- },
- {
   "work": "W4",
   "work_title": "Deep feature for text-dependent speaker verification",
   "work_doi": "10.1016/j.specom.2015.07.003",
@@ -2644,51 +2607,132 @@
   "bib_detail": ""
  },
  {
-  "work": "W6",
-  "work_title": "Kernel Nearest-Neighbor Algorithm",
-  "work_doi": "10.1023/a:1015244902967",
-  "citing_paper_id": "29c28f0d2f93ce124049654bd5d6ec6e842fc9b7",
-  "citing_doi": "10.3390/s26030998",
-  "citing_title": "Multi-Target Tracking with Collaborative Roadside Units Under Foggy Conditions",
-  "citing_year": 2026,
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "689ec1fd3c93ad938610182360e292c833f757ec",
+  "citing_doi": "10.1109/taslp.2023.3260711",
+  "citing_title": "Attentive Training: A New Training Framework for Speech Enhancement",
+  "citing_year": 2023,
   "citing_authors": [
    {
-    "id": "47177655",
-    "name": "Tao Shi"
+    "id": "144707709",
+    "name": "Ashutosh Pandey"
    },
    {
-    "id": "153315957",
-    "name": "Xuan Wang"
+    "id": "38053687",
+    "name": "D. Wang"
+   }
+  ],
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602021/pdf/nihms-1890721.pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602021/pdf/nihms-1890721.pdf",
+  "status": "download_failed",
+  "error": "not_pdf(1817B)",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "3631e72dea2d0caed86ffa14770863187b5c879e",
+  "citing_doi": "10.3390/app121910154",
+  "citing_title": "Global–Local Self-Attention Based Transformer for Speaker Verification",
+  "citing_year": 2022,
+  "citing_authors": [
+   {
+    "id": "2187480332",
+    "name": "Fei Xie"
    },
    {
-    "id": "2259183284",
-    "name": "Wei Jiang"
+    "id": "2181885373",
+    "name": "Dalong Zhang"
    },
    {
-    "id": "2409706588",
-    "name": "Xiansheng Huang"
-   },
-   {
-    "id": "2062111",
-    "name": "Ming Cen"
-   },
-   {
-    "id": "2409874352",
-    "name": "S. Cao"
-   },
-   {
-    "id": "2338970086",
-    "name": "Hao Zhou"
+    "id": "7531470",
+    "name": "Cheng-Ming Liu"
    }
   ],
   "contexts": [
-   "Probabilistic methods include Nearest Neighbor (NN) [22], Probabilistic Data Association (PDA) [23], and JPDA [24], with the latter suffering from combinatorial complexity."
+   "All models were trained with AAM-softmax [31,32], with a margin of 0.2 and softmax prescaling of 30."
   ],
-  "intents": [],
-  "is_influential": false,
-  "oa_pdf": "https://www.mdpi.com/1424-8220/26/3/998/pdf",
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://www.mdpi.com/2076-3417/12/19/10154/pdf?version=1665381484",
   "arxiv_id": null,
-  "fetch_url": "https://www.mdpi.com/1424-8220/26/3/998/pdf",
+  "fetch_url": "https://www.mdpi.com/2076-3417/12/19/10154/pdf?version=1665381484",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "21175f33da102d421917242e7d2a28ce7fe6ac56",
+  "citing_doi": "10.1162/tacl_a_00399",
+  "citing_title": "Soloist: Building Task Bots at Scale with Transfer Learning and Machine Teaching",
+  "citing_year": 2021,
+  "citing_authors": [
+   {
+    "id": "1780690",
+    "name": "Baolin Peng"
+   },
+   {
+    "id": "2109737569",
+    "name": "Chun-Yuan Li"
+   },
+   {
+    "id": "2887412",
+    "name": "Jin-Chao Li"
+   },
+   {
+    "id": "2829958",
+    "name": "Shahin Shayandeh"
+   },
+   {
+    "id": "145417002",
+    "name": "Lars Liden"
+   },
+   {
+    "id": "48441311",
+    "name": "Jian-Feng Gao"
+   }
+  ],
+  "contexts": [
+   "Following the evaluation protocol in the DSTC8 track 1 challenge (Kim et al., 2019 (Zhong et al., 2018) 35.57 – GCE (Nouri and Hosseini-Asl, 2018) 36.27 – FJST (Eric et al., 2020) 40.20 38.00 HyST (Goel et al., 2019) 44.24 – SUMBT (Lee et al., 2019a) 46.65 – TOD-BERT (Wu et al., 2020a) – 48.00 Neural Reading (Gao et al., 2019b) 41.10 – TRADE (Wu et al., 2019a) 48.62 45.60 COMER (Ren et al., 2019) 48.79 – NADST (Le et al., 2020) 50.52 49.04 DSTQA (Zhou and Small, 2019) 51.44 51.17 SOM-DST (Kim et al., 2020) 51.38 52.57 DST-Picklist (Zhang et al., 2020a) 53.30 – MinTL (Lin et al., 2020) 52.10 53.62 SST (Chen et al., 2020) 51.17 55.23 Tripy (Heck et al., 2020 to converse with S OLOIST to achieve the goal and judge the overall dialog experience at the end of a session using four metrics.",
+   "…Small, 2019) 51.44 51.17 SOM-DST (Kim et al., 2020) 51.38 52.57 DST-Picklist (Zhang et al., 2020a) 53.30 – MinTL (Lin et al., 2020) 52.10 53.62 SST (Chen et al., 2020) 51.17 55.23 Tripy (Heck et al., 2020 to converse with S OLOIST to achieve the goal and judge the overall dialog experience at the…"
+  ],
+  "intents": [
+   "background"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://doi.org/10.1162/tacl_a_00399",
+  "arxiv_id": null,
+  "fetch_url": "https://doi.org/10.1162/tacl_a_00399",
   "status": "download_failed",
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "match": "none",
@@ -2706,36 +2750,30 @@
   "work": "W6",
   "work_title": "Kernel Nearest-Neighbor Algorithm",
   "work_doi": "10.1023/a:1015244902967",
-  "citing_paper_id": "7077abd270d84944570be80e5bc319d11745a5b9",
-  "citing_doi": "10.3390/bioengineering12030310",
-  "citing_title": "CBR-Net: A Multisensory Emotional Electroencephalography (EEG)-Based Personal Identification Model with Olfactory-Enhanced Video Stimulation",
-  "citing_year": 2025,
+  "citing_paper_id": "f6061cea6f39e32a4913375713e151d66c8f8ea1",
+  "citing_doi": "10.3390/a19010037",
+  "citing_title": "A Survey of Six Classical Classifiers, Including Algorithms, Methodological Characteristics, Foundational Variants, and Recent Advances",
+  "citing_year": 2026,
   "citing_authors": [
    {
-    "id": "2048019664",
-    "name": "Rui Ouyang"
+    "id": "2397375219",
+    "name": "A. Alshammari"
    },
    {
-    "id": "2280506023",
-    "name": "Minchao Wu"
+    "id": "2352525756",
+    "name": "G. Bencsik"
    },
    {
-    "id": "2320736607",
-    "name": "Zhao Lv"
-   },
-   {
-    "id": "2154713229",
-    "name": "Xiao-Pei Wu"
+    "id": "2402765703",
+    "name": "A. Ali"
    }
   ],
-  "contexts": [
-   "For classification, commonly used machine learning methods include k-nearest neighbors (KNN) [16], linear discriminant analysis (LDA) [17], and support vector machines (SVM), etc."
-  ],
+  "contexts": [],
   "intents": [],
   "is_influential": false,
-  "oa_pdf": "https://doi.org/10.3390/bioengineering12030310",
+  "oa_pdf": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
   "arxiv_id": null,
-  "fetch_url": "https://doi.org/10.3390/bioengineering12030310",
+  "fetch_url": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
   "status": "download_failed",
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "match": "none",
@@ -2803,50 +2841,39 @@
   "bib_detail": ""
  },
  {
-  "work": "W7",
-  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
-  "work_doi": "10.1609/aaai.v34i05.6250",
-  "citing_paper_id": "21175f33da102d421917242e7d2a28ce7fe6ac56",
-  "citing_doi": "10.1162/tacl_a_00399",
-  "citing_title": "Soloist: Building Task Bots at Scale with Transfer Learning and Machine Teaching",
-  "citing_year": 2021,
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "7077abd270d84944570be80e5bc319d11745a5b9",
+  "citing_doi": "10.3390/bioengineering12030310",
+  "citing_title": "CBR-Net: A Multisensory Emotional Electroencephalography (EEG)-Based Personal Identification Model with Olfactory-Enhanced Video Stimulation",
+  "citing_year": 2025,
   "citing_authors": [
    {
-    "id": "1780690",
-    "name": "Baolin Peng"
+    "id": "2048019664",
+    "name": "Rui Ouyang"
    },
    {
-    "id": "2109737569",
-    "name": "Chun-Yuan Li"
+    "id": "2280506023",
+    "name": "Minchao Wu"
    },
    {
-    "id": "2887412",
-    "name": "Jin-Chao Li"
+    "id": "2320736607",
+    "name": "Zhao Lv"
    },
    {
-    "id": "2829958",
-    "name": "Shahin Shayandeh"
-   },
-   {
-    "id": "145417002",
-    "name": "Lars Liden"
-   },
-   {
-    "id": "48441311",
-    "name": "Jian-Feng Gao"
+    "id": "2154713229",
+    "name": "Xiao-Pei Wu"
    }
   ],
   "contexts": [
-   "Following the evaluation protocol in the DSTC8 track 1 challenge (Kim et al., 2019 (Zhong et al., 2018) 35.57 – GCE (Nouri and Hosseini-Asl, 2018) 36.27 – FJST (Eric et al., 2020) 40.20 38.00 HyST (Goel et al., 2019) 44.24 – SUMBT (Lee et al., 2019a) 46.65 – TOD-BERT (Wu et al., 2020a) – 48.00 Neural Reading (Gao et al., 2019b) 41.10 – TRADE (Wu et al., 2019a) 48.62 45.60 COMER (Ren et al., 2019) 48.79 – NADST (Le et al., 2020) 50.52 49.04 DSTQA (Zhou and Small, 2019) 51.44 51.17 SOM-DST (Kim et al., 2020) 51.38 52.57 DST-Picklist (Zhang et al., 2020a) 53.30 – MinTL (Lin et al., 2020) 52.10 53.62 SST (Chen et al., 2020) 51.17 55.23 Tripy (Heck et al., 2020 to converse with S OLOIST to achieve the goal and judge the overall dialog experience at the end of a session using four metrics.",
-   "…Small, 2019) 51.44 51.17 SOM-DST (Kim et al., 2020) 51.38 52.57 DST-Picklist (Zhang et al., 2020a) 53.30 – MinTL (Lin et al., 2020) 52.10 53.62 SST (Chen et al., 2020) 51.17 55.23 Tripy (Heck et al., 2020 to converse with S OLOIST to achieve the goal and judge the overall dialog experience at the…"
+   "For classification, commonly used machine learning methods include k-nearest neighbors (KNN) [16], linear discriminant analysis (LDA) [17], and support vector machines (SVM), etc."
   ],
-  "intents": [
-   "background"
-  ],
-  "is_influential": true,
-  "oa_pdf": "https://doi.org/10.1162/tacl_a_00399",
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://doi.org/10.3390/bioengineering12030310",
   "arxiv_id": null,
-  "fetch_url": "https://doi.org/10.1162/tacl_a_00399",
+  "fetch_url": "https://doi.org/10.3390/bioengineering12030310",
   "status": "download_failed",
   "error": "HTTPError: HTTP Error 403: Forbidden",
   "match": "none",
@@ -2961,7 +2988,7 @@
   "arxiv_id": null,
   "fetch_url": "https://hal.science/hal-03626466",
   "status": "download_failed",
-  "error": "not_pdf(12550B)",
+  "error": "not_pdf(12549B)",
   "match": "none",
   "page": null,
   "section": "",
@@ -3015,39 +3042,43 @@
   "bib_detail": ""
  },
  {
-  "work": "W5",
-  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
-  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
-  "citing_paper_id": "3631e72dea2d0caed86ffa14770863187b5c879e",
-  "citing_doi": "10.3390/app121910154",
-  "citing_title": "Global–Local Self-Attention Based Transformer for Speaker Verification",
-  "citing_year": 2022,
+  "work": "W7",
+  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+  "work_doi": "10.1609/aaai.v34i05.6250",
+  "citing_paper_id": "965e9744f624228b2a4c0668e59b3c7ae4eaaa73",
+  "citing_doi": "10.1016/j.knosys.2024.112754",
+  "citing_title": "Multi-domain dialogue state tracking via dual dynamic graph with hierarchical slot selector",
+  "citing_year": 2024,
   "citing_authors": [
    {
-    "id": "2187480332",
-    "name": "Fei Xie"
+    "id": "2087062447",
+    "name": "Y. Gong"
    },
    {
-    "id": "2181885373",
-    "name": "Dalong Zhang"
+    "id": "2109538073",
+    "name": "Hee-Min Kim"
    },
    {
-    "id": "7531470",
-    "name": "Cheng-Ming Liu"
+    "id": "2332712491",
+    "name": "Seokju Hwang"
+   },
+   {
+    "id": "2145183135",
+    "name": "Donghyun Kim"
+   },
+   {
+    "id": "2145186158",
+    "name": "Kyong-Ho Lee"
    }
   ],
-  "contexts": [
-   "All models were trained with AAM-softmax [31,32], with a margin of 0.2 and softmax prescaling of 30."
-  ],
-  "intents": [
-   "methodology"
-  ],
-  "is_influential": true,
-  "oa_pdf": "https://www.mdpi.com/2076-3417/12/19/10154/pdf?version=1665381484",
+  "contexts": [],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://doi.org/10.2139/ssrn.4822921",
   "arxiv_id": null,
-  "fetch_url": "https://www.mdpi.com/2076-3417/12/19/10154/pdf?version=1665381484",
+  "fetch_url": "https://doi.org/10.2139/ssrn.4822921",
   "status": "download_failed",
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>",
   "match": "none",
   "page": null,
   "section": "",
@@ -3119,96 +3150,6 @@
   "bib_detail": ""
  },
  {
-  "work": "W7",
-  "work_title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
-  "work_doi": "10.1609/aaai.v34i05.6250",
-  "citing_paper_id": "965e9744f624228b2a4c0668e59b3c7ae4eaaa73",
-  "citing_doi": "10.1016/j.knosys.2024.112754",
-  "citing_title": "Multi-domain dialogue state tracking via dual dynamic graph with hierarchical slot selector",
-  "citing_year": 2024,
-  "citing_authors": [
-   {
-    "id": "2087062447",
-    "name": "Y. Gong"
-   },
-   {
-    "id": "2109538073",
-    "name": "Hee-Min Kim"
-   },
-   {
-    "id": "2332712491",
-    "name": "Seokju Hwang"
-   },
-   {
-    "id": "2145183135",
-    "name": "Donghyun Kim"
-   },
-   {
-    "id": "2145186158",
-    "name": "Kyong-Ho Lee"
-   }
-  ],
-  "contexts": [],
-  "intents": [],
-  "is_influential": false,
-  "oa_pdf": "https://doi.org/10.2139/ssrn.4822921",
-  "arxiv_id": null,
-  "fetch_url": "https://doi.org/10.2139/ssrn.4822921",
-  "status": "download_failed",
-  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>",
-  "match": "none",
-  "page": null,
-  "section": "",
-  "quote": "",
-  "window": "",
-  "text_file": null,
-  "sentence": "",
-  "has_marker": false,
-  "bib_check": "no_text",
-  "bib_detail": ""
- },
- {
-  "work": "W6",
-  "work_title": "Kernel Nearest-Neighbor Algorithm",
-  "work_doi": "10.1023/a:1015244902967",
-  "citing_paper_id": "f6061cea6f39e32a4913375713e151d66c8f8ea1",
-  "citing_doi": "10.3390/a19010037",
-  "citing_title": "A Survey of Six Classical Classifiers, Including Algorithms, Methodological Characteristics, Foundational Variants, and Recent Advances",
-  "citing_year": 2026,
-  "citing_authors": [
-   {
-    "id": "2397375219",
-    "name": "A. Alshammari"
-   },
-   {
-    "id": "2352525756",
-    "name": "G. Bencsik"
-   },
-   {
-    "id": "2402765703",
-    "name": "A. Ali"
-   }
-  ],
-  "contexts": [],
-  "intents": [],
-  "is_influential": false,
-  "oa_pdf": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
-  "arxiv_id": null,
-  "fetch_url": "https://www.mdpi.com/1999-4893/19/1/37/pdf?version=1767277483",
-  "status": "download_failed",
-  "error": "HTTPError: HTTP Error 403: Forbidden",
-  "match": "none",
-  "page": null,
-  "section": "",
-  "quote": "",
-  "window": "",
-  "text_file": null,
-  "sentence": "",
-  "has_marker": false,
-  "bib_check": "no_text",
-  "bib_detail": ""
- },
- {
   "work": "W8",
   "work_title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
   "work_doi": "10.1109/tasl.2010.2076805",
@@ -3239,104 +3180,7 @@
   "arxiv_id": null,
   "fetch_url": "https://zenodo.org/record/1159656",
   "status": "download_failed",
-  "error": "not_pdf(64100B)",
-  "match": "none",
-  "page": null,
-  "section": "",
-  "quote": "",
-  "window": "",
-  "text_file": null,
-  "sentence": "",
-  "has_marker": false,
-  "bib_check": "no_text",
-  "bib_detail": ""
- },
- {
-  "work": "W5",
-  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
-  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
-  "citing_paper_id": "983dbd7f8eaad9ef02ee3053bfc9b3c59333dfe9",
-  "citing_doi": "10.3390/app14031064",
-  "citing_title": "A Simple Unsupervised Knowledge-Free Domain Adaptation for Speaker Recognition",
-  "citing_year": 2024,
-  "citing_authors": [
-   {
-    "id": "2204751038",
-    "name": "Wan Lin"
-   },
-   {
-    "id": "2111916558",
-    "name": "Lan-Tian Li"
-   },
-   {
-    "id": "2257134424",
-    "name": "Dong Wang"
-   }
-  ],
-  "contexts": [
-   "The additive angular margin softmax (AAM-Softmax) [51] was employed to discriminate speakers, with a margin value of 0.2 and a scale factor of 30."
-  ],
-  "intents": [
-   "methodology"
-  ],
-  "is_influential": true,
-  "oa_pdf": "https://www.mdpi.com/2076-3417/14/3/1064/pdf?version=1706270407",
-  "arxiv_id": null,
-  "fetch_url": "https://www.mdpi.com/2076-3417/14/3/1064/pdf?version=1706270407",
-  "status": "download_failed",
-  "error": "HTTPError: HTTP Error 403: Forbidden",
-  "match": "none",
-  "page": null,
-  "section": "",
-  "quote": "",
-  "window": "",
-  "text_file": null,
-  "sentence": "",
-  "has_marker": false,
-  "bib_check": "no_text",
-  "bib_detail": ""
- },
- {
-  "work": "W4",
-  "work_title": "Deep feature for text-dependent speaker verification",
-  "work_doi": "10.1016/j.specom.2015.07.003",
-  "citing_paper_id": "c43b065a8d5b6bd152c05ddac64b8d08ca2bc988",
-  "citing_doi": "10.3390/s20236784",
-  "citing_title": "Bidirectional Attention for Text-Dependent Speaker Verification",
-  "citing_year": 2020,
-  "citing_authors": [
-   {
-    "id": "2087230428",
-    "name": "Xin Fang"
-   },
-   {
-    "id": "145596124",
-    "name": "Tian Gao"
-   },
-   {
-    "id": "2055449535",
-    "name": "Liang Zou"
-   },
-   {
-    "id": "1749989",
-    "name": "Zhenhua Ling"
-   }
-  ],
-  "contexts": [
-   "At the last stage, a probabilistic linear discriminant analysis (PLDA) or a simple cosine distance is usually employed to calculate the similarity between the representations of enrollment and evaluation utterances [10].",
-   "Liu et al. investigated four types of deep learning models for extracting deep features, which were further analyzed via an i-vector-based framework [10].",
-   "Deep neural networks (DNN) are employed to either extract frame-level speech features or replace the traditional GMM-UBM for partitioning the feature space [10].",
-   "Compared with the i-vector based on traditional spectral features (e.g., MFCC), the outputs from the hidden layer of various deep models, referred to as a d-vector, tend to provide better performance in TDSV [3,10,25]."
-  ],
-  "intents": [
-   "methodology"
-  ],
-  "is_influential": true,
-  "oa_pdf": "https://www.mdpi.com/1424-8220/20/23/6784/pdf",
-  "arxiv_id": null,
-  "fetch_url": "https://www.mdpi.com/1424-8220/20/23/6784/pdf",
-  "status": "download_failed",
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": "not_pdf(64448B)",
   "match": "none",
   "page": null,
   "section": "",
@@ -3403,7 +3247,163 @@
   "arxiv_id": null,
   "fetch_url": "https://www.mdpi.com/2079-9292/14/19/3910/pdf?version=1759246965",
   "status": "download_failed",
-  "error": "RemoteDisconnected: Remote end closed connection without response",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W5",
+  "work_title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+  "work_doi": "10.1109/apsipaasc47483.2019.9023039",
+  "citing_paper_id": "983dbd7f8eaad9ef02ee3053bfc9b3c59333dfe9",
+  "citing_doi": "10.3390/app14031064",
+  "citing_title": "A Simple Unsupervised Knowledge-Free Domain Adaptation for Speaker Recognition",
+  "citing_year": 2024,
+  "citing_authors": [
+   {
+    "id": "2204751038",
+    "name": "Wan Lin"
+   },
+   {
+    "id": "2111916558",
+    "name": "Lan-Tian Li"
+   },
+   {
+    "id": "2257134424",
+    "name": "Dong Wang"
+   }
+  ],
+  "contexts": [
+   "The additive angular margin softmax (AAM-Softmax) [51] was employed to discriminate speakers, with a margin value of 0.2 and a scale factor of 30."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://www.mdpi.com/2076-3417/14/3/1064/pdf?version=1706270407",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/2076-3417/14/3/1064/pdf?version=1706270407",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W6",
+  "work_title": "Kernel Nearest-Neighbor Algorithm",
+  "work_doi": "10.1023/a:1015244902967",
+  "citing_paper_id": "29c28f0d2f93ce124049654bd5d6ec6e842fc9b7",
+  "citing_doi": "10.3390/s26030998",
+  "citing_title": "Multi-Target Tracking with Collaborative Roadside Units Under Foggy Conditions",
+  "citing_year": 2026,
+  "citing_authors": [
+   {
+    "id": "47177655",
+    "name": "Tao Shi"
+   },
+   {
+    "id": "153315957",
+    "name": "Xuan Wang"
+   },
+   {
+    "id": "2259183284",
+    "name": "Wei Jiang"
+   },
+   {
+    "id": "2409706588",
+    "name": "Xiansheng Huang"
+   },
+   {
+    "id": "2062111",
+    "name": "Ming Cen"
+   },
+   {
+    "id": "2409874352",
+    "name": "S. Cao"
+   },
+   {
+    "id": "2338970086",
+    "name": "Hao Zhou"
+   }
+  ],
+  "contexts": [
+   "Probabilistic methods include Nearest Neighbor (NN) [22], Probabilistic Data Association (PDA) [23], and JPDA [24], with the latter suffering from combinatorial complexity."
+  ],
+  "intents": [],
+  "is_influential": false,
+  "oa_pdf": "https://www.mdpi.com/1424-8220/26/3/998/pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/1424-8220/26/3/998/pdf",
+  "status": "download_failed",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "match": "none",
+  "page": null,
+  "section": "",
+  "quote": "",
+  "window": "",
+  "text_file": null,
+  "sentence": "",
+  "has_marker": false,
+  "bib_check": "no_text",
+  "bib_detail": ""
+ },
+ {
+  "work": "W4",
+  "work_title": "Deep feature for text-dependent speaker verification",
+  "work_doi": "10.1016/j.specom.2015.07.003",
+  "citing_paper_id": "c43b065a8d5b6bd152c05ddac64b8d08ca2bc988",
+  "citing_doi": "10.3390/s20236784",
+  "citing_title": "Bidirectional Attention for Text-Dependent Speaker Verification",
+  "citing_year": 2020,
+  "citing_authors": [
+   {
+    "id": "2087230428",
+    "name": "Xin Fang"
+   },
+   {
+    "id": "145596124",
+    "name": "Tian Gao"
+   },
+   {
+    "id": "2055449535",
+    "name": "Liang Zou"
+   },
+   {
+    "id": "1749989",
+    "name": "Zhenhua Ling"
+   }
+  ],
+  "contexts": [
+   "At the last stage, a probabilistic linear discriminant analysis (PLDA) or a simple cosine distance is usually employed to calculate the similarity between the representations of enrollment and evaluation utterances [10].",
+   "Liu et al. investigated four types of deep learning models for extracting deep features, which were further analyzed via an i-vector-based framework [10].",
+   "Deep neural networks (DNN) are employed to either extract frame-level speech features or replace the traditional GMM-UBM for partitioning the feature space [10].",
+   "Compared with the i-vector based on traditional spectral features (e.g., MFCC), the outputs from the hidden layer of various deep models, referred to as a d-vector, tend to provide better performance in TDSV [3,10,25]."
+  ],
+  "intents": [
+   "methodology"
+  ],
+  "is_influential": true,
+  "oa_pdf": "https://www.mdpi.com/1424-8220/20/23/6784/pdf",
+  "arxiv_id": null,
+  "fetch_url": "https://www.mdpi.com/1424-8220/20/23/6784/pdf",
+  "status": "download_failed",
+  "error": "URLError: <urlopen error _ssl.c:1011: The handshake operation timed out>",
   "match": "none",
   "page": null,
   "section": "",

@@ -40,3 +40,6 @@ _rebuild_test.log
 *.token
 .env
 .env.*
+
+# WebUI 作者检索缓存（公开数据，避免重复请求）
+webui/_author_cache.json
