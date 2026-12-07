@@ -88,6 +88,18 @@ git push -u origin main
 > 推送需要你的账号凭据（HTTPS 用 Personal Access Token，或已配置的 SSH key）。
 > 如果换机器继续开发，`git clone` 后按 §0.1 装依赖即可；缓存会按需重新生成。
 
+**本仓库的远程地址（私有）**：`https://github.com/f867187877570-rgb/citation-agent`
+
+> 令牌**不要**写进 remote URL（会明文存进 `.git/config`）。可用一次性 header：
+>
+> ```powershell
+> $b64 = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("<用户名>:$env:GITHUB_TOKEN"))
+> git -c credential.helper= -c http.extraHeader="Authorization: Basic $b64" push
+> # 若报 schannel SEC_E_NO_CREDENTIALS，再追加两个参数：
+> #   -c http.sslBackend=openssl
+> #   -c http.sslCAInfo="C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt"
+> ```
+
 ---
 
 ## 1 快速开始（3 分钟）
