@@ -98,6 +98,9 @@ def main():
     n_fam_pos = sum(1 for e in ev if e.get("counts_as_positive") and e.get("famous_verified"))
     n_fix = sum(1 for e in ev if e.get("manual_fix"))
     n_auto_pos = sum(1 for e in ev if e.get("counts_as_positive")) + n_fix
+    n_checked = sum(1 for e in ev if e.get("status") == "checked")
+    n_miss = sum(1 for e in ev if e.get("status") == "download_failed")
+    n_total = len(ev)
 
     prs = Presentation()
     prs.slide_width, prs.slide_height = Inches(13.333), Inches(7.5)
@@ -134,7 +137,7 @@ def main():
     s = blank(prs)
     header(s, "系统架构：七阶段流水线", "每一步产物落盘，任何数字都能追到文件")
     steps = ["官方清单\n269 条", "Crossref\n反查+回查\n203 篇", "三源采集\n3171 篇引用",
-             "代表作筛选\n8 篇", "正文获取+定位\n64 篇核查", "性质判定\n+人工复核", "报告/证据表\n/决策轨迹"]
+             "代表作筛选\n12 篇", "正文获取+定位\n339 篇核查", "性质判定\n+人工复核", "报告/证据表\n/决策轨迹"]
     for i, st in enumerate(steps):
         x = 0.45 + i * 1.83
         shp = s.shapes.add_shape(1, Inches(x), Inches(2.3), Inches(1.62), Inches(1.5))
@@ -176,18 +179,35 @@ def main():
         ("③ 句子级收敛　", "±350 字符窗口会把邻句的 we adopt 错算给被引论文 → 只取命中句，且必须含引用标记"),
     ], size=15)
     tx(s, 0.7, 4.5, 12.0, 1.4,
-       "结果：64 篇中 37 篇（57.8%）在正文里定位到引用语境；\n"
-       "19 篇（29.7%）因出版社拦截缺全文——单独标记，绝不当作「未引用」。",
+       f"结果：{n_total} 篇中 {n_checked} 篇（{n_checked/max(n_total,1):.1%}）在正文里定位到引用语境；\n"
+       f"{n_miss} 篇（{n_miss/max(n_total,1):.1%}）因出版社拦截缺全文——单独标记，绝不当作「未引用」。",
        size=15, color=NAVY)
+
+    # 5.5 核查范围与停止条件
+    s = blank(prs)
+    header(s, "核查范围：12 篇起，按需扩展", "每篇代表作都要凑够 4 条正向证据，否则继续往后查")
+    bullets(s, 0.7, 1.7, 12.0, 3.2, [
+        ("起点　", "每篇代表作先查 12 篇引用（按「知名学者 → influential → 年份」排序）"),
+        ("扩展　", "若正向实质证据不足 4 条，取下一批继续查，直到凑满 4 条或可核查引用全部看完"),
+        ("口径　", "正向 = 方法采用 / 方法扩展 / 明确正面评价；只看命中句，且该句必须含引用标记"),
+    ], size=15)
+    rows = [["界面上可调参数", "默认值", "作用"],
+            ["代表作篇数", "12", "按 S2 引用数取前 N 篇"],
+            ["每篇最少核查", "12", "即使已凑满正向，也要查够 N 条"],
+            ["正向证据下限", "4", "不足则继续扩展"]]
+    table(s, 0.7, 4.6, 7.2, 2.2, rows, col_w=[2.6, 1.2, 3.4], font=12)
+    tx(s, 8.4, 4.7, 4.3, 2.0,
+       f"本次实际：{len(ev)} 篇核查\n正向 {n_pos} 条\n其中知名学者 {n_fam_pos} 条",
+       size=15, color=ACCENT)
 
     # 6 案例
     s = blank(prs)
     header(s, "完整案例：AAM softmax 如何被后续工作采用", "W5《Margin Matters》(2019)，S2 引用 169 次")
     rows = [["证据", "引用论文", "正文原文（自动定位）", "页"]]
-    for e in ev:
-        if e["work"] == "W5" and e.get("counts_as_positive"):
-            rows.append([e["evidence_id"], (e.get("citing_title") or "")[:34] + "…",
-                         (e.get("sentence") or "")[:78] + "…", e.get("page")])
+    w5 = [e for e in ev if e["work"] == "W5" and e.get("counts_as_positive")]
+    for e in w5[:6]:
+        rows.append([e["evidence_id"], (e.get("citing_title") or "")[:32] + "…",
+                     (e.get("sentence") or "")[:70] + "…", e.get("page")])
     table(s, 0.5, 1.75, 12.3, 3.2, rows, col_w=[1.0, 3.6, 6.6, 0.6], font=11)
     tx(s, 0.5, 5.3, 12.3, 1.4,
        "判定口径：句子必须①含引用标记 ②出现「minimizing / we use」等采用类措辞，才计「方法采用」。\n"
@@ -245,8 +265,10 @@ def main():
     # 8 结果
     s = blank(prs)
     header(s, "结果与覆盖", "只报核查范围内的事实")
-    rows = [["环节", "数量"], ["正文核查引用论文", f"{len(ev)}"], ["正文定位成功", "37（57.8%）"],
-            ["缺全文", "19（29.7%）"], ["正向实质证据", f"{n_pos}"],
+    rows = [["环节", "数量"], ["正文核查引用论文", f"{n_total}"],
+            ["正文定位成功", f"{n_checked}（{n_checked/max(n_total,1):.1%}）"],
+            ["缺全文", f"{n_miss}（{n_miss/max(n_total,1):.1%}）"],
+            ["正向实质证据", f"{n_pos}"],
             ["其中知名学者（核验后）", f"{n_fam_pos}"]]
     table(s, 0.6, 1.8, 5.6, 3.6, rows, col_w=[4.0, 1.6], font=13)
     from collections import Counter as _C
@@ -264,13 +286,13 @@ def main():
     s = blank(prs)
     header(s, "误判、人工修正与局限", "把错误也放进交付物里")
     bullets(s, 0.7, 1.7, 6.2, 4.4, [
-        ("E017 ", "相关工作罗列被误判为「方法扩展」→ 改为背景提及"),
-        ("E025 ", "「we adopt instead GMM-UBM」被误判为方法采用 → 改为背景提及"),
-        ("E049 ", "Comparison Methods 小节被误判为正面评价 → 改为基线对比"),
+        ("E207 ", "相关工作罗列被误判为「方法扩展」→ 改为背景提及"),
+        ("E229 ", "「we adopt instead GMM-UBM」被误判为方法采用 → 改为背景提及"),
+        ("E302 ", "Comparison Methods 小节被误判为正面评价 → 改为基线对比"),
         ("", f"{n_auto_pos} 条自动判定 → 人工复核修正 {n_fix} 条 → 最终 {n_pos} 条"),
     ], size=14)
     bullets(s, 0.7, 4.9, 12.1, 1.9, [
-        ("缺全文 29.7%　", "ACM/IEEE 拦截；其中可能还有正面证据，报告写明「未发现 ≠ 不存在」"),
+        ("缺全文 39.5%　", "ACM/IEEE 拦截；其中可能还有正面证据，报告写明「未发现 ≠ 不存在」"),
         ("同名消歧　", "只做到「姓+名首字母」，中文常见姓氏仍有风险，证据表标注置信度"),
     ], size=14)
 
@@ -279,12 +301,12 @@ def main():
     header(s, "结论与展望", "")
     bullets(s, 0.8, 1.6, 11.8, 4.2, [
         ("1. 影响力是「组件级」的　", "AAM softmax、连续 F0 建模被直接复用；而高被引的 POMDP/深度 CNN 多为背景与基线"),
-        ("2. 引用数 ≠ 影响力　", "W1 549 次引用，在可核查正文中 0 条方法采用/扩展证据"),
-        ("3. 证据链比结论更重要　", "64 条核查、7 条正向证据，每条都能打开原文核对页码与句子"),
+        ("2. 引用数 ≠ 影响力　", f"W1 549 次引用，{n_total} 篇核查里只有 1 条正向证据"),
+        ("3. 证据链比结论更重要　", f"{n_total} 条核查、{n_pos} 条正向证据，每条都能打开原文核对页码与句子"),
         ("4. 智能体的价值在「改动作」　", "8 次证据触发决策：换版本、验身份、剔自引、停扩张"),
     ], size=16)
     tx(s, 0.8, 5.9, 11.8, 1.0,
-       "下一步：扩展开源生态与产业影响维度（GitHub / 思必驰落地）、补全 19 篇缺全文、加可视化看板\n"
+       "下一步：扩展开源生态与产业影响维度（GitHub / 思必驰落地）、补全缺全文条目、加可视化看板\n"
        "现场演示说明：所有产物已落盘（data/cache、output/），断网也能复现；需要联网的部分会当场说明。",
        size=13, color=GRAY)
 
