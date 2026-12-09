@@ -29,7 +29,8 @@ DATA = os.path.join(HERE, "..", "data")
 FT = os.path.join(DATA, "fulltext")
 OUT = os.path.join(DATA, "fulltext_checks.json")
 CAP = int(sys.argv[1]) if len(sys.argv) > 1 else 12      # 每批核查篇数
-MIN_POS = int(sys.argv[2]) if len(sys.argv) > 2 else 4  # 每篇代表作至少要有几条正向实质证据
+MIN_POS = int(sys.argv[2]) if len(sys.argv) > 2 else 4    # 正向实质证据下限
+MIN_CHECK = int(sys.argv[3]) if len(sys.argv) > 3 else CAP  # 每篇最少核查的引用篇数
 UA = "Mozilla/5.0 (citation-agent; mailto:student@sjtu.edu.cn)"
 BLOCKED_HOSTS = ("dl.acm.org", "ieeexplore.ieee.org", "jstage.jst.go.jp",
                  "link.springer.com", "www.sciencedirect.com")
@@ -269,7 +270,7 @@ def main():
         print(f"[{work}] 已有 {len(done)} 条 / 正向 {pos}；本轮可查 {len(todo)} 条", flush=True)
 
         idx = 0
-        while idx < len(todo) and pos < MIN_POS:
+        while idx < len(todo) and (pos < MIN_POS or total < MIN_CHECK):
             batch = todo[idx:idx + CAP]
             idx += len(batch)
             recs = check_batch(batch, work, w, fam)

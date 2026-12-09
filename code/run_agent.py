@@ -175,9 +175,21 @@ def build_trace():
     print("trace ->", TRACE)
 
 
+def param(name, default):
+    """读取 --name 值（如 --works 12），也兼容 --name=12。"""
+    for i, a in enumerate(sys.argv):
+        if a == f"--{name}" and i + 1 < len(sys.argv):
+            return sys.argv[i + 1]
+        if a.startswith(f"--{name}="):
+            return a.split("=", 1)[1]
+    return str(default)
+
+
 def run(script, *args):
     print(f"\n=== 运行 {script} ===", flush=True)
-    subprocess.run([sys.executable, os.path.join(HERE, script), *args], check=False)
+    env = dict(os.environ)
+    env["WORKS_K"] = param("works", 12)          # 代表作篇数
+    subprocess.run([sys.executable, os.path.join(HERE, script), *args], check=False, env=env)
 
 
 if __name__ == "__main__":
@@ -192,7 +204,8 @@ if __name__ == "__main__":
         # 已有数据时只重建"代表作 -> 正文 -> 判定 -> 报告"（step9 会跳过已核查过的条目）
         run("step7_open_access.py")
         run("step8_select_works.py")
-        run("step9_fulltext_check.py", "12", "4")
+        run("step9_fulltext_check.py",
+            param("cap", 12), param("min-pos", 4), param("min-check", 12))
         run("step9b_refine_sentences.py")
         run("step9c_bib_verify.py")
         run("step10_build_evidence.py")

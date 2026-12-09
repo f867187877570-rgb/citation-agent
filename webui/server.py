@@ -474,7 +474,16 @@ def load_registry():
     TARGETS = json.load(open(os.path.join(HERE, "targets.json"), encoding="utf-8"))["targets"]
 
 
-def start_run(target_id: str, mode: str = "rebuild") -> dict:
+def _int_param(v, default, lo=1, hi=500):
+    try:
+        n = int(v)
+    except Exception:
+        return default
+    return max(lo, min(hi, n))
+
+
+def start_run(target_id: str, mode: str = "rebuild", works=12, cap=12,
+              min_pos=4, min_check=12) -> dict:
     t = next((x for x in TARGETS if x["id"] == target_id), None)
     if not t:
         return {"ok": False, "error": "未知目标"}
@@ -485,7 +494,13 @@ def start_run(target_id: str, mode: str = "rebuild") -> dict:
     if not os.path.isdir(code):
         return {"ok": False, "error": f"找不到项目目录 {code}"}
 
-    args = [sys.executable, "run_agent.py", "--rebuild" if mode == "rebuild" else "--full"]
+    works = _int_param(works, 12, 1, 30)
+    cap = _int_param(cap, 12, 1, 100)
+    min_pos = _int_param(min_pos, 4, 1, 50)
+    min_check = _int_param(min_check, cap, 1, 200)
+    args = [sys.executable, "run_agent.py", "--rebuild" if mode == "rebuild" else "--full",
+            "--works", str(works), "--cap", str(cap),
+            "--min-pos", str(min_pos), "--min-check", str(min_check)]
     return spawn(args, code, t, "run")
 
 
@@ -699,7 +714,9 @@ class Handler(BaseHTTPRequestHandler):
         if u.path == "/api/resolve":
             return self._json(resolve(str(body.get("query", ""))))
         if u.path == "/api/run":
-            res = start_run(str(body.get("target_id", "")), str(body.get("mode", "rebuild")))
+            res = start_run(str(body.get("target_id", "")), str(body.get("mode", "rebuild")),
+                            body.get("works", 12), body.get("cap", 12),
+                            body.get("min_pos", 4), body.get("min_check", 12))
             return self._json(res, 200 if res.get("ok") else 400)
         if u.path == "/api/collect":
             res = start_collect(body)
