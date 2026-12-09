@@ -153,20 +153,17 @@ def main():
 
     # 4 代表作
     s = blank(prs)
-    header(s, "代表作筛选：规则公开，理由可复算", "R1 可信来源 / R2 引用≥60 / R3 至少 15 篇开放全文 / R4 去重 / R5 取前 8")
+    header(s, "代表作筛选：规则公开，理由可复算", "R1 可信来源 / R2 引用≥60 / R3 至少 15 篇开放全文 / R4 去重 / R5 取前 12")
     rows = [["编号", "代表作（缩写）", "年份", "S2 引用", "可核查全文", "正向实质"]]
     works = json.load(open(os.path.join(DATA, "works_selected.json"), encoding="utf-8"))["selected"]
     pos_by = {f"W{i}": sum(1 for e in ev if e["work"] == f"W{i}" and e.get("counts_as_positive"))
-              for i in range(1, 9)}
-    short = {"W1": "Hidden Information State（POMDP 对话）", "W2": "Very Deep CNN（噪声鲁棒 ASR）",
-             "W3": "LGESQL（Text-to-SQL）", "W4": "Deep feature（说话人确认）",
-             "W5": "Margin Matters（AAM softmax）", "W6": "Kernel Nearest-Neighbor",
-             "W7": "Schema-Guided DST", "W8": "Continuous F0 Modeling"}
+              for i in range(1, len(works) + 1)}
     for i, w in enumerate(works, 1):
-        rows.append([f"W{i}", short[f"W{i}"], w["year"], w["s2_cited_by"], w["citers_with_oa"], pos_by[f"W{i}"]])
-    table(s, 0.5, 1.75, 12.3, 4.8, rows, col_w=[0.9, 5.2, 0.9, 1.5, 1.9, 1.6], font=13)
-    tx(s, 0.5, 6.75, 12.3, 0.35,
-       "注意：被引最多的 W1/W2 反而没有正向实质证据——引得多 ≠ 用得多", size=12, color=ACCENT)
+        rows.append([f"W{i}", (w["title"] or "")[:34], w["year"], w["s2_cited_by"],
+                     w["citers_with_oa"], pos_by[f"W{i}"]])
+    table(s, 0.5, 1.75, 12.3, 4.9, rows, col_w=[0.9, 5.2, 0.9, 1.5, 1.9, 1.6], font=11)
+    tx(s, 0.5, 6.85, 12.3, 0.35,
+       "每篇先查 12 篇；正向不足 4 条时继续扩展，直至 4 条或可核查引用看完", size=12, color=ACCENT)
 
     # 5 正文核查
     s = blank(prs)

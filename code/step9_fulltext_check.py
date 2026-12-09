@@ -28,7 +28,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
 FT = os.path.join(DATA, "fulltext")
 OUT = os.path.join(DATA, "fulltext_checks.json")
-CAP = int(sys.argv[1]) if len(sys.argv) > 1 else 12
+CAP = int(sys.argv[1]) if len(sys.argv) > 1 else 12      # 每批核查篇数
+MIN_POS = int(sys.argv[2]) if len(sys.argv) > 2 else 4  # 每篇代表作至少要有几条正向实质证据
 UA = "Mozilla/5.0 (citation-agent; mailto:student@sjtu.edu.cn)"
 BLOCKED_HOSTS = ("dl.acm.org", "ieeexplore.ieee.org", "jstage.jst.go.jp",
                  "link.springer.com", "www.sciencedirect.com")
@@ -150,109 +151,144 @@ def extract(pdf_path):
     return "\n".join(pages), offsets
 
 
-def main():
-    os.makedirs(FT, exist_ok=True)
-    works = json.load(open(os.path.join(DATA, "works_selected.json"), encoding="utf-8"))["selected"]
-    ctx = {r["paper_id"]: r for r in json.load(open(os.path.join(DATA, "contexts.json"), encoding="utf-8"))}
-    oa = {c["citing_paper_id"]: c for c in
-          json.load(open(os.path.join(DATA, "citing_oa.json"), encoding="utf-8")) if c.get("citing_paper_id")}
-    cls = {x["citing_paper_id"]: x for x in
-           json.load(open(os.path.join(HERE, "..", "results", "citations_classified.json"), encoding="utf-8"))
-           if x.get("citing_paper_id")}
+def check_batch(batch, work, w, fam):
+    """并行下载 + 抽取 + 定位一批引用论文，返回记录列表。"""
+    def dl(item):
+        c, url = item
+        dest = os.path.join(FT, f"{c['citing_paper_id']}.pdf")
+        ok, info = fetch_pdf(url, dest)
+        return c, url, ok, info, dest
 
-    tasks = []
-    corpus = {c["doi"].lower(): c for c in
-              json.load(open(os.path.join(DATA, "corpus_verified.json"), encoding="utf-8")) if c.get("doi")}
-    for wi, w in enumerate(works, 1):
-        # 被引论文第一作者姓氏，用于"片段缺失时的扩展定位"
-        cr = corpus.get((w.get("doi") or "").lower()) or {}
-        fam = ""
-        if cr.get("cr_authors"):
-            fam = (cr["cr_authors"][0] or "").split()[-1]
-        citers = ctx[w["paper_id"]]["citations"]
-        cand = []
-        for c in citers:
-            o = oa.get(c["citing_paper_id"]) or {}
-            if not o.get("oa_pdf"):
-                continue
-            url = rewrite_url(o["oa_pdf"], o.get("arxiv_id"), c.get("citing_doi"))
-            if not url:
-                continue
-            cand.append((c, url))
-
-        def rank(item):
-            c, _ = item
-            x = cls.get(c["citing_paper_id"]) or {}
-            fam = bool(x.get("famous_author") and x.get("famous_verified") and not x.get("self_citation"))
-            return (not fam, not c.get("is_influential"), -(c.get("citing_year") or 0))
-
-        cand.sort(key=rank)
-        for c, url in cand[:CAP]:
-            tasks.append({"work": f"W{wi}", "work_title": w["title"], "work_doi": w["doi"],
-                          "work_first_author": fam, "citing_paper_id": c["citing_paper_id"],
-                          "citing_doi": c.get("citing_doi"), "citing_title": c["citing_title"],
-                          "citing_year": c.get("citing_year"), "citing_authors": c["citing_authors"],
-                          "contexts": c["contexts"], "intents": c["intents"],
-                          "is_influential": c["is_influential"], "oa_pdf": oa[c["citing_paper_id"]]["oa_pdf"],
-                          "fetch_url": url, "arxiv_id": oa[c["citing_paper_id"]].get("arxiv_id")})
-    print(f"待核查引用论文 {len(tasks)} 篇（每篇代表作上限 {CAP}）", flush=True)
-
-    # 断点续跑：已核查过的 (代表作, 引用论文) 直接复用，不重复下载
-    prev = {}
-    if os.path.exists(OUT):
-        for r in json.load(open(OUT, encoding="utf-8")):
-            if r.get("status") in ("checked", "checked_no_match", "no_match"):
-                prev[(r["work"], r["citing_paper_id"])] = r
-    if prev:
-        print(f"复用已有核查记录 {len(prev)} 条（只补跑新增条目）", flush=True)
-    tasks = [t for t in tasks if (t["work"], t["citing_paper_id"]) not in prev]
-
-    def dl(t):
-        dest = os.path.join(FT, f"{t['citing_paper_id']}.pdf")
-        ok, info = fetch_pdf(t["fetch_url"], dest)
-        return ok, info, dest
-
-    results = []
-    done = 0
+    recs = []
     with ThreadPoolExecutor(max_workers=8) as ex:
-        futs = {ex.submit(dl, t): t for t in tasks}
+        futs = {ex.submit(dl, it): it for it in batch}
         for fut in as_completed(futs):
-            t = futs[fut]
-            ok, info, dest = fut.result()
-            done += 1
-            if done % 20 == 0:
-                print(f"  进度 {done}/{len(tasks)}", flush=True)
-            rec = {k: t[k] for k in ("work", "work_title", "work_doi", "citing_paper_id", "citing_doi",
-                                     "citing_title", "citing_year", "citing_authors", "contexts",
-                                     "intents", "is_influential", "oa_pdf", "arxiv_id", "fetch_url")}
+            c, url, ok, info, dest = fut.result()
+            rec = {"work": work, "work_title": w["title"], "work_doi": w["doi"],
+                   "citing_paper_id": c["citing_paper_id"], "citing_doi": c.get("citing_doi"),
+                   "citing_title": c["citing_title"], "citing_year": c.get("citing_year"),
+                   "citing_authors": c.get("citing_authors"), "contexts": c["contexts"],
+                   "intents": c["intents"], "is_influential": c["is_influential"],
+                   "oa_pdf": (oa_global.get(c["citing_paper_id"]) or {}).get("oa_pdf"),
+                   "arxiv_id": (oa_global.get(c["citing_paper_id"]) or {}).get("arxiv_id"),
+                   "fetch_url": url}
             if not ok:
                 rec.update(status="download_failed", error=info, match="none", page=None,
                            section="", quote="", window="", text_file=None)
-                results.append(rec)
+                recs.append(rec)
                 continue
             try:
                 text_raw, offsets = extract(dest)
                 text = norm_space(text_raw)
-                mtype, pos = locate(text, t["contexts"], t.get("work_first_author") or "")
+                mtype, pos = locate(text, c["contexts"], fam)
+                sent, mk = "", False
+                if pos >= 0:
+                    try:
+                        import step9b_refine_sentences as sb
+                        sent = sb.sentence_around(text, pos)[:600]
+                        mk = sb.has_marker(sent, fam)
+                    except Exception:
+                        sent = text[max(0, pos - 200):pos + 200]
                 rec.update(status="checked" if mtype != "none" else "checked_no_match",
                            match=mtype,
                            page=page_of(offsets, pos) if pos >= 0 else None,
                            section=section_of(text, pos) if pos >= 0 else "",
                            quote=(text[pos:pos + 400] if pos >= 0 else ""),
                            window=(text[max(0, pos - 350):pos + 350] if pos >= 0 else ""),
-                           text_file=f"fulltext/{t['citing_paper_id']}.txt")
-                open(os.path.join(FT, f"{t['citing_paper_id']}.txt"), "w", encoding="utf-8").write(text)
+                           sentence=sent, has_marker=mk,
+                           text_file=f"fulltext/{c['citing_paper_id']}.txt")
+                open(os.path.join(FT, f"{c['citing_paper_id']}.txt"), "w", encoding="utf-8").write(text)
                 os.remove(dest)
             except Exception as e:
                 rec.update(status="parse_failed", error=f"{type(e).__name__}: {e}", match="none",
                            page=None, section="", quote="", window="", text_file=None)
-            results.append(rec)
+            recs.append(rec)
+    return recs
 
-    results = list(prev.values()) + results   # 旧记录 + 本次新增
-    json.dump(results, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+def main():
+    os.makedirs(FT, exist_ok=True)
+    works = json.load(open(os.path.join(DATA, "works_selected.json"), encoding="utf-8"))["selected"]
+    ctx = {r["paper_id"]: r for r in json.load(open(os.path.join(DATA, "contexts.json"), encoding="utf-8"))}
+    global oa_global
+    oa_global = {c["citing_paper_id"]: c for c in
+                 json.load(open(os.path.join(DATA, "citing_oa.json"), encoding="utf-8"))
+                 if c.get("citing_paper_id")}
+    cls = {x["citing_paper_id"]: x for x in
+           json.load(open(os.path.join(HERE, "..", "results", "citations_classified.json"), encoding="utf-8"))
+           if x.get("citing_paper_id")}
+    corpus = {c["doi"].lower(): c for c in
+              json.load(open(os.path.join(DATA, "corpus_verified.json"), encoding="utf-8")) if c.get("doi")}
+
+    from step10_build_evidence import role_rules
+    POS = {"method_adopt", "method_extend", "praise"}
+
+    def is_pos(rec):
+        # 与 step9b/step10 口径一致：只看命中句，且该句必须含引用标记
+        if rec.get("has_marker") is False:
+            return False
+        sent = rec.get("sentence") or rec.get("window") or rec.get("quote") or ""
+        return role_rules(sent) in POS
+
+    prev = {}
+    if os.path.exists(OUT):
+        for r in json.load(open(OUT, encoding="utf-8")):
+            if r.get("status") in ("checked", "checked_no_match", "no_match"):
+                prev[(r["work"], r["citing_paper_id"])] = r
+    print(f"复用已有核查记录 {len(prev)} 条", flush=True)
+
+    def save():
+        json.dump(list(prev.values()), open(OUT, "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=1)
+
+    for wi, w in enumerate(works, 1):
+        work = f"W{wi}"
+        cr = corpus.get((w.get("doi") or "").lower()) or {}
+        fam = (cr["cr_authors"][0] or "").split()[-1] if cr.get("cr_authors") else ""
+        citers = ctx[w["paper_id"]]["citations"]
+        cand = []
+        for c in citers:
+            o = oa_global.get(c["citing_paper_id"]) or {}
+            if not o.get("oa_pdf"):
+                continue
+            url = rewrite_url(o["oa_pdf"], o.get("arxiv_id"), c.get("citing_doi"))
+            if url:
+                cand.append((c, url))
+
+        def rank(item):
+            c, _ = item
+            x = cls.get(c["citing_paper_id"]) or {}
+            famous = bool(x.get("famous_author") and x.get("famous_verified") and not x.get("self_citation"))
+            return (not famous, not c.get("is_influential"), -(c.get("citing_year") or 0))
+
+        cand.sort(key=rank)
+        done = {pid for (wk, pid) in prev if wk == work}
+        pos = sum(1 for (wk, pid), rec in prev.items() if wk == work and is_pos(rec))
+        todo = [(c, u) for (c, u) in cand if c["citing_paper_id"] not in done]
+        total = len(done)
+        print(f"[{work}] 已有 {len(done)} 条 / 正向 {pos}；本轮可查 {len(todo)} 条", flush=True)
+
+        idx = 0
+        while idx < len(todo) and pos < MIN_POS:
+            batch = todo[idx:idx + CAP]
+            idx += len(batch)
+            recs = check_batch(batch, work, w, fam)
+            for rec in recs:
+                prev[(work, rec["citing_paper_id"])] = rec
+                if is_pos(rec):
+                    pos += 1
+            total += len(recs)
+            save()
+            print(f"[{work}] 已查 {total} 条，正向 {pos}/{MIN_POS}", flush=True)
+
+        print(f"[{work}] 结束：共查 {total} 条，正向 {pos} 条"
+              + ("（达到目标）" if pos >= MIN_POS else "（引用已遍历完）"), flush=True)
+
     from collections import Counter
-    print("\n状态:", Counter(r["status"] for r in results))
-    print("命中:", Counter(r["match"] for r in results))
+    res = list(prev.values())
+    print("\n状态:", Counter(r["status"] for r in res))
+    print("命中:", Counter(r["match"] for r in res))
+    print(f"每篇代表作核查数: {Counter(r['work'] for r in res)}")
 
 
 if __name__ == "__main__":

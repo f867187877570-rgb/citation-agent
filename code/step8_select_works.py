@@ -19,7 +19,7 @@ DATA = os.path.join(HERE, "..", "data")
 
 MIN_CITES = 60
 MIN_OA = 15
-TOP_K = 8
+TOP_K = 12
 
 
 def norm(t):

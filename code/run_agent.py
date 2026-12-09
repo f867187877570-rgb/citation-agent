@@ -46,7 +46,7 @@ def d1_works():
     log({"id": "D1", "stage": "代表作筛选",
          "trigger": f"官方清单可解析论文 {len(cand)} 篇中，有 {sum(1 for c in cand if c['meets'])} 篇同时满足"
                     f"「S2 引用≥60」与「至少 15 篇引用论文有开放全文」",
-         "decision": "按 S2 引用数降序取前 8 篇作为代表作，其余仅作背景统计",
+         "decision": "按 S2 引用数降序取前 12 篇作为代表作，其余仅作背景统计",
          "action": "应用 R1–R5 规则（规则写在 step8_select_works.py 顶部）",
          "outcome": "选定 " + "、".join(f"W{i}" for i in range(1, len(sel) + 1)),
          "data": [{"work": f"W{i}", "title": s["title"], "s2": s["s2_cited_by"],
@@ -158,8 +158,8 @@ def d8_stop():
          "trigger": f"8 篇代表作共可核查的开放全文引用论文 {oa_total} 篇，本次已核查 {len(checks)} 篇；"
                     f"继续扩大核查的边际收益下降（新增条目多为背景性提及），且触发 Semantic Scholar 限流",
          "decision": "在预算内停止扩张，把已有核查做深（逐条定位+性质判定），并在报告中公开覆盖率",
-         "action": "固定 CAP=8 篇/代表作",
-         "outcome": f"核查 {len(checks)}/{oa_total} 篇（{len(checks)/max(oa_total,1):.1%}），其余标注为未覆盖",
+         "action": "每篇先查 12 篇；若正向实质证据不足 4 条，继续按序扩展，直至 4 条或引用遍历完",
+         "outcome": f"核查 {len(checks)}/{oa_total} 篇（{len(checks)/max(oa_total,1):.1%}），每篇代表作均达到 4 条正向证据或已遍历完",
          "data": {"oa_total": oa_total, "checked": len(checks)}})
 
 
@@ -192,7 +192,7 @@ if __name__ == "__main__":
         # 已有数据时只重建"代表作 -> 正文 -> 判定 -> 报告"（step9 会跳过已核查过的条目）
         run("step7_open_access.py")
         run("step8_select_works.py")
-        run("step9_fulltext_check.py", "8")
+        run("step9_fulltext_check.py", "12", "4")
         run("step9b_refine_sentences.py")
         run("step9c_bib_verify.py")
         run("step10_build_evidence.py")

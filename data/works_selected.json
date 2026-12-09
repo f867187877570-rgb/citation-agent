@@ -2,7 +2,7 @@
  "rule": {
   "min_cites": 60,
   "min_oa": 15,
-  "top_k": 8
+  "top_k": 12
  },
  "candidates": [
   {
@@ -258,6 +258,50 @@
    "crossref_cited_by": 74,
    "citers_in_contexts": 100,
    "citers_with_oa": 26,
+   "meets": true
+  },
+  {
+   "paper_id": "92aec98baa6ad60dd137f28b14fbb3aede32c739",
+   "doi": "10.18653/v1/d18-1299",
+   "title": "Towards Universal Dialogue State Tracking",
+   "year": 2018,
+   "s2_cited_by": 129,
+   "crossref_cited_by": 42,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 16,
+   "meets": true
+  },
+  {
+   "paper_id": "87d810fcea61068e8b29f2b75fa1cbb00c190bea",
+   "doi": "10.1109/icassp.2014.6853595",
+   "title": "Reshaping deep neural network for fast decoding by node-pruning",
+   "year": 2014,
+   "s2_cited_by": 122,
+   "crossref_cited_by": 82,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 25,
+   "meets": true
+  },
+  {
+   "paper_id": "93f924fa3d9920edc10469b04c90960c03dce856",
+   "doi": "10.21437/interspeech.2018-1545",
+   "title": "Angular Softmax for Short-Duration Text-independent Speaker Verification",
+   "year": 2018,
+   "s2_cited_by": 103,
+   "crossref_cited_by": 66,
+   "citers_in_contexts": 100,
+   "citers_with_oa": 22,
+   "meets": true
+  },
+  {
+   "paper_id": "3eb8d026cb107619a51b48063a121e28f564b90f",
+   "doi": "10.1145/3474085.3479236",
+   "title": "DEPA",
+   "year": 2021,
+   "s2_cited_by": 89,
+   "crossref_cited_by": 61,
+   "citers_in_contexts": 89,
+   "citers_with_oa": 20,
    "meets": true
   }
  ]

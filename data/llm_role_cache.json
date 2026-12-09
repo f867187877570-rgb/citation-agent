@@ -138,5 +138,370 @@
   "role": "background",
   "evidence": "SchemaGraphSQL [37] and LGESQL [38] store schemas in a graph database and retrieve relevant sub-schemas from it.",
   "reason": "仅将LGESQL作为相关工作罗列，交代其做法，未采用、扩展或对比。"
+ },
+ "W1|669a3acb96562533da978c2ad54799eaa21b3193": {
+  "role": "background",
+  "evidence": "The partially observable Markov decision process (POMDP) provides a well-founded framework for statistical DM [1], [2].",
+  "reason": "该片段仅将POMDP作为统计对话管理的框架背景进行罗列引用，未说明采用、扩展或对比其具体方法。"
+ },
+ "W1|870401fd35f09777645cc66977353e85b357a468": {
+  "role": "background",
+  "evidence": "Typically, a dialog state can be factored into a number of simple discrete components that are extracted from distinct sources, such as a dialog goal, a set of user’s inputs and a dialog history [15].",
+  "reason": "引用该工作作为对话状态可分解为若干离散组件的背景性陈述，未表明采用、扩展或对比其方法。"
+ },
+ "W1|0e5b1793f03c00fe71c3d6be55e5e3ea34f05e63": {
+  "role": "background",
+  "evidence": "Hence, the development of dialogue systems is essential for ensuring the smooth progression of conversations (Young et al.",
+  "reason": "仅作为背景引用支持对话系统发展重要性的陈述，未采用其方法或作对比。"
+ },
+ "W1|1436c8a57c6154e05219dcb465667cddba1ae106": {
+  "role": "method_adopt",
+  "evidence": "our statistical dialogue manager (Young et al.",
+  "reason": "引用者将 Young 等人的对话管理器作为自己系统的统计对话管理器使用，属于采用其方法/框架。"
+ },
+ "W2|5a7f3f0fdbdc29fddc7a41098ee8bbc3f7cfd1a1": {
+  "role": "background",
+  "evidence": "They are similar in spirit to those studied more recently by [31, 30, 51, 32, 33].",
+  "reason": "仅将相关研究并列提及作背景，未说明采用、改进或对比。"
+ },
+ "W3|ccefeda5b514198a3c1d6c3790dab823c7250d21": {
+  "role": "background",
+  "evidence": "The grammars can be designed for complex syntax, and be applied for various logical form languages [44, 45, 46, 38, 47, 48, 49, 50].",
+  "reason": "该片段仅将包括被引论文在内的多篇文献作为语法可适用于多种逻辑形式语言的背景性罗列，未说明采用、扩展或对比。"
+ },
+ "W3|9f9154b97afd7d7831ff0e571dca248de835ad5b": {
+  "role": "background",
+  "evidence": "Many machine learning-based approaches treat the NL2SQL problem as a Seq2seq translation task and leverage the encoder-decoder architecture",
+  "reason": "该片段仅将包括被引论文在内的多项工作作为相关工作背景罗列，未说明具体采用、改进或对比。"
+ },
+ "W3|f63a93189c7454fd26d65cfd5a706002b78e8cfa": {
+  "role": "background",
+  "evidence": "On one hand, there are methods focused on Schema Linking analysis, which emphasize the modeling and parsing of relationships between schema items, such as LGESQL[4], S2SQL[5], RESDSQL[6], etc.",
+  "reason": "该片段仅在相关工作罗列中将LGESQL作为Schema Linking分析方法的例子提及，未涉及采用、改进或对比。"
+ },
+ "W3|3265df2c0bdf3a0d68e498fcb38fad6199399b6a": {
+  "role": "baseline",
+  "evidence": "the corresponding translation results of the translation model LGESQL [11]",
+  "reason": "仅展示LGESQL的翻译结果作为示例/对比，未采用或扩展其方法。"
+ },
+ "W3|aeaf7936aa6c16580244cb4f315b3387d0d6a7e2": {
+  "role": "unknown",
+  "evidence": "Cao, R.",
+  "reason": "片段仅为作者姓名，无法判断对该论文的具体使用方式。"
+ },
+ "W4|6dd08b5730ac1b36c53e8f8139cb48c09ae4deda": {
+  "role": "background",
+  "evidence": "Researchers have proposed different architectures [1, 2, 3, 4, 5] to encode speaker information",
+  "reason": "该片段仅将所引论文作为相关架构工作罗列，属于背景交代，未说明采用、扩展或对比。"
+ },
+ "W4|f345fc02055ce7ae8af37055777afa9b117eed57": {
+  "role": "background",
+  "evidence": "Liu and Y.",
+  "reason": "仅出现作者姓名引用，无上下文说明采用、扩展、对比或评价，属于相关工作罗列或背景交代。"
+ },
+ "W4|81bf9cb43fc39faa81226d3081142a8536d6b0d3": {
+  "role": "background",
+  "evidence": "In recent years, the thriving of deep neural network (DNN) has led to great success of speaker verification systems [1].",
+  "reason": "该片段仅将引用文献作为DNN推动说话人验证领域发展的背景性罗列，未涉及具体方法采用、改进或对比。"
+ },
+ "W4|d7efaa081082663b145a941a422451b836f4a138": {
+  "role": "background",
+  "evidence": "Liu and Y.",
+  "reason": "片段仅为作者姓名引用，无上下文表明采用、扩展、对比或评价，属相关工作罗列。"
+ },
+ "W5|ef5da915313a099c405e9f59bd14257406a5e072": {
+  "role": "method_adopt",
+  "evidence": "F(·) represents the ECAPA-TDNN feature extractor, optimized using the additive angular margin loss [6].",
+  "reason": "引用者直接采用被引论文的加性角度间隔损失来优化其ECAPA-TDNN特征提取器。"
+ },
+ "W5|a83efd32be75023d1fafb181fc0fbb5a841d4f3c": {
+  "role": "background",
+  "evidence": "Xiang et al., “Margin matters: Towards more discriminative deep neural network embeddings for speaker recognition,” in 2019 AsiaPacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC).",
+  "reason": "片段仅为参考文献条目，无上下文说明具体使用方式，属相关工作罗列。"
+ },
+ "W5|3631e72dea2d0caed86ffa14770863187b5c879e": {
+  "role": "method_adopt",
+  "evidence": "All models were trained with AAM-softmax [31,32], with a margin of 0.2 and softmax prescaling of 30.",
+  "reason": "引用者采用被引论文的AAM-softmax损失（含margin与prescaling设置）来训练自己的模型。"
+ },
+ "W5|983dbd7f8eaad9ef02ee3053bfc9b3c59333dfe9": {
+  "role": "method_adopt",
+  "evidence": "The additive angular margin softmax (AAM-Softmax) [51] was employed to discriminate speakers",
+  "reason": "引用者在自己系统中直接采用了被引论文提出的AAM-Softmax方法并给出具体参数。"
+ },
+ "W5|b8a90f3216eea3b63e525a06a02b0756858c7ad9": {
+  "role": "background",
+  "evidence": "researchers explored various neural network architectures [1, 2, 3, 4], experimented with diverse loss functions [5, 6, 7, 8]",
+  "reason": "该片段仅将包括被引论文在内的文献作为相关工作背景罗列，未说明具体采用或对比。"
+ },
+ "W5|1c2a6ed49025f7e614f0c50b2623f40c898eca8c": {
+  "role": "method_adopt",
+  "evidence": "Our model is trained by optimizing a multi-task objective composed of four additive angular margin (AAM) loss terms [22]",
+  "reason": "引用者直接采用被引论文的AAM损失作为自己模型的训练目标。"
+ },
+ "W5|51720af1ab5b05a4870542dbdeb2618c15a4fbec": {
+  "role": "method_adopt",
+  "evidence": "all systems are trained using Additive Angular Margin (AAM) loss [51], [52]",
+  "reason": "引用者在自己系统的预训练中采用了被引论文的AAM损失方法。"
+ },
+ "W5|9bc3f4f3310480289c1d31e8244ab8ffa8cc6829": {
+  "role": "background",
+  "evidence": "different margin-based variants [20, 21], such as A-softmax [22, 23], AM-softmax [24] and AAM-softmax [25]",
+  "reason": "仅将引用文献作为margin-based变体在相关工作中罗列，未说明采用或对比。"
+ },
+ "W5|7c92784e557ec0516b7142c4b3c0bb5a8c60af92": {
+  "role": "method_adopt",
+  "evidence": "The model was trained using the additive angular margin Softmax (AAM-Softmax) loss [25].",
+  "reason": "引用者直接采用被引论文提出的AAM-Softmax损失来训练自己的模型。"
+ },
+ "W5|85ca4cae0855537e306dad35e6685c1a96295fa5": {
+  "role": "method_adopt",
+  "evidence": "We first use additive margin softmax (AM-Softmax) [17] loss to reduce the intra-class variation and increase the inter-class difference [17, 18].",
+  "reason": "引用者直接采用被引论文的AM-Softmax损失用于自己的说话人验证系统。"
+ },
+ "W5|f120149d56ef9e45658cbabcfdf78c73e3e6b4fb": {
+  "role": "background",
+  "evidence": "However, its popularity waned with the advent of more advanced embedding networks (Xiang et al., 2019).",
+  "reason": "该句仅以引用交代嵌入网络演进背景，未采用、扩展或评价其方法。"
+ },
+ "W5|6dd08b5730ac1b36c53e8f8139cb48c09ae4deda": {
+  "role": "background",
+  "evidence": "Researchers have proposed different architectures [1, 2, 3, 4, 5] to encode speaker information and designed different kinds of supervised loss functions [6, 7, 8]",
+  "reason": "该片段仅将相关论文作为相关工作罗列，未说明具体采用、扩展或对比。"
+ },
+ "W6|25790052ffebe71ed72a6ff3ade2eb43db8557d2": {
+  "role": "background",
+  "evidence": "some of the variants of well known machine learning algorithms, such as decision tree [40], logistic regression [41], SVM [42] and k-nearest neighbour [43] are tested",
+  "reason": "仅将k近邻作为所测试的机器学习算法之一罗列引用，属相关工作/背景交代，未说明采用其具体方法。"
+ },
+ "W7|5db7d2b1b537fa5eea0108fac477677448531d0d": {
+  "role": "background",
+  "evidence": "dialogue state tracking (DST) (Xu et al., 2020; Chen et al., 2020c)",
+  "reason": "仅在罗列流水线TOD系统各模块的相关工作时引用该文作为DST的代表文献，属背景交代。"
+ },
+ "W7|50316d6bb1b251f3fb31ac2a12092ccbafcceea7": {
+  "role": "background",
+  "evidence": "SST (Chen et al., 2020), GCDST (Wu et al., 2020b), and CSFN-DST (Zhu et al., 2020) were employed to provide rich information to the encoder by using the schema graph as an extra feature.",
+  "reason": "片段仅罗列相关工作及其做法，属背景交代，未表明采用、改进或对比。"
+ },
+ "W8|c725e8b397416a51ab65c1be25b9a94fd318056d": {
+  "role": "background",
+  "evidence": "[17] Kai Yu and Steve Young, “Continuous F0 modeling for HMM based statistical parametric speech synthesis,” IEEE Transactions on Audio, Speech and Language Processing, vol.",
+  "reason": "片段仅为参考文献条目，无使用方式说明，属背景引用。"
+ },
+ "W8|a15725aa22a0ca8e4432f0fbec63789ec7f72dda": {
+  "role": "method_adopt",
+  "evidence": "Figure 2 shows the equivalent dynamic Bayesian network (DBN) for such an HMM [59].",
+  "reason": "引用[59]用于说明所采用HMM的等价DBN结构，属于采用其模型框架。"
+ },
+ "W9|5db7d2b1b537fa5eea0108fac477677448531d0d": {
+  "role": "baseline",
+  "evidence": "Compared Model JGA MultiWOZ 2.0 2.1 ... DST-Picklist (Zhang et al., 2020a) 53.30",
+  "reason": "被引论文作为对比表格中的基线模型列出，仅用于性能比较。"
+ },
+ "W9|6c34bc3207c6be98b618a8c33ad6b6c8778d91a8": {
+  "role": "background",
+  "evidence": "2017; Ren et al.",
+  "reason": "片段仅为相关工作引用中的作者年份罗列，无采用、扩展、对比或评价信息。"
+ },
+ "W9|ec24a0731fb437323e90680e803533326b05c861": {
+  "role": "background",
+  "evidence": "many neural network based approaches have been proposed for the task of DST [2, 3, 4, 5, 6, 7, 8, 9]",
+  "reason": "仅将包括被引论文在内的多项工作作为DST领域神经网络方法的背景罗列，未说明采用、改进或对比。"
+ },
+ "W9|f3bb4b4799f895e34a807cf5c263af3679b43a22": {
+  "role": "background",
+  "evidence": "2017; Zhong, Xiong, and Socher 2018; Ren et al.",
+  "reason": "该片段仅为相关工作引用罗列，未说明具体采用、扩展或对比方式。"
+ },
+ "W10|895d2fbb7f8d77a71c5c300ba1173c2193f00e7e": {
+  "role": "background",
+  "evidence": "In general, compression works better on networks with sparse weights or with most weights near zero [13], [14].",
+  "reason": "仅将两篇文献作为支持压缩效果一般性论断的并列引用，属背景交代，未采用或评价其具体方法。"
+ },
+ "W10|1a563e2f64f274eea66f90ac4f73719b0efc7592": {
+  "role": "background",
+  "evidence": "He et al., in [11], used entropy and input and output norm as well as SVD for node selection.",
+  "reason": "仅客观转述被引论文所用方法，属于相关工作背景介绍，未表明采用、扩展或对比。"
+ },
+ "W10|b866252f0cad3795c110641bf5d12815ec7883a1": {
+  "role": "background",
+  "evidence": "Several techniques have been proposed to reduce the computational load and memory storage of ANNs by reducing the number of parameters",
+  "reason": "该片段仅将包括被引论文在内的多项工作作为减少参数量的相关技术罗列，属背景交代，未说明具体采用或对比。"
+ },
+ "W10|23f8354eeaf03391fbdeab0e9df551259d49ad66": {
+  "role": "background",
+  "evidence": "such as weight compression and pruning [21], weight quantization [22], [23], neuron pruning [5], [8], [9]",
+  "reason": "仅在相关工作罗列中作为神经元剪枝的文献引用，未采用或评价其方法。"
+ },
+ "W10|a6b9b2ac49c36c6e07b8b2863e053b2ad9eedb4c": {
+  "role": "background",
+  "evidence": "see also [27]",
+  "reason": "仅以“see also”将[27]作为相关文献附带引用，未说明采用、改进或对比其方法。"
+ },
+ "W10|02e642dd5b2e5bd80b5a5e43a442ef1135e1606f": {
+  "role": "background",
+  "evidence": "Node pruning (He et al., 2014), weight matrix decomposition (Xue et al., 2013), and filter separation (Bhattacharya and Lane, 2016) are complementary ways to create sparser DNNs with reduced computing requirements.",
+  "reason": "该片段仅在相关工作罗列中将节点剪枝作为创建稀疏DNN的互补方法之一提及，未采用或扩展其方法。"
+ },
+ "W10|4f8b984f97de6df83cf80ff6f34ecef066e43c59": {
+  "role": "background",
+  "evidence": "The common strategies for lightweight SR networks include network pruning [15, 36, 58]",
+  "reason": "仅在相关工作罗列中将该论文作为网络剪枝策略的引用，未采用或评价其方法。"
+ },
+ "W10|a486f16bcebd395db4e199586e7d8109edfeabe0": {
+  "role": "background",
+  "evidence": "Similar to He et al.",
+  "reason": "仅以“Similar to He et al.”作类比性提及，未说明采用其方法、数据或作基线，属背景性引用。"
+ },
+ "W10|d0985e382df15e5839c99b5f658f7a9de6250861": {
+  "role": "background",
+  "evidence": "He et al.38 prunes neurons by utilizing their activation entropy.",
+  "reason": "仅客观转述该工作的剪枝做法，属于相关工作背景交代，未表明采用、扩展或对比。"
+ },
+ "W11|5a3b43dc316363579d6b185323431757c2b36207": {
+  "role": "background",
+  "evidence": "angular softmax losses (Liu et al., 2017; Wang et al., 2018a; Deng et al., 2019; Huang et al., 2018; Liu et al., 2019; Yu et al., 2019; Fathullah et al., 2020) has been used to train speaker embeddings",
+  "reason": "该引用仅作为相关工作罗列，将角softmax损失列为训练说话人嵌入的已有方法之一，未表明采用、扩展或对比。"
+ },
+ "W11|41857ba53c1aa1691ade4db07628d53d1cca997c": {
+  "role": "background",
+  "evidence": "One prominent advancement is the use of learnable dictionary encoding (LDE) [19] and angular softmax [20] for speaker recognition",
+  "reason": "仅作为相关工作背景罗列提及角softmax用于说话人识别，未说明采用其方法。"
+ },
+ "W11|1dc5a5fb6e105b96bb5f5c2c0f5310d473dfe963": {
+  "role": "background",
+  "evidence": "All of these have been reported to perform well on multiple ASV benchmark datasets [16], [20], [21], [19]",
+  "reason": "仅罗列相关工作并说明其在基准数据集上表现良好，作为背景交代，未采用其方法。"
+ },
+ "W11|0820e3ad0526beb625cf33d42ff0329689323014": {
+  "role": "background",
+  "evidence": "such as i-vector [60], x-vector [61], dvector [62], and other similar feature representations [63]",
+  "reason": "仅将所引论文作为说话人嵌入表示的示例罗列，属背景交代，未采用其方法。"
+ },
+ "W11|81bf9cb43fc39faa81226d3081142a8536d6b0d3": {
+  "role": "background",
+  "evidence": "different loss functions [8, 9, 10, 11, 12]",
+  "reason": "该片段仅在相关工作罗列中把被引论文作为损失函数类工作之一引用，未说明具体采用或改进。"
+ },
+ "W11|a83efd32be75023d1fafb181fc0fbb5a841d4f3c": {
+  "role": "background",
+  "evidence": "Huang et al., “Angular softmax for short-duration text-independent speaker verification.” in Interspeech, 2018, pp.",
+  "reason": "仅为参考文献罗列，无采用、改进、对比或评价信息。"
+ },
+ "W11|d61849a7345e27f1050d3a0499acc9f297e5055f": {
+  "role": "unknown",
+  "evidence": "Huang et al.",
+  "reason": "片段仅为作者引用标记，未说明对该论文方法、数据或结论的具体使用方式。"
+ },
+ "W11|a634725383b7fd7ea89b509d910577bb9f3017ce": {
+  "role": "background",
+  "evidence": "Angular and triplet losses [2, 3, 4, 5] have been used to train the speaker embedding extractor DNN",
+  "reason": "仅将包括被引论文在内的多篇工作作为相关方法罗列，交代角损失与三元组损失用于训练说话人嵌入提取器的背景，未表明采用、扩展或对比。"
+ },
+ "W11|c0598983ab1e2f00154ae13d294c38ef0350e4fe": {
+  "role": "background",
+  "evidence": "advanced classification-based losses, such as center loss [36] and angular softmax (A-Softmax) loss [37], are applied to SV [18], [19]",
+  "reason": "仅作为相关工作罗列提及A-Softmax损失被用于SV，未说明本文采用或改进。"
+ },
+ "W12|45d90284e6879710474b2abef83977b5ae866d93": {
+  "role": "unknown",
+  "evidence": "Zhang et al.",
+  "reason": "片段仅为作者引用，未说明采用、扩展、对比或评价等使用方式。"
+ },
+ "W12|fe1bcb432afd02c8bd621fc4b59f079c57f08f1a": {
+  "role": "background",
+  "evidence": "depression detection (Zhang et al., 2021)",
+  "reason": "该片段仅将DEPA作为预训练模型迁移至下游任务的示例文献罗列，属相关工作背景交代，未说明具体采用其方法。"
+ },
+ "W12|32becd7378248d69de1374494e1286b2af7e220e": {
+  "role": "background",
+  "evidence": "considering the usage of MFCC in existing speech-based depression detection works [70,71]",
+  "reason": "引用[70,71]仅作为MFCC在语音抑郁检测中已有使用的相关工作背景，未采用其方法或作基线。"
+ },
+ "W12|20c18448bcfc5176157c18266a169dc649b1f0ed": {
+  "role": "background",
+  "evidence": "This corroborates with the improved performance achieved by appending different downstream layers to the temporal representation, such as 1D CNNs ([43]) and RNNs ([44]).",
+  "reason": "仅将[43]作为相关工作中支持时序表示可附加下游层提升性能的文献罗列，未采用其方法。"
+ },
+ "W1|5f390383dda4ad7018d36e5a9b5d6e424debe1c8": {
+  "role": "background",
+  "evidence": "To tackle the challenge of representing the dialogue state, Young et al.",
+  "reason": "片段仅以“Young et al.”引出对话状态表示问题，属于相关工作或背景交代，未说明采用、扩展或对比其方法。"
+ },
+ "W1|49b8ba8159213ae2f2d5f16393218a84d923cb0d": {
+  "role": "background",
+  "evidence": "keeps track of the user’s goal over the continuation of a conversation as part of a dialogue state (DS) (Young et al., 2010)",
+  "reason": "引用该工作仅用于交代对话状态跟踪任务的背景定义，未采用其方法或作对比。"
+ },
+ "W1|2e4ddd75d4de91402d4705ba4f186214deb67790": {
+  "role": "background",
+  "evidence": "In some dialog models, hidden information was defined as one of the important factor (Young et al., 2007, 2010).",
+  "reason": "仅将引文作为背景提及隐藏信息在对话模型中的定义，未采用其方法或作对比。"
+ },
+ "W1|a0c40c5bf41c7bbb95014132d25f99ac15b2d0d9": {
+  "role": "background",
+  "evidence": "POMDP-based conversational systems [135, 142, 127, 143, 22] emerged as a strategy to cope with uncertainty",
+  "reason": "该片段仅在综述中将POMDP对话系统作为应对不确定性的一种策略进行背景性罗列，未表明采用、扩展或对比。"
+ },
+ "W1|92aec98baa6ad60dd137f28b14fbb3aede32c739": {
+  "role": "background",
+  "evidence": "generative statistical models (Thomson and Young, 2010; Young et al., 2010, 2013)",
+  "reason": "仅在相关工作罗列中作为生成式统计模型类别的引用，未说明采用、扩展或对比。"
+ },
+ "W1|fb69f1e1d2b25e5d6a43976370eaa3a0ab7c613d": {
+  "role": "negative",
+  "evidence": "it is assumed that user goals don’t change very much, that speech acts can be identified using intuition",
+  "reason": "引用者指出该工作依赖用户目标不变、凭直觉识别言语行为等假设，并称其仅边缘相关，属于指出缺陷。"
+ },
+ "W2|b3f038e0d21b9a448e80c552e7c986e973f106c0": {
+  "role": "background",
+  "evidence": "we used a convolutional neural network (CNN) based deep learning structure in this study because it guarantees an eﬀective abnormality detection performance even in various noisy environments [23–25]",
+  "reason": "引用[23–25]仅作为CNN在噪声环境下有效的背景支撑，未说明采用被引论文的具体方法。"
+ },
+ "W2|bba7c73400420f675a24c437464895654d2ca7cd": {
+  "role": "background",
+  "evidence": "Analyzing the noise robustness between different sequence discriminative training frameworks [59], [60], [61] and between different neural network architectures [62], [63], [64].",
+  "reason": "该片段仅将所引论文列为分析噪声鲁棒性的相关工作之一，未说明采用其方法、数据或作为基线。"
+ },
+ "W10|2fed24d251338d9a075342fa1059a660510c28ae": {
+  "role": "background",
+  "evidence": "Except for the edgelevel [26,27] and node-level [28] pruning that are usually applied in a fully connected network",
+  "reason": "仅在相关工作罗列中提及节点级剪枝[28]，未采用或评价其方法。"
+ },
+ "W3|7e55e13df71023f5ed02df1775cd2ca24b262192": {
+  "role": "background",
+  "evidence": "generation-based methods [19], [28], [29] used abstract syntax trees to decode the SQL query",
+  "reason": "仅将包括被引论文在内的多项工作作为生成式方法的代表进行背景罗列，未评价或采用其方法。"
+ },
+ "W4|5b434417411b644bf8c3c9593d124e378b3d9db5": {
+  "role": "background",
+  "evidence": "DNN has achieved an overall success in automatic speaker recognition [30,31].",
+  "reason": "仅作为背景交代DNN在说话人识别领域的成功，未涉及具体方法采用或对比。"
+ },
+ "W4|8ecff6041fe1a46503a783b8d5ef0280e097ee81": {
+  "role": "background",
+  "evidence": "Researchers have investigated integrating the phonetic information into the speaker modeling process, most of which follow the framelevel multi-task learning paradigm [14, 15].",
+  "reason": "仅将[14,15]作为相关工作罗列，交代将语音信息融入说话人建模的背景，未说明采用或对比。"
+ },
+ "W4|7a6cca046c5f5c48ec8336cb9e3129635c581323": {
+  "role": "background",
+  "evidence": "deep learning is capable of learning deep features from acoustic features, which are used in several speaker recognition tasks [5,8–11]",
+  "reason": "仅将引用论文作为深度特征用于说话人识别任务的相关工作罗列，未说明采用其方法。"
+ },
+ "W4|46dc81c3bfcb0a6048bd72ad4989ac8e45958af7": {
+  "role": "background",
+  "evidence": "the network is often trained to classify phrases, phonemes, speaker identities or their combination [20, 21]",
+  "reason": "该片段仅在相关工作综述中罗列训练目标类别并引用文献，未说明采用、改进或对比其方法。"
+ },
+ "W4|02a98583cde1e8478880856162f3884cfb78a963": {
+  "role": "background",
+  "evidence": "Furthermore, deep feature approaches apply neural networks for feature extraction [12].",
+  "reason": "仅作为相关工作背景罗列，概述深度特征方法使用神经网络提取特征，未表明采用、改进或对比。"
+ },
+ "W4|35a2dc0e3e195ecc76b67ae0034ca9692d1fb3cf": {
+  "role": "praise",
+  "evidence": "Thus, it often generates more reliable frame posteriors than GMM [14].",
+  "reason": "明确正面评价其生成更可靠的帧后验，但未说明采用其方法。"
  }
 }
