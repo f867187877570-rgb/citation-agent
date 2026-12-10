@@ -290,6 +290,35 @@ def main():
     L.append("完整轨迹（含时间戳与数据快照）见 `output/process/trace.jsonl`。")
     L.append("")
 
+    L.append("## 八、报告文本的来源")
+    L.append("")
+    L.append("本报告由 `step11_survey_report.py` 生成，正文没有让模型自由撰写段落。"
+             "逐段的来源可以分成六类：**格式输入**（运行参数或固定模板）、**数据截取**（字段原样引用）、"
+             "**统计汇总**（脚本计数）、**模板格式化**（数据填进固定句式）、"
+             "**规则/模型判定**（性质标签）、**记录转载**（决策轨迹）。具体对应关系如下：")
+    L.append("")
+    L.append("| 报告部分 | 来源类型 | 具体依据 |")
+    L.append("|---|---|---|")
+    L.append("| 标题、日期、调研对象、时间区间、来源与规则 | 格式输入 | 运行参数（target.py 与本次命令行参数）填入模板 |")
+    L.append("| 被引计数（S2/Crossref） | 数据截取 | `data/papers.json` 中 s2_cited_by、crossref_cited_by |")
+    L.append("| 核查篇数、定位成功/未定位/缺全文 | 统计汇总 | `data/fulltext_checks.json` 按 status 计数 |")
+    L.append("| 性质分布 | 统计汇总 | `output/evidence.json` 按 role 字段计数 |")
+    L.append("| 代表作清单表 | 数据截取 | `data/works_selected.json` 的标题、年份、引用数、可核查全文数 |")
+    L.append("| 单篇结论句（“找到/未找到正向证据”） | 模板格式化 | 由上表计数填入固定句式，不含自由生成 |")
+    L.append("| 证据条目的编号、标题、作者、年份、页码 | 数据截取 | evidence.json 的 evidence_id、citing_title、citing_authors、page |")
+    L.append("| 原文短引「」 | 数据截取 | PDF 正文经定位算法截取的 quote/sentence，逐字复制、不改写 |")
+    L.append("| 「已读但未计入正向」的条目与理由 | 模板格式化 + 规则 | 条目取自 evidence.json，理由按 role/match 套固定映射 |")
+    L.append("| 知名学者标注 | 规则判定 | Crossref 作者列表比对结果（famous_verified） |")
+    L.append("| 引用性质（方法采用/背景/…） | 规则 + 模型判定 | `step10` 先走措辞规则，判不出才调用 `deepseek-flash`，"
+             "只要求返回 JSON 角色标签；结果落盘 evidence.json |")
+    L.append("| 小结与结论 | 模板格式化 + 统计汇总 | 由各篇计数、排序生成，不引入模型生成的新论断 |")
+    L.append("| 局限与未知事项 | 格式输入 | 固定条目，数字按本次覆盖率填入 |")
+    L.append("| 决策轨迹 D1–D8 | 记录转载 | `output/process/trace.jsonl`，报告只做摘要转写 |")
+    L.append("| 附录字段说明 | 格式输入 | 固定文本 |")
+    L.append("")
+    L.append("> 一句话概括：**数字来自统计，句子来自模板，引文来自正文截取；"
+             "模型只参与给个别句子打性质标签，不参与撰写报告文字。**")
+    L.append("")
     L.append("## 附录：证据表使用说明")
     L.append("")
     L.append("`output/证据表.csv` 每行一条证据，字段含义：")
