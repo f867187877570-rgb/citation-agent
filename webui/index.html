@@ -222,15 +222,33 @@ function choose(c){
       </div>
 
       <div class="hint" style="margin-top:8px;font-weight:600">筛选规则（可多选，阈值可改）</div>
-      <div class="row" style="gap:14px;flex-wrap:wrap">
-        <label class="hint"><input type="checkbox" id="r1" checked> R1 可信来源</label>
-        <label class="hint"><input type="checkbox" id="r2" checked> R2 引用 ≥
-          <input id="pMinCites" type="number" min="0" max="100000" value="60" style="width:66px"></label>
-        <label class="hint"><input type="checkbox" id="r3" checked> R3 开放全文 ≥
-          <input id="pMinOA" type="number" min="0" max="10000" value="15" style="width:60px"></label>
-        <label class="hint"><input type="checkbox" id="r4" checked> R4 去重</label>
-        <label class="hint"><input type="checkbox" id="r5" checked> R5 取前
-          <input id="pTopK" type="number" min="1" max="30" value="12" style="width:56px"> 篇</label>
+      <div style="display:flex;flex-direction:column;gap:6px;margin:6px 0">
+        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
+          <input type="checkbox" id="r1" checked>
+          <span><b>R1 可信来源</b>：只保留导师官方论文清单与 Crossref 双重确认的论文；关掉后跳过 Crossref 回查，直接用解析出的 DOI。</span>
+        </label>
+        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
+          <input type="checkbox" id="r2" checked>
+          <span><b>R2 影响力门槛</b>：要求 S2 引用数 ≥
+            <input id="pMinCites" type="number" min="0" max="100000" value="60" style="width:66px">
+            次，保证有足够的后续引用可供核查；关掉则不设门槛。</span>
+        </label>
+        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
+          <input type="checkbox" id="r3" checked>
+          <span><b>R3 可核查性</b>：至少要有
+            <input id="pMinOA" type="number" min="0" max="10000" value="15" style="width:60px">
+            篇引用论文存在开放获取全文，否则正文核查无从谈起；关掉则不设门槛。</span>
+        </label>
+        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
+          <input type="checkbox" id="r4" checked>
+          <span><b>R4 去重</b>：同一主题的预印本与会议版只保留引用数最高的一版；关掉后重复版本可能同时入选。</span>
+        </label>
+        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
+          <input type="checkbox" id="r5" checked>
+          <span><b>R5 上限</b>：按 S2 引用数降序取前
+            <input id="pTopK" type="number" min="1" max="30" value="12" style="width:56px">
+            篇作为代表作，其余仅作背景统计；关掉则不设上限。</span>
+        </label>
       </div>
 
       <div class="hint" style="margin-top:8px">正文核查：每篇先查
