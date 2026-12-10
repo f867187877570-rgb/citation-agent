@@ -4,7 +4,6 @@ __pycache__/
 *.egg-info/
 .venv/
 venv/
-
 # ---- 运行时产物（可重新生成，不入库）----
 # 网络响应缓存（S2 / Crossref / OpenCitations），重跑会自动重建
 data/cache/
@@ -18,11 +17,9 @@ data/scicite/
 # 运行日志
 *.log
 **/server.log
-
 # ---- WebUI 运行时 ----
 webui/_payloads/
 webui/_srv_*.txt
-
 # ---- 临时文件 ----
 *.tmp
 *.bak
@@ -34,14 +31,14 @@ desktop.ini
 _srv_*.txt
 _chk*.js
 _rebuild_test.log
-
 # ---- 凭据（绝不入库）----
 .github_token
 *.token
 .env
 .env.*
-
 # WebUI 作者检索缓存（公开数据，避免重复请求）
 webui/_author_cache.json
-
 ~$*
+
+# 发布产物：由 scripts/publish_results.py 生成，不重复入库
+output/调研结果*/
