@@ -1,0 +1,14 @@
+{
+ "works": "12",
+ "top_k": "12",
+ "cap": "12",
+ "min_pos": "4",
+ "min_check": "12",
+ "from": "2002",
+ "to": "2026",
+ "sources": "s2,oc,crossref,oa",
+ "rules": "R1,R2,R3,R4,R5",
+ "min_cites": "60",
+ "min_oa": "15",
+ "budget": "0"
+}

@@ -54,6 +54,14 @@ def main():
     fam_pos = [e for e in pos_ev if e.get("famous_verified")]
     fam_all = [e for e in ev if e.get("famous_verified")]
 
+    meta_path = os.path.join(OUT, "process", "run_meta.json")
+    meta = json.load(open(meta_path, encoding="utf-8")) if os.path.exists(meta_path) else {}
+    src_cn = {"s2": "Semantic Scholar", "oc": "OpenCitations",
+              "crossref": "Crossref", "oa": "开放获取全文"}
+    yr_from = meta.get("from", 2002) or "不限"
+    yr_to = meta.get("to", 2026) or "不限"
+    sources_txt = "、".join(src_cn.get(x, x) for x in str(meta.get("sources", "s2,oc,crossref,oa")).split(","))
+    rules_txt = str(meta.get("rules", "R1,R2,R3,R4,R5")).replace(",", "、")
     L = []
     L.append(f"# {TARGET['name_cn']}教授代表作学术影响力调研报告")
     L.append("")
@@ -85,17 +93,28 @@ def main():
 
     L.append("## 二、调研范围与筛选规则")
     L.append("")
-    L.append("**输入**：导师主页公开的论文清单（269 条）、机构与主页信息；时间区间为 2002–2026；"
-             "文献来源为 Semantic Scholar / Crossref / OpenCitations 与开放获取全文；"
-             "调用预算为免费接口的共享配额（S2 限速 6 秒/次）。")
+    min_cites = meta.get("min_cites", 60)
+    min_oa = meta.get("min_oa", 15)
+    top_k = meta.get("top_k", 12)
+    budget = int(meta.get("budget", 0) or 0)
+    budget_txt = (f"全局最多核查 {budget} 篇引用" if budget
+                  else "不设全局上限（免费接口按 S2 6 秒/次限速）")
+    on = set(str(meta.get("rules", "R1,R2,R3,R4,R5")).split(","))
+    L.append(f"**输入**：导师主页公开的论文清单（269 条）、机构与主页信息；时间区间为 {yr_from}–{yr_to}；"
+             f"文献来源为 {sources_txt}；调用预算：{budget_txt}。")
     L.append("")
     L.append("**代表作筛选规则**（完整规则见 `code/step8_select_works.py` 顶部注释）：")
     L.append("")
-    L.append("1. R1：只用已通过 Crossref 回查的论文（保证作者与标题可信）；")
-    L.append("2. R2：Semantic Scholar 引用数 ≥ 60（保证有足够的后续引用）；")
-    L.append("3. R3：至少 15 篇引用论文有开放获取全文（否则无法做正文核查）；")
-    L.append("4. R4：同一工作的预印本/会议版只保留引用数最高的一版；")
-    L.append("5. R5：按引用数降序取前 8 篇。")
+    L.append(f"1. R1（{'启用' if 'R1' in on else '未启用'}）："
+             f"{'只用已通过 Crossref 回查的论文，保证作者与标题可信' if 'R1' in on else '跳过 Crossref 回查，直接用解析出的 DOI'}；")
+    L.append(f"2. R2（{'启用' if 'R2' in on else '未启用'}）："
+             f"{f'Semantic Scholar 引用数 ≥ {min_cites}，保证有足够的后续引用' if 'R2' in on else '不设引用数门槛'}；")
+    L.append(f"3. R3（{'启用' if 'R3' in on else '未启用'}）："
+             f"{f'至少 {min_oa} 篇引用论文有开放获取全文，否则无法做正文核查' if 'R3' in on else '不设开放全文门槛'}；")
+    L.append(f"4. R4（{'启用' if 'R4' in on else '未启用'}）："
+             f"{'同一工作的预印本与会议版只保留引用数最高的一版' if 'R4' in on else '不去重，重复版本可能同时入选'}；")
+    L.append(f"5. R5（{'启用' if 'R5' in on else '未启用'}）："
+             f"{f'按引用数降序取前 {top_k} 篇作为代表作' if 'R5' in on else '不设篇数上限'}。")
     L.append("")
     L.append("需要说明：R3 会让部分高被引但引用者多为封闭出版物的论文落选，这是**资料可获得性**"
              "造成的偏差，不是这些论文影响力低。")
@@ -198,33 +217,7 @@ def main():
     cid = f"W{works.index(case) + 1}"
     citems = by_work[cid]
     cpos = [e for e in citems if e.get("counts_as_positive")]
-    L.append("## 四、完整案例：一篇代表作从「检索」到「正文证据」的全过程")
-    L.append("")
-    L.append(f"以 {cid}《{clean(case['title'], 90)}》为例，展示系统的完整链路。")
-    L.append("")
-    L.append(f"1. **输入与候选**：该文 S2 引用 {case['s2_cited_by']} 次、Crossref {case['crossref_cited_by']} 次，"
-             f"其中 {case['citers_with_oa']} 篇引用论文有开放全文，本次按优先级（知名学者 > S2 标记为重要 > 较新）"
-             f"选取 {len(citems)} 篇进入核查。")
-    L.append(f"2. **正文获取**：{sum(1 for e in citems if e['status']=='checked')} 篇成功拿到 PDF 并抽取全文，"
-             f"{sum(1 for e in citems if e['status']=='download_failed')} 篇因出版社 403/502 或无开放版本失败。"
-             f"失败的条目没有被当成「未引用」，而是单独标为「缺全文」。")
-    matched = [e for e in citems if e["match"] in ("exact", "partial")]
-    L.append(f"3. **定位**：{len(matched)} 篇用词元序列匹配在正文中定位到 Semantic Scholar 给的引用片段；"
-             f"另有 {sum(1 for e in citems if e['match']=='author_only')} 篇片段缺失，改用「被引论文作者姓 + 年份」扩展定位。")
-    if cpos:
-        e = cpos[0]
-        L.append(f"4. **判定**：以证据 **{e['evidence_id']}** 为例——{clean(e.get('citing_title'), 80)}"
-                 f"（{e.get('citing_year')}）的正文出现：「{clean(e.get('quote'), 180)}」"
-                 f"（约第 {e.get('page')} 页）。据此判为「{ROLE_CN[e['role']]}」，"
-                 f"而非泛泛的「引用过」。")
-    # 加入一条决策
-    if trace:
-        d = next((t for t in trace if t["id"] == "D5"), None) or trace[0]
-        L.append(f"5. **由中间证据触发的决策（{d['id']}）**：{d['trigger']}；"
-                 f"系统据此{d['decision']}，结果为{d['outcome']}。")
-    L.append("")
-
-    L.append("## 五、被过滤的引用与边界情况")
+    L.append("## 四、被过滤的引用与边界情况")
     L.append("")
     neg = [e for e in ev if e["role"] == "negative"]
     bg = [e for e in ev if e["role"] == "background"]
@@ -240,7 +233,7 @@ def main():
              f"这些条目一律不计入任何结论。")
     L.append("")
 
-    L.append("## 六、覆盖统计与局限")
+    L.append("## 五、覆盖统计与局限")
     L.append("")
     L.append(f"1. **覆盖率**：{len(works)} 篇代表作共有 {sum(w['citers_with_oa'] for w in works)} 篇可核查的"
              f"开放全文引用论文，本次核查 {n} 篇（{n/sum(w['citers_with_oa'] for w in works):.1%}）。"
@@ -256,7 +249,7 @@ def main():
              f"《The Hidden Information State model》的第一作者，相关引用已单列并从「被同行引用」中排除。"
              f"两处均由脚本判定，原始输出保留、未作改写。")
     L.append("")
-    L.append("### 适用条件与未知事项（课程要求保留）")
+    L.append("### 适用条件与未知事项")
     L.append("")
     L.append("**本报告的结论只在以下条件下成立：**")
     L.append("")
@@ -278,59 +271,6 @@ def main():
     L.append("5. 同名消歧只做到「姓 + 名首字母」（未闭环 ORCID），中文常见姓氏仍有残余风险。")
     L.append("")
     L.append("> 以上「未知」一律不写入正向统计，也不表述为「不存在」。")
-    L.append("")
-
-    L.append("## 七、自主决策轨迹（摘要）")
-    L.append("")
-    L.append("| 编号 | 阶段 | 触发证据 | 决策 | 结果 |")
-    L.append("|---|---|---|---|---|")
-    for t in trace:
-        L.append(f"| {t['id']} | {t['stage']} | {clean(t['trigger'], 70)} | {clean(t['decision'], 70)} | {clean(t['outcome'], 60)} |")
-    L.append("")
-    L.append("完整轨迹（含时间戳与数据快照）见 `output/process/trace.jsonl`。")
-    L.append("")
-
-    L.append("## 八、报告文本的来源")
-    L.append("")
-    L.append("本报告由 `step11_survey_report.py` 生成，正文没有让模型自由撰写段落。"
-             "逐段的来源可以分成六类：**格式输入**（运行参数或固定模板）、**数据截取**（字段原样引用）、"
-             "**统计汇总**（脚本计数）、**模板格式化**（数据填进固定句式）、"
-             "**规则/模型判定**（性质标签）、**记录转载**（决策轨迹）。具体对应关系如下：")
-    L.append("")
-    L.append("| 报告部分 | 来源类型 | 具体依据 |")
-    L.append("|---|---|---|")
-    L.append("| 标题、日期、调研对象、时间区间、来源与规则 | 格式输入 | 运行参数（target.py 与本次命令行参数）填入模板 |")
-    L.append("| 被引计数（S2/Crossref） | 数据截取 | `data/papers.json` 中 s2_cited_by、crossref_cited_by |")
-    L.append("| 核查篇数、定位成功/未定位/缺全文 | 统计汇总 | `data/fulltext_checks.json` 按 status 计数 |")
-    L.append("| 性质分布 | 统计汇总 | `output/evidence.json` 按 role 字段计数 |")
-    L.append("| 代表作清单表 | 数据截取 | `data/works_selected.json` 的标题、年份、引用数、可核查全文数 |")
-    L.append("| 单篇结论句（“找到/未找到正向证据”） | 模板格式化 | 由上表计数填入固定句式，不含自由生成 |")
-    L.append("| 证据条目的编号、标题、作者、年份、页码 | 数据截取 | evidence.json 的 evidence_id、citing_title、citing_authors、page |")
-    L.append("| 原文短引「」 | 数据截取 | PDF 正文经定位算法截取的 quote/sentence，逐字复制、不改写 |")
-    L.append("| 「已读但未计入正向」的条目与理由 | 模板格式化 + 规则 | 条目取自 evidence.json，理由按 role/match 套固定映射 |")
-    L.append("| 知名学者标注 | 规则判定 | Crossref 作者列表比对结果（famous_verified） |")
-    L.append("| 引用性质（方法采用/背景/…） | 规则 + 模型判定 | `step10` 先走措辞规则，判不出才调用 `deepseek-flash`，"
-             "只要求返回 JSON 角色标签；结果落盘 evidence.json |")
-    L.append("| 小结与结论 | 模板格式化 + 统计汇总 | 由各篇计数、排序生成，不引入模型生成的新论断 |")
-    L.append("| 局限与未知事项 | 格式输入 | 固定条目，数字按本次覆盖率填入 |")
-    L.append("| 决策轨迹 D1–D8 | 记录转载 | `output/process/trace.jsonl`，报告只做摘要转写 |")
-    L.append("| 附录字段说明 | 格式输入 | 固定文本 |")
-    L.append("")
-    L.append("> 一句话概括：**数字来自统计，句子来自模板，引文来自正文截取；"
-             "模型只参与给个别句子打性质标签，不参与撰写报告文字。**")
-    L.append("")
-    L.append("## 附录：证据表使用说明")
-    L.append("")
-    L.append("`output/证据表.csv` 每行一条证据，字段含义：")
-    L.append("")
-    L.append("| 字段 | 含义 |")
-    L.append("|---|---|")
-    L.append("| 证据编号 | E001…，报告正文引用此编号 |")
-    L.append("| 原文短引 | 从引用论文正文中截取的片段（由定位算法给出，非手工摘抄） |")
-    L.append("| 位置(页) / 小节 | 自动定位的页码与最近的小节标题，允许±1页误差 |")
-    L.append("| 正文命中方式 | 片段精确命中 / 部分命中 / 按作者扩展定位 / 未命中 |")
-    L.append("| 核查状态 | 正文已核查 / 正文已读未定位 / 缺全文 |")
-    L.append("| 置信度 | 由命中方式与核查状态共同决定 |")
     L.append("")
 
     md = "\n".join(L)

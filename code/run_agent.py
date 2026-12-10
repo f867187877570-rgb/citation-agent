@@ -201,7 +201,28 @@ def run(script, *args):
     subprocess.run([sys.executable, os.path.join(HERE, script), *args], check=False, env=env)
 
 
+def write_run_meta():
+    """把本次运行的调查范围参数落盘，供 step11 在报告里如实引用。"""
+    meta = {
+        "works": param("works", 12),
+        "top_k": param("top-k", param("works", 12)),
+        "cap": param("cap", 12),
+        "min_pos": param("min-pos", 4),
+        "min_check": param("min-check", param("cap", 12)),
+        "from": param("from", 2002),
+        "to": param("to", 2026),
+        "sources": param("sources", "s2,oc,crossref,oa"),
+        "rules": param("rules", "R1,R2,R3,R4,R5"),
+        "min_cites": param("min-cites", 60),
+        "min_oa": param("min-oa", 15),
+        "budget": param("budget", 0),
+    }
+    json.dump(meta, open(os.path.join(PROC, "run_meta.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+
+
 if __name__ == "__main__":
+    write_run_meta()
     rules = set(param("rules", "R1,R2,R3,R4,R5").split(","))
     sources = set(param("sources", "s2,oc,crossref,oa").split(","))
     if "--full" in sys.argv:
