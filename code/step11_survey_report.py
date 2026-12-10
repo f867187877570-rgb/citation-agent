@@ -111,6 +111,11 @@ def main():
 
     L.append("## 三、单篇代表作的影响力核查")
     L.append("")
+    L.append("> 每篇下面先给出核查量与性质分布，再列证据。性质分布统计的是**全部已读正文**的句子，"
+             "而「实质性正向证据」只收正文强命中（精确或部分命中）的条目；"
+             "按作者扩展定位的弱命中、仅复用数据/工具、负向与基线讨论不计入正向，但会在下方单独列出，"
+             "以免出现「分布里有、正文里看不到」的情况。")
+    L.append("")
     for i, w in enumerate(works, 1):
         wid = f"W{i}"
         items = by_work.get(wid, [])
@@ -129,7 +134,7 @@ def main():
         if pos:
             L.append("**实质性正向证据：**")
             L.append("")
-            for e in pos[:5]:
+            for e in pos:
                 who = e.get("famous_name") or ((e.get("citing_authors") or [{}])[0].get("name") or "")
                 tag = f"，{e['famous_title']}" if e.get("famous_title") else ""
                 L.append(f"- **{e['evidence_id']}**（{ROLE_CN[e['role']]}{tag}）："
@@ -142,6 +147,28 @@ def main():
                      "这不等于该论文没有产生正向影响，只说明在这些可获取的正文里没有找到。")
             L.append("")
 
+        # 已读、但按规则未计入正向的条目，单独列出并说明原因
+        excluded = [e for e in items
+                    if e["role"] not in ("background", "unknown") and not e.get("counts_as_positive")]
+        if excluded:
+            L.append(f"**已读但未计入正向的引用（{len(excluded)} 条）：**")
+            L.append("")
+            for e in excluded:
+                if e.get("match") == "author_only":
+                    why = "按作者扩展定位，属弱证据，未计入"
+                elif e["role"] == "resource_reuse":
+                    why = "只复用了数据/工具，不属于方法采用或扩展"
+                elif e["role"] in ("negative", "baseline"):
+                    why = "负向或基线讨论，按规则不计入正向"
+                else:
+                    why = "证据强度不足，未计入"
+                who = e.get("famous_name") or ((e.get("citing_authors") or [{}])[0].get("name") or "")
+                L.append(f"- **{e['evidence_id']}**（{ROLE_CN[e['role']]}）："
+                         f"{clean(e.get('citing_title'), 70)}（{e.get('citing_year')}），"
+                         f"引用者 {who}。原文：「{clean(e.get('quote'), 120)}」"
+                         f"（约第 {e.get('page')} 页；{MATCH_CN[e['match']]}）。说明：{why}。")
+            L.append("")
+
     # 小结：影响力落在哪些环节
     L.append("### 小结：正向证据分布在哪里")
     L.append("")
@@ -149,7 +176,7 @@ def main():
                     for i in range(1, len(works) + 1)}
     with_pos = [k for k, v in per_work_pos.items() if v > 0]
     without = [k for k, v in per_work_pos.items() if v == 0]
-    L.append(f"8 篇代表作中，{len(with_pos)} 篇在本次核查范围内找到了实质性正向证据"
+    L.append(f"{len(works)} 篇代表作中，{len(with_pos)} 篇在本次核查范围内找到了实质性正向证据"
              f"（{'、'.join(with_pos) if with_pos else '无'}），"
              f"{len(without)} 篇没有（{'、'.join(without) if without else '无'}）。")
     L.append("")

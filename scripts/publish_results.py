@@ -68,20 +68,36 @@ def publish(t: dict) -> dict | None:
         return {"id": t["id"], "ok": False, "error": f"缺少工作目录 {src}"}
 
     dst = os.path.join(OUT_ROOT, f"调研结果{t['name_cn']}")
-    if os.path.isdir(dst):                 # 幂等：先清空再写，避免旧文件残留
-        shutil.rmtree(dst)
     os.makedirs(os.path.join(dst, "process"), exist_ok=True)
 
+    # 幂等：先清掉旧文件，但跳过被其它程序占用的（例如正被 PDF 阅读器打开）
+    locked = []
+    for f in glob(os.path.join(dst, "**", "*"), recursive=True):
+        if os.path.isfile(f):
+            try:
+                os.remove(f)
+            except PermissionError:
+                locked.append(os.path.basename(f))
+
     copied = []
+
+    def _copy(src_f, dst_f):
+        try:
+            shutil.copy2(src_f, dst_f)
+            copied.append(os.path.relpath(dst_f, dst))
+        except PermissionError:
+            locked.append(os.path.basename(dst_f))
+
     for pat in FILE_PATTERNS:
         for f in sorted(glob(os.path.join(src, pat))):
-            shutil.copy2(f, os.path.join(dst, os.path.basename(f)))
-            copied.append(os.path.basename(f))
+            _copy(f, os.path.join(dst, os.path.basename(f)))
     for extra in ("trace.jsonl", "full_run.log"):
         p = os.path.join(src, "process", extra)
         if os.path.exists(p):
-            shutil.copy2(p, os.path.join(dst, "process", extra))
-            copied.append(f"process/{extra}")
+            _copy(p, os.path.join(dst, "process", extra))
+    if locked:
+        print(f"  [警告] 以下文件被占用，未能更新（关闭阅读器后重跑即可）："
+              f"{', '.join(sorted(set(locked)))}")
 
     st = stats_of(project)
     manifest = {
