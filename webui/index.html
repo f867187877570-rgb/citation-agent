@@ -199,37 +199,85 @@ function choose(c){
     <div class="card" style="margin-top:12px;border-color:#b9c7dd">
       <b>确认调研：${esc(c.name_cn||c.name_en)}</b>
       <div class="meta">${esc(c.affiliation||"")}　项目目录：${esc(c.project||"")}</div>
-      <div class="row" style="gap:14px;flex-wrap:wrap;margin:8px 0">
-        <label class="hint">代表作篇数
-          <input id="pWorks" type="number" min="1" max="30" value="12" style="width:64px;margin-left:4px">
+
+      <div class="hint" style="margin-top:10px;font-weight:600">调查范围 · 时间与预算</div>
+      <div class="row" style="gap:14px;flex-wrap:wrap;margin:6px 0">
+        <label class="hint">开始年份
+          <input id="pFrom" type="number" min="1900" max="2100" value="2002" style="width:70px;margin-left:4px">
         </label>
-        <label class="hint">每篇最少核查
-          <input id="pCap" type="number" min="1" max="100" value="12" style="width:64px;margin-left:4px">
+        <label class="hint">结束年份
+          <input id="pTo" type="number" min="1900" max="2100" value="2026" style="width:70px;margin-left:4px">
         </label>
-        <label class="hint">正向证据下限
-          <input id="pMinPos" type="number" min="1" max="50" value="4" style="width:64px;margin-left:4px">
+        <label class="hint">调用预算（篇，0=不限）
+          <input id="pBudget" type="number" min="0" max="5000" value="0" style="width:76px;margin-left:4px">
         </label>
       </div>
-      <div class="row">
+
+      <div class="hint" style="margin-top:8px;font-weight:600">文献来源（Semantic Scholar 为必选）</div>
+      <div class="row" style="gap:14px;flex-wrap:wrap">
+        <label class="hint"><input type="checkbox" id="srcS2" checked disabled> Semantic Scholar</label>
+        <label class="hint"><input type="checkbox" id="srcOC" checked> OpenCitations</label>
+        <label class="hint"><input type="checkbox" id="srcCR" checked> Crossref</label>
+        <label class="hint"><input type="checkbox" id="srcOA" checked> 开放获取全文</label>
+      </div>
+
+      <div class="hint" style="margin-top:8px;font-weight:600">筛选规则（可多选，阈值可改）</div>
+      <div class="row" style="gap:14px;flex-wrap:wrap">
+        <label class="hint"><input type="checkbox" id="r1" checked> R1 可信来源</label>
+        <label class="hint"><input type="checkbox" id="r2" checked> R2 引用 ≥
+          <input id="pMinCites" type="number" min="0" max="100000" value="60" style="width:66px"></label>
+        <label class="hint"><input type="checkbox" id="r3" checked> R3 开放全文 ≥
+          <input id="pMinOA" type="number" min="0" max="10000" value="15" style="width:60px"></label>
+        <label class="hint"><input type="checkbox" id="r4" checked> R4 去重</label>
+        <label class="hint"><input type="checkbox" id="r5" checked> R5 取前
+          <input id="pTopK" type="number" min="1" max="30" value="12" style="width:56px"> 篇</label>
+      </div>
+
+      <div class="hint" style="margin-top:8px">正文核查：每篇先查
+        <input id="pCap" type="number" min="1" max="100" value="12" style="width:56px"> 篇，
+        正向不足 <input id="pMinPos" type="number" min="1" max="50" value="4" style="width:56px"> 条则继续扩展，
+        且至少查 <input id="pMinCheck" type="number" min="1" max="200" value="12" style="width:60px"> 篇。
+      </div>
+
+      <div class="row" style="margin-top:10px">
         <button onclick="startRun('${c.id}','rebuild')">开始运行（增量重建，约 1–3 分钟）</button>
         <button class="ghost" onclick="startRun('${c.id}','full')">从头全量运行（较慢，10 分钟以上）</button>
       </div>
-      <div class="hint">增量重建会复用已有缓存与已核查条目，适合演示；全量会重新拉取三源数据。三项参数只对本次运行生效。</div>
+      <div class="hint">范围参数只对本次运行生效；不勾“开放获取全文”将不做正文核查，证据表只剩数据库记录。</div>
     </div>`;
 }
 
 async function startRun(id, mode){
-  const works = parseInt(($("pWorks")||{}).value || "12", 10);
-  const cap = parseInt(($("pCap")||{}).value || "12", 10);
-  const minPos = parseInt(($("pMinPos")||{}).value || "4", 10);
+  const num = (el, d) => { const v = parseInt(($(el)||{}).value, 10); return isNaN(v) ? d : v; };
+  const topK = num("pTopK", 12);
+  const cap = num("pCap", 12);
+  const minPos = num("pMinPos", 4);
+  const minCheck = num("pMinCheck", cap);
+  const from = num("pFrom", 2002), to = num("pTo", 2026);
+  const budget = num("pBudget", 0);
+  const minCites = num("pMinCites", 60), minOA = num("pMinOA", 15);
+  const sources = ["s2",
+    ($("srcOC")||{}).checked ? "oc" : null,
+    ($("srcCR")||{}).checked ? "crossref" : null,
+    ($("srcOA")||{}).checked ? "oa" : null].filter(Boolean).join(",");
+  const rules = [["r1","R1"],["r2","R2"],["r3","R3"],["r4","R4"],["r5","R5"]]
+    .filter(([el]) => ($(el)||{}).checked)
+    .map(([, r]) => r).join(",");
+
   $("runPanel").style.display = "block";
   $("resultPanel").style.display = "none";
   $("log").textContent = ""; $("stage").innerHTML = ""; $("runState").textContent = "启动中…";
-  const res = await api("/api/run", {target_id:id, mode, works, cap, min_pos:minPos, min_check:cap});
+  const res = await api("/api/run", {
+    target_id: id, mode, works: topK, top_k: topK, cap,
+    min_pos: minPos, min_check: minCheck,
+    start_year: from, end_year: to, sources, rules,
+    min_cites: minCites, min_oa: minOA, budget
+  });
   if (!res.ok){ $("runState").textContent = "启动失败：" + (res.error||""); return; }
   state.run = res.run_id;
   renderStage("");
-  $("runState").textContent = `运行中（${mode==="full"?"全量":"增量"}；代表作 ${works} 篇，每篇≥${cap} 篇，正向≥${minPos}）`;
+  $("runState").textContent = `运行中（${mode==="full"?"全量":"增量"}；${from}–${to} 年；代表作 ${topK} 篇；来源 ${sources}；规则 ${rules||"无"}）`;
+
   const es = new EventSource("/api/stream?run=" + res.run_id);
   es.addEventListener("stage", e => { renderStage(JSON.parse(e.data)); });
   es.addEventListener("log", e => {

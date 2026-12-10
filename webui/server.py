@@ -483,7 +483,9 @@ def _int_param(v, default, lo=1, hi=500):
 
 
 def start_run(target_id: str, mode: str = "rebuild", works=12, cap=12,
-              min_pos=4, min_check=12) -> dict:
+              min_pos=4, min_check=12, start_year=0, end_year=9999,
+              sources="s2,oc,crossref,oa", rules="R1,R2,R3,R4,R5",
+              min_cites=60, min_oa=15, top_k=12, budget=0) -> dict:
     t = next((x for x in TARGETS if x["id"] == target_id), None)
     if not t:
         return {"ok": False, "error": "未知目标"}
@@ -494,13 +496,23 @@ def start_run(target_id: str, mode: str = "rebuild", works=12, cap=12,
     if not os.path.isdir(code):
         return {"ok": False, "error": f"找不到项目目录 {code}"}
 
-    works = _int_param(works, 12, 1, 30)
+    works = _int_param(top_k if top_k else works, 12, 1, 30)
     cap = _int_param(cap, 12, 1, 100)
     min_pos = _int_param(min_pos, 4, 1, 50)
     min_check = _int_param(min_check, cap, 1, 200)
+    start_year = _int_param(start_year, 0, 0, 2100)
+    end_year = _int_param(end_year, 9999, 0, 2100)
+    min_cites = _int_param(min_cites, 60, 0, 100000)
+    min_oa = _int_param(min_oa, 15, 0, 10000)
+    budget = _int_param(budget, 0, 0, 5000)
+    src = ",".join([x for x in str(sources).split(",") if x]) or "s2,oc,crossref,oa"
+    rls = ",".join([x for x in str(rules).split(",") if x]) or "R1,R2,R3,R4,R5"
     args = [sys.executable, "run_agent.py", "--rebuild" if mode == "rebuild" else "--full",
-            "--works", str(works), "--cap", str(cap),
-            "--min-pos", str(min_pos), "--min-check", str(min_check)]
+            "--works", str(works), "--top-k", str(works), "--cap", str(cap),
+            "--min-pos", str(min_pos), "--min-check", str(min_check),
+            "--from", str(start_year), "--to", str(end_year),
+            "--sources", src, "--rules", rls,
+            "--min-cites", str(min_cites), "--min-oa", str(min_oa), "--budget", str(budget)]
     return spawn(args, code, t, "run")
 
 
@@ -716,7 +728,12 @@ class Handler(BaseHTTPRequestHandler):
         if u.path == "/api/run":
             res = start_run(str(body.get("target_id", "")), str(body.get("mode", "rebuild")),
                             body.get("works", 12), body.get("cap", 12),
-                            body.get("min_pos", 4), body.get("min_check", 12))
+                            body.get("min_pos", 4), body.get("min_check", 12),
+                            body.get("start_year", 0), body.get("end_year", 9999),
+                            body.get("sources", "s2,oc,crossref,oa"),
+                            body.get("rules", "R1,R2,R3,R4,R5"),
+                            body.get("min_cites", 60), body.get("min_oa", 15),
+                            body.get("top_k", 12), body.get("budget", 0))
             return self._json(res, 200 if res.get("ok") else 400)
         if u.path == "/api/collect":
             res = start_collect(body)

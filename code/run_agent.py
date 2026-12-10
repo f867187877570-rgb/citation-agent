@@ -188,24 +188,41 @@ def param(name, default):
 def run(script, *args):
     print(f"\n=== 运行 {script} ===", flush=True)
     env = dict(os.environ)
-    env["WORKS_K"] = param("works", 12)          # 代表作篇数
+    env["WORKS_K"] = param("top-k", param("works", 12))   # 代表作篇数
+    env["YEAR_FROM"] = param("from", 0)
+    env["YEAR_TO"] = param("to", 9999)
+    env["MIN_CITES"] = param("min-cites", 60)
+    env["MIN_OA"] = param("min-oa", 15)
+    env["RULES"] = param("rules", "R1,R2,R3,R4,R5")
+    env["SOURCES"] = param("sources", "s2,oc,crossref,oa")
+    env["BUDGET"] = param("budget", 0)
     subprocess.run([sys.executable, os.path.join(HERE, script), *args], check=False, env=env)
 
 
 if __name__ == "__main__":
+    rules = set(param("rules", "R1,R2,R3,R4,R5").split(","))
+    sources = set(param("sources", "s2,oc,crossref,oa").split(","))
     if "--full" in sys.argv:
-        # 从零开始：清单 -> 核验 -> 三源采集 -> 代表作 -> 正文 -> 判定 -> 报告
-        for s in ("step1_parse_publications.py", "step2_resolve_doi.py", "step2b_verify.py",
-                  "step3_collect_citations.py", "step3b_crossref_counts.py",
-                  "step4_fetch_contexts.py", "step5_classify.py", "step5b_verify_fame.py",
-                  "step6_report.py"):
+        # 从零开始：清单 -> 核验 -> 多源采集 -> 代表作 -> 正文 -> 判定 -> 报告
+        run("step1_parse_publications.py")
+        run("step2_resolve_doi.py")
+        if "R1" in rules:                      # R1 关掉就跳过 Crossref 回查
+            run("step2b_verify.py")
+        run("step3_collect_citations.py")
+        if "crossref" in sources:              # 来源里不含 Crossref 就不取官方计数
+            run("step3b_crossref_counts.py")
+        for s in ("step4_fetch_contexts.py", "step5_classify.py",
+                  "step5b_verify_fame.py", "step6_report.py"):
             run(s)
     if "--full" in sys.argv or "--rebuild" in sys.argv:
         # 已有数据时只重建"代表作 -> 正文 -> 判定 -> 报告"（step9 会跳过已核查过的条目）
         run("step7_open_access.py")
         run("step8_select_works.py")
-        run("step9_fulltext_check.py",
-            param("cap", 12), param("min-pos", 4), param("min-check", 12))
+        if "oa" in sources:                    # 不选"开放获取全文"就不做正文核查
+            run("step9_fulltext_check.py",
+                param("cap", 12), param("min-pos", 4), param("min-check", 12))
+        else:
+            print("[跳过] 未选“开放获取全文”，不做正文核查（证据表将只有数据库记录）")
         run("step9b_refine_sentences.py")
         run("step9c_bib_verify.py")
         run("step10_build_evidence.py")

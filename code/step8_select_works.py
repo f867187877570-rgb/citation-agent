@@ -17,9 +17,17 @@ import re
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
 
-MIN_CITES = 60
-MIN_OA = 15
+MIN_CITES = int(os.environ.get("MIN_CITES", 60))
+MIN_OA = int(os.environ.get("MIN_OA", 15))
 TOP_K = int(os.environ.get("WORKS_K", 12))
+YEAR_FROM = int(os.environ.get("YEAR_FROM", 0))
+YEAR_TO = int(os.environ.get("YEAR_TO", 9999))
+RULES = set((os.environ.get("RULES") or "R1,R2,R3,R4,R5").split(","))
+USE_R1 = "R1" in RULES
+USE_R2 = "R2" in RULES
+USE_R3 = "R3" in RULES
+USE_R4 = "R4" in RULES
+USE_R5 = "R5" in RULES
 
 
 def norm(t):
@@ -46,7 +54,9 @@ def main():
             "crossref_cited_by": p.get("crossref_cited_by"),
             "citers_in_contexts": len(citers),
             "citers_with_oa": n_oa,
-            "meets": (p.get("s2_cited_by") or 0) >= MIN_CITES and n_oa >= MIN_OA,
+            "meets": ((not USE_R2 or (p.get("s2_cited_by") or 0) >= MIN_CITES)
+                      and (not USE_R3 or n_oa >= MIN_OA)
+                      and (not (YEAR_FROM or YEAR_TO) or YEAR_FROM <= (p.get("year") or 0) <= YEAR_TO)),
         })
     rows.sort(key=lambda r: -r["s2_cited_by"])
 
@@ -54,14 +64,16 @@ def main():
     seen, selected = set(), []
     for r in rows:
         key = norm(r["title"])[:70]
-        if key in seen or not r["meets"]:
+        if (USE_R4 and key in seen) or not r["meets"]:
             continue
         seen.add(key)
         selected.append(r)
-        if len(selected) >= TOP_K:
+        if USE_R5 and len(selected) >= TOP_K:
             break
 
-    json.dump({"rule": {"min_cites": MIN_CITES, "min_oa": MIN_OA, "top_k": TOP_K},
+    json.dump({"rule": {"min_cites": MIN_CITES, "min_oa": MIN_OA, "top_k": TOP_K,
+                        "year_from": YEAR_FROM, "year_to": YEAR_TO,
+                        "rules": sorted(RULES)},
                "candidates": rows, "selected": selected},
               open(os.path.join(DATA, "works_selected.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)

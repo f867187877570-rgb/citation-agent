@@ -20,6 +20,7 @@ import urllib.parse
 
 import s2_client as s2
 
+SOURCES = set((os.environ.get("SOURCES") or "s2,oc,crossref,oa").split(","))
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
 
@@ -78,22 +79,24 @@ def main():
     print("① Semantic Scholar 批量取被引论文元数据 ...", flush=True)
     s2meta = s2_papers_batch(dois)
 
-    print("② OpenCitations 取引用者 DOI（并发）...", flush=True)
-    from concurrent.futures import ThreadPoolExecutor, as_completed
-
     citers_map = {}
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        futs = {ex.submit(opencitations_citers, doi): doi for doi in dois}
-        n = 0
-        for fut in as_completed(futs):
-            doi = futs[fut]
-            try:
-                citers_map[doi] = fut.result()
-            except Exception:
-                citers_map[doi] = []
-            n += 1
-            if n % 25 == 0:
-                print(f"   {n}/{len(dois)}", flush=True)
+    if "oc" not in SOURCES:
+        print("② 跳过 OpenCitations（本次来源未勾选）", flush=True)
+    else:
+        print("② OpenCitations 取引用者 DOI（并发）...", flush=True)
+        from concurrent.futures import ThreadPoolExecutor as _TPE, as_completed as _ac
+        with _TPE(max_workers=8) as ex:
+            futs = {ex.submit(opencitations_citers, doi): doi for doi in dois}
+            n = 0
+            for fut in _ac(futs):
+                doi = futs[fut]
+                try:
+                    citers_map[doi] = fut.result()
+                except Exception:
+                    citers_map[doi] = []
+                n += 1
+                if n % 25 == 0:
+                    print(f"   {n}/{len(dois)}", flush=True)
 
     records = []
     for doi in dois:

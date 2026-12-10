@@ -31,6 +31,7 @@ OUT = os.path.join(DATA, "fulltext_checks.json")
 CAP = int(sys.argv[1]) if len(sys.argv) > 1 else 12      # 每批核查篇数
 MIN_POS = int(sys.argv[2]) if len(sys.argv) > 2 else 4    # 正向实质证据下限
 MIN_CHECK = int(sys.argv[3]) if len(sys.argv) > 3 else CAP  # 每篇最少核查的引用篇数
+BUDGET = int(os.environ.get("BUDGET", 0) or 0)              # 全局核查上限（0 = 不限）
 UA = "Mozilla/5.0 (citation-agent; mailto:student@sjtu.edu.cn)"
 BLOCKED_HOSTS = ("dl.acm.org", "ieeexplore.ieee.org", "jstage.jst.go.jp",
                  "link.springer.com", "www.sciencedirect.com")
@@ -231,6 +232,7 @@ def main():
         sent = rec.get("sentence") or rec.get("window") or rec.get("quote") or ""
         return role_rules(sent) in POS
 
+    global_checked = [0]
     prev = {}
     if os.path.exists(OUT):
         for r in json.load(open(OUT, encoding="utf-8")):
@@ -271,6 +273,9 @@ def main():
 
         idx = 0
         while idx < len(todo) and (pos < MIN_POS or total < MIN_CHECK):
+            if BUDGET and global_checked[0] >= BUDGET:
+                print(f"[{work}] 达到全局预算 {BUDGET} 篇，停止扩展", flush=True)
+                break
             batch = todo[idx:idx + CAP]
             idx += len(batch)
             recs = check_batch(batch, work, w, fam)
@@ -279,6 +284,7 @@ def main():
                 if is_pos(rec):
                     pos += 1
             total += len(recs)
+            global_checked[0] += len(recs)
             save()
             print(f"[{work}] 已查 {total} 条，正向 {pos}/{MIN_POS}", flush=True)
 
