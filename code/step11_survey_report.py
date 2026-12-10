@@ -176,9 +176,10 @@ def main():
                     for i in range(1, len(works) + 1)}
     with_pos = [k for k, v in per_work_pos.items() if v > 0]
     without = [k for k, v in per_work_pos.items() if v == 0]
-    L.append(f"{len(works)} 篇代表作中，{len(with_pos)} 篇在本次核查范围内找到了实质性正向证据"
-             f"（{'、'.join(with_pos) if with_pos else '无'}），"
-             f"{len(without)} 篇没有（{'、'.join(without) if without else '无'}）。")
+    L.append(f"本次共核查 {len(works)} 篇代表作：其中 {len(with_pos)} 篇"
+             f"（{'、'.join(with_pos) if with_pos else '无'}）找到了实质性正向证据；"
+             f"其余 {len(without)} 篇（{'、'.join(without) if without else '无'}）"
+             f"在可核查范围内没有找到。")
     L.append("")
     L.append("从证据内容看，正向影响集中在**可被当作组件复用的技术**上：")
     L.append("")
