@@ -503,5 +503,35 @@
   "role": "praise",
   "evidence": "Thus, it often generates more reliable frame posteriors than GMM [14].",
   "reason": "明确正面评价其生成更可靠的帧后验，但未说明采用其方法。"
+ },
+ "W1|1ae31d5f81bf34fbf7b8d3396ad9ec26c9d41194": {
+  "role": "background",
+  "evidence": "Young et al.",
+  "reason": "仅以“Young et al.”形式罗列引用，无上下文表明采用、扩展、对比或评价，属相关工作或背景交代。"
+ },
+ "W2|ddefb88d14bbda6b9dee8ca539436accd04bbd70": {
+  "role": "background",
+  "evidence": "Even though there has been a significant progress of ASR technology in recent decades [1–3]",
+  "reason": "引用仅作为ASR技术进展的背景文献罗列，未涉及具体方法采用或评价。"
+ },
+ "W2|719da1ae9b1498d77b842a70b5cc1a046aa3d46b": {
+  "role": "background",
+  "evidence": "recent applications in voice spectral image analysis [14] and particle physics experimental analysis [15] indicate increasing adoption of CNN learning frameworks in new research areas",
+  "reason": "仅将文献[14]作为CNN在语音频谱图像分析中应用的背景例证罗列，未采用其方法。"
+ },
+ "W10|45fdcb3c64a0c3b998465d8be8516efaf2f85a9a": {
+  "role": "background",
+  "evidence": "several approaches have reshaped the network structure [3, 4, 5] or pruned the network nodes [6]",
+  "reason": "仅作为相关工作罗列，未说明采用、改进或对比。"
+ },
+ "W10|cebdfaeaeb50250bbd0c00405155fdecd2af63c7": {
+  "role": "background",
+  "evidence": "L1 norm in [23] is used, and this criterion is improved by using the L2 norm in [24].",
+  "reason": "仅罗列相关工作中使用的范数准则，属背景交代，未表明采用或改进。"
+ },
+ "W10|187a78ebfe654e9c1d3e8d070c8845a49c1d1a42": {
+  "role": "background",
+  "evidence": "For example, [24] actually removes nodes and reshapes layers within the model",
+  "reason": "在相关工作罗列中概述[24]的节点剪枝与层重塑做法，未采用或评价。"
  }
 }

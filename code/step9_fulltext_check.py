@@ -236,9 +236,11 @@ def main():
     prev = {}
     if os.path.exists(OUT):
         for r in json.load(open(OUT, encoding="utf-8")):
-            if r.get("status") in ("checked", "checked_no_match", "no_match"):
-                prev[(r["work"], r["citing_paper_id"])] = r
-    print(f"复用已有核查记录 {len(prev)} 条", flush=True)
+            # 保留全部记录（含下载失败），避免每次重跑把失败条目丢掉、总数漂移
+            prev[(r["work"], r["citing_paper_id"])] = r
+    print(f"已有核查记录 {len(prev)} 条（其中失败 "
+          f"{sum(1 for r in prev.values() if r.get('status') in ('download_failed','parse_failed'))} 条将重试）",
+          flush=True)
 
     def save():
         json.dump(list(prev.values()), open(OUT, "w", encoding="utf-8"),
@@ -265,9 +267,11 @@ def main():
             return (not famous, not c.get("is_influential"), -(c.get("citing_year") or 0))
 
         cand.sort(key=rank)
-        done = {pid for (wk, pid) in prev if wk == work}
+        done = {(wk, pid) for (wk, pid), rec in prev.items()
+                if wk == work and rec.get("status") not in ("download_failed", "parse_failed")}
         pos = sum(1 for (wk, pid), rec in prev.items() if wk == work and is_pos(rec))
-        todo = [(c, u) for (c, u) in cand if c["citing_paper_id"] not in done]
+        todo = [(c, u) for (c, u) in cand
+                if (work, c["citing_paper_id"]) not in done]
         total = len(done)
         print(f"[{work}] 已有 {len(done)} 条 / 正向 {pos}；本轮可查 {len(todo)} 条", flush=True)
 

@@ -151,15 +151,17 @@ def d7_multisource():
 def d8_stop():
     w = load(os.path.join(DATA, "works_selected.json"))
     checks = load(os.path.join(DATA, "fulltext_checks.json"), [])
+    ev = load(os.path.join(OUT, "evidence.json"), [])
     if not w or not checks:
         return
+    n_records = len(ev) if ev else len(checks)
     oa_total = sum(s["citers_with_oa"] for s in w["selected"])
     log({"id": "D8", "stage": "停止决策",
-         "trigger": f"8 篇代表作共可核查的开放全文引用论文 {oa_total} 篇，本次已核查 {len(checks)} 篇；"
+         "trigger": f"{len(w['selected'])} 篇代表作共可核查的开放全文引用论文 {oa_total} 篇，本次已核查 {n_records} 篇；"
                     f"继续扩大核查的边际收益下降（新增条目多为背景性提及），且触发 Semantic Scholar 限流",
          "decision": "在预算内停止扩张，把已有核查做深（逐条定位+性质判定），并在报告中公开覆盖率",
          "action": "每篇先查 12 篇；若正向实质证据不足 4 条，继续按序扩展，直至 4 条或引用遍历完",
-         "outcome": f"核查 {len(checks)}/{oa_total} 篇（{len(checks)/max(oa_total,1):.1%}），每篇代表作均达到 4 条正向证据或已遍历完",
+         "outcome": f"核查 {n_records}/{oa_total} 篇（{n_records/max(oa_total,1):.1%}），每篇代表作均达到 4 条正向证据或已遍历完",
          "data": {"oa_total": oa_total, "checked": len(checks)}})
 
 

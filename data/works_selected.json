@@ -2,7 +2,16 @@
  "rule": {
   "min_cites": 60,
   "min_oa": 15,
-  "top_k": 12
+  "top_k": 12,
+  "year_from": 0,
+  "year_to": 9999,
+  "rules": [
+   "R1",
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ]
  },
  "candidates": [
   {
