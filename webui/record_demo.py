@@ -4,6 +4,7 @@
 输出：webui_录制/webui_俞凯_全流程.webm（随后转 mp4）
 """
 import os
+import shutil
 import time
 
 from playwright.sync_api import sync_playwright
@@ -12,9 +13,20 @@ BASE = r"C:\Users\24179\Desktop\自然语言处理\大作业\02_著名学者引�
 OUTDIR = os.path.join(BASE, "_video")
 os.makedirs(OUTDIR, exist_ok=True)
 for f in os.listdir(OUTDIR):
-    os.remove(os.path.join(OUTDIR, f))
+    p = os.path.join(OUTDIR, f)
+    if os.path.isdir(p):
+        shutil.rmtree(p, ignore_errors=True)
+    else:
+        os.remove(p)
 
 URL = "http://127.0.0.1:8765/"
+
+GEO = """() => {
+  const r = document.querySelector('#runPanel').getBoundingClientRect();
+  const l = document.querySelector('#log').getBoundingClientRect();
+  return {sy: Math.round(window.scrollY), rtop: Math.round(r.top), rbot: Math.round(r.bottom),
+          ltop: Math.round(l.top), lbot: Math.round(l.bottom), vh: window.innerHeight};
+}"""
 
 CURSOR_JS = r"""
 (() => {
@@ -79,6 +91,13 @@ with sync_playwright() as p:
     # 操作 4：增量重建（真实跑 step7–step11，约 5 分钟）
     page.locator("#confirm button", has_text="增量重建").click()
     step("点击增量重建，等待运行完成 ...")
+    # 点击开始后 2 秒，模拟滚轮上滑，把右侧黑色输出框完整展示出来
+    page.wait_for_timeout(2000)
+    g = page.evaluate(GEO)
+    if abs(g["rtop"] - 16) > 12:
+        page.mouse.wheel(0, g["rtop"] - 16)
+        page.wait_for_timeout(1500)
+    step("已滚轮上滑展示黑色输出框: " + str(page.evaluate(GEO)))
     page.wait_for_function(
         "document.querySelector('#runState').textContent.includes('已完成')",
         timeout=900000,
