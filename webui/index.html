@@ -2,102 +2,210 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<title>著名学者引用调研智能体 · WebUI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>著名学者引用调研智能体 · 学术工作台</title>
 <style>
-:root{--navy:#1f3355;--accent:#c0392b;--bg:#f4f6fa;--line:#dde3ee;--ink:#2b3444;--muted:#77839a}
+:root{
+  --paper:#F6F3EC;
+  --surface:#FDFBF7;
+  --surface-alt:#EFECE3;
+  --rule:#DDD6C7;
+  --rule-strong:#B8AF9D;
+  --ink:#1C1B18;
+  --ink-2:#47433B;
+  --muted:#736D61;
+  --accent:#9E2A2B;
+  --cobalt:#1E4273;
+  --moss:#215B3A;
+  --ochre:#855610;
+  --term-bg:#191815;
+  --term-fg:#E7E1D3;
+  --font-display:"Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",Georgia,serif;
+  --font-body:"PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --font-mono:"JetBrains Mono","Cascadia Code",Consolas,monospace;
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
-header{background:var(--navy);color:#fff;padding:20px 28px}
-header h1{margin:0;font-size:22px;font-weight:600}
-header p{margin:6px 0 0;color:#c3cede;font-size:13px}
-.wrap{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
-.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:18px}
-.panel h2{margin:0 0 12px;font-size:16px;color:var(--navy);display:flex;align-items:center;gap:8px}
-.row{display:flex;gap:10px;flex-wrap:wrap}
-input[type=text]{flex:1;min-width:240px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:14px}
-button{cursor:pointer;border:none;border-radius:8px;padding:10px 16px;font-size:14px;background:var(--navy);color:#fff}
-button.ghost{background:#eef2f8;color:var(--navy);border:1px solid var(--line)}
-button:disabled{opacity:.45;cursor:not-allowed}
-.hint{color:var(--muted);font-size:12.5px;margin-top:8px}
-.cands{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:12px}
-.card{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fbfcfe}
-.card b{display:block;font-size:14.5px;color:var(--navy)}
-.card .meta{font-size:12px;color:var(--muted);margin:4px 0 8px;line-height:1.5}
-.card .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:9px;background:#e8f5ec;color:#1e7a3c}
-.card .tag.no{background:#fff4e0;color:#8a6116}
-.stage{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
-.stage span{font-size:12px;padding:4px 9px;border-radius:20px;background:#eef2f8;color:var(--muted)}
-.stage span.on{background:var(--navy);color:#fff}
-pre.log{background:#0f1726;color:#cfe0ff;padding:12px 14px;border-radius:10px;height:260px;overflow:auto;font-size:12px;line-height:1.6;margin:0}
-.tabs{display:flex;gap:8px;margin-bottom:12px;border-bottom:1px solid var(--line)}
-.tabs button{background:none;color:var(--muted);border-radius:0;border-bottom:2px solid transparent;padding:8px 12px}
-.tabs button.on{color:var(--navy);border-bottom-color:var(--accent);font-weight:600}
-#report h1{font-size:20px;color:var(--navy)} #report h2{font-size:16px;color:var(--navy);margin-top:20px}
-#report h3{font-size:14px;color:var(--navy)} #report p{font-size:13.5px;line-height:1.8;margin:8px 0}
-#report table{border-collapse:collapse;width:100%;margin:10px 0;font-size:12.5px}
-#report th,#report td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
-#report th{background:#f0f3f8;color:var(--navy)} #report code{background:#f2f4f8;padding:1px 5px;border-radius:4px;font-size:12px}
-#report blockquote{border-left:3px solid var(--line);margin:8px 0;padding:4px 12px;color:var(--muted)}
-.ev{width:100%;border-collapse:collapse;font-size:12px}
-.ev th,.ev td{border-bottom:1px solid #eef1f6;padding:6px 8px;vertical-align:top;text-align:left}
-.ev th{background:#f0f3f8;color:var(--navy);position:sticky;top:0}
-.ev .q{font-family:Consolas,monospace;font-size:11px;color:#555}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:13.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;color:var(--ink);margin:0}
+
+/* Top Bar */
+.topbar{background:var(--surface);border-bottom:1px solid var(--rule-strong);padding:14px 28px;display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
+.topbar h1{font-size:21px;letter-spacing:-0.01em}
+.topbar .sub{font-size:12.5px;color:var(--muted);margin-left:12px}
+.topbar .tag-sys{font-family:var(--font-mono);font-size:11px;color:var(--muted);border:1px solid var(--rule-strong);padding:2px 8px;background:var(--paper)}
+
+/* Split Studio Workbench */
+.studio{max-width:1540px;margin:0 auto;display:grid;grid-template-columns:420px minmax(0,1fr);min-height:calc(100vh - 58px)}
+@media (max-width:1040px){.studio{grid-template-columns:1fr}}
+
+.rail{background:var(--surface);border-right:1px solid var(--rule-strong);padding:20px 22px 40px}
+@media (max-width:1040px){.rail{border-right:none;border-bottom:1px solid var(--rule-strong)}}
+.stage-area{padding:22px 28px 60px;min-width:0}
+
+.sec-title{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:6px;margin-bottom:12px}
+.sec-title h2{font-size:16px}
+.sec-title .idx{font-family:var(--font-mono);font-size:11px;color:var(--accent);font-weight:600}
+
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=text],input[type=number],select{font-family:var(--font-body);font-size:13px;padding:7px 10px;border:1px solid var(--rule-strong);background:var(--paper);color:var(--ink);outline:none}
+input[type=text]:focus,input[type=number]:focus,select:focus{border-color:var(--cobalt);background:var(--surface)}
+input[type=text]{flex:1;min-width:180px}
+input[type=number]{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+
+button{cursor:pointer;font-family:var(--font-body);font-size:12.5px;font-weight:500;padding:8px 13px;border:1px solid var(--ink);background:var(--ink);color:var(--surface);transition:background .12s,color .12s,border-color .12s}
+button:hover{background:#34322C}
+button.ghost{background:var(--surface);color:var(--ink);border:1px solid var(--rule-strong)}
+button.ghost:hover{border-color:var(--ink);background:var(--paper)}
+button.accent{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+button.accent:hover{background:#822021}
+button:disabled{opacity:.42;cursor:not-allowed}
+
+.hint{color:var(--muted);font-size:12px;margin-top:6px;line-height:1.5}
+
+/* Candidate Cards in Rail */
+.cands{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.card{border:1px solid var(--rule);border-left:3px solid var(--rule-strong);padding:12px 13px;background:var(--paper)}
+.card.confirm-box{border-color:var(--cobalt);border-left:3px solid var(--cobalt);background:var(--surface);margin-top:14px}
+.card b{display:block;font-size:14px;color:var(--ink);font-weight:600}
+.card .meta{font-size:12px;color:var(--ink-2);margin:4px 0 6px;line-height:1.5}
+.card .meta a{color:var(--cobalt);text-decoration:none;border-bottom:1px solid transparent}
+.card .meta a:hover{border-bottom-color:var(--cobalt)}
+.card .tag{display:inline-block;font-family:var(--font-mono);font-size:10.5px;padding:1px 6px;border:1px solid #C3DFCE;background:#E8F2EC;color:var(--moss)}
+.card .tag.no{border-color:#E8D1A3;background:#FBF2DE;color:var(--ochre)}
+
+.param-group{border-top:1px dashed var(--rule);padding-top:10px;margin-top:10px}
+.param-label{font-size:12px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.rule-list{display:flex;flex-direction:column;gap:7px;margin-top:6px}
+.rule-list label{display:flex;gap:7px;align-items:flex-start;font-size:12px;color:var(--ink-2);line-height:1.45}
+.rule-list input[type=checkbox]{margin-top:3px;accent-color:var(--ink)}
+
+/* Main Workspace Panels */
+.panel{background:var(--surface);border:1px solid var(--rule);padding:18px 20px;margin-bottom:18px}
+.empty-guide{border:1px dashed var(--rule-strong);background:var(--surface);padding:32px 28px;color:var(--ink-2)}
+.empty-guide h2{font-size:20px;margin-bottom:10px}
+.empty-guide ol{margin:10px 0 0;padding-left:20px;line-height:1.85;font-size:13px}
+.empty-guide code{font-family:var(--font-mono);background:var(--surface-alt);padding:1px 5px;font-size:12px;border:1px solid var(--rule)}
+
+/* Pipeline Stage Pills */
+.stage{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:12px}
+.stage span{font-family:var(--font-mono);font-size:11px;padding:3px 7px;border:1px solid var(--rule);background:var(--paper);color:var(--muted)}
+.stage span.on{background:var(--accent);color:var(--surface);border-color:var(--accent);font-weight:600}
+
+pre.log{background:var(--term-bg);color:var(--term-fg);padding:14px 16px;height:250px;overflow:auto;font-family:var(--font-mono);font-size:12px;line-height:1.55;margin:0;border:1px solid #2D2A24}
+
+/* Tabs & Files Bar */
+.tabs{display:flex;gap:4px;margin-bottom:12px;border-bottom:1px solid var(--rule-strong)}
+.tabs button{background:transparent;color:var(--muted);border:none;border-bottom:2px solid transparent;padding:8px 14px;font-size:13px}
+.tabs button:hover{color:var(--ink);background:transparent}
+.tabs button.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:600;background:transparent}
+
+.files{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 10px;background:var(--paper);border:1px solid var(--rule);margin-bottom:14px;font-size:12px}
+.files a{font-family:var(--font-mono);color:var(--cobalt);text-decoration:none;border-bottom:1px solid transparent}
+.files a:hover{border-bottom-color:var(--cobalt)}
+
+/* Editorial Report Typography */
+#report{max-width:920px;color:var(--ink);padding:4px 2px}
+#report h1{font-size:22px;margin:6px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--rule-strong)}
+#report h2{font-size:17px;margin:22px 0 8px;color:var(--ink)}
+#report h3{font-size:14.5px;margin:16px 0 6px;color:var(--cobalt)}
+#report p{font-size:13.5px;line-height:1.85;margin:8px 0;color:var(--ink-2)}
+#report table{border-collapse:collapse;width:100%;margin:12px 0;font-size:12.5px}
+#report th,#report td{border:1px solid var(--rule);padding:7px 9px;text-align:left;vertical-align:top}
+#report th{background:var(--surface-alt);color:var(--ink);font-weight:600}
+#report code{font-family:var(--font-mono);background:var(--surface-alt);padding:1px 5px;font-size:12px;border:1px solid var(--rule)}
+#report blockquote{border-left:3px solid var(--accent);margin:10px 0;padding:4px 14px;color:var(--ink-2);background:var(--paper)}
+
+/* Evidence Table */
 .controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
-select{padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:#fff;font-size:12.5px}
-.badge{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px}
-.b-pos{background:#e8f5ec;color:#1e7a3c}.b-bg{background:#eef1f6;color:#5a6678}
-.b-neg{background:#fdecea;color:#a5281b}.b-unk{background:#fff4e0;color:#8a6116}
-.files a{margin-right:14px;font-size:13px;color:var(--navy)}
+.ev-wrap{max-height:560px;overflow:auto;border:1px solid var(--rule)}
+.ev{width:100%;border-collapse:collapse;font-size:12px}
+.ev th,.ev td{border-bottom:1px solid var(--rule);padding:8px 9px;vertical-align:top;text-align:left}
+.ev th{background:var(--surface-alt);color:var(--ink);position:sticky;top:0;border-bottom:1px solid var(--rule-strong);font-weight:600;z-index:2}
+.ev tr:hover td{background:#FAF8F2}
+.ev .q{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-2);line-height:1.45}
+.badge{display:inline-block;padding:1px 6px;border:1px solid transparent;font-size:11px;font-weight:500;white-space:nowrap}
+.b-pos{background:#E8F2EC;color:var(--moss);border-color:#C3DFCE}
+.b-bg{background:var(--surface-alt);color:var(--ink-2);border-color:var(--rule)}
+.b-neg{background:#F9EAEA;color:var(--accent);border-color:#E7C3C3}
+.b-unk{background:#FBF2DE;color:var(--ochre);border-color:#E8D1A3}
 </style>
 </head>
 <body>
-<header>
-  <h1>著名学者引用调研智能体</h1>
-  <p>输入调研目标 → 消歧确认 → 实时运行 → 中文调研报告 + 结构化证据表　｜　WebUI 只做观察与交互，实际执行的是 run_agent.py</p>
+<header class="topbar">
+  <div>
+    <span style="font-family:var(--font-display);font-size:20px;font-weight:600;color:var(--ink)">著名学者引用调研智能体</span>
+    <span class="sub">消歧确认 → 流水线执行 → 双版报告与结构化证据表</span>
+  </div>
+  <span class="tag-sys">RUN_AGENT.PY · WORKBENCH</span>
 </header>
 
-<div class="wrap">
-  <div class="panel">
-    <h2>① 调研目标</h2>
-    <div class="row">
-      <input id="q" type="text" placeholder="输入姓名或英文名，例如：俞凯 / Kai Yu / 王瑞 / Rui Wang">
-      <button id="go" onclick="doResolve()">解析目标</button>
-      <button class="ghost" onclick="quickPick()">使用已建库目标</button>
+<div class="studio">
+  <aside class="rail">
+    <div class="sec-title">
+      <h2>调研目标与参数</h2>
+      <span class="idx">STEP 01</span>
     </div>
-    <div class="hint">输入有歧义时，系统会返回候选让你点选，不需要手动输入 ID。</div>
+    <div class="row">
+      <input id="q" type="text" placeholder="姓名或英文名（如 俞凯 / Kai Yu）">
+      <button id="go" onclick="doResolve()">解析</button>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <button class="ghost" style="width:100%" onclick="quickPick()">列出已建库目标（离线可用）</button>
+    </div>
+    <div class="hint">输入存在同名歧义时，系统返回候选供点选确认，无需手动输入学者 ID。</div>
     <div id="cands" class="cands"></div>
     <div id="confirm"></div>
-  </div>
+  </aside>
 
-  <div class="panel" id="runPanel" style="display:none">
-    <h2>② 运行进度 <span id="runState" class="hint"></span></h2>
-    <div class="stage" id="stage"></div>
-    <pre class="log" id="log"></pre>
-  </div>
+  <main class="stage-area">
+    <div class="empty-guide" id="emptyGuide">
+      <h2>学术引文核查工作台</h2>
+      <p>本界面直接驱动后端 <code>code/run_agent.py</code>，每次运行按独立 <code>run_id</code> 冻结快照与产物，彼此隔离。</p>
+      <ol>
+        <li>点击左侧「列出已建库目标」，选择 <b>俞凯（Kai Yu）</b> 或其他目标学者。</li>
+        <li>在参数区调整年份区间（默认 <code>2002–2026</code>）、代表作上限或筛选规则 <code>R1–R5</code>。</li>
+        <li>点击「离线回放（--replay）」，即可在不联网的情况下复现完整流水线；右侧同步展示日志、双版中文报告、人工复核差异表与结构化证据账本。</li>
+      </ol>
+    </div>
 
-  <div class="panel" id="resultPanel" style="display:none">
-    <h2>③ 调研结果</h2>
-    <div class="tabs">
-      <button class="on" data-tab="report" onclick="tab('report')">调研报告</button>
-      <button data-tab="evidence" onclick="tab('evidence')">证据表</button>
-      <button data-tab="coverage" onclick="tab('coverage')">覆盖统计</button>
-    </div>
-    <div class="files" id="files"></div>
-    <div id="tab-report"></div>
-    <div id="tab-evidence" style="display:none">
-      <div class="controls">
-        <select id="fRole"><option value="">全部性质</option></select>
-        <select id="fStatus"><option value="">全部核查状态</option></select>
-        <input id="fKw" type="text" placeholder="搜索引用论文/作者/原文" style="min-width:220px;padding:7px 9px;border:1px solid var(--line);border-radius:7px">
+    <div class="panel" id="runPanel" style="display:none">
+      <div class="sec-title">
+        <h2>运行进度与日志</h2>
+        <span class="idx" id="runState">待机</span>
       </div>
-      <div style="max-height:560px;overflow:auto">
-        <table class="ev"><thead><tr><th>编号</th><th>代表作</th><th>引用论文</th><th>性质</th>
-        <th>状态</th><th>原文短引</th><th>页</th><th>知名学者</th></tr></thead><tbody id="evBody"></tbody></table>
-      </div>
-      <div class="hint" id="evCount"></div>
+      <div class="stage" id="stage"></div>
+      <pre class="log" id="log"></pre>
     </div>
-    <div id="tab-coverage" style="display:none"></div>
-  </div>
+
+    <div class="panel" id="resultPanel" style="display:none">
+      <div class="sec-title">
+        <h2>调研产物阅读器</h2>
+        <span class="idx">OUTPUT</span>
+      </div>
+      <div class="tabs">
+        <button class="on" data-tab="report" onclick="tab('report')">调研报告</button>
+        <button data-tab="evidence" onclick="tab('evidence')">证据表</button>
+        <button data-tab="coverage" onclick="tab('coverage')">覆盖统计</button>
+      </div>
+      <div class="files" id="files"></div>
+      <div id="tab-report"></div>
+      <div id="tab-evidence" style="display:none">
+        <div class="controls">
+          <select id="fRole"><option value="">全部性质</option></select>
+          <select id="fStatus"><option value="">全部核查状态</option></select>
+          <input id="fKw" type="text" placeholder="搜索编号、引用论文、作者或原文短句…">
+        </div>
+        <div class="ev-wrap">
+          <table class="ev"><thead><tr>
+            <th>编号</th><th>代表作</th><th>引用论文</th><th>性质</th>
+            <th>状态</th><th>原文短引</th><th>页</th><th>知名学者</th>
+          </tr></thead><tbody id="evBody"></tbody></table>
+        </div>
+        <div class="hint" id="evCount"></div>
+      </div>
+      <div id="tab-coverage" style="display:none"></div>
+    </div>
+  </main>
 </div>
 
 <script>
@@ -109,10 +217,11 @@ const STEPS = ["step1_parse_publications.py","step2_resolve_doi.py","step2b_veri
 const POS = new Set(["method_adopt","method_extend","praise"]);
 const ROLE_CN = {method_adopt:"方法采用",method_extend:"方法扩展",resource_reuse:"数据复用",
   baseline:"基线对比",praise:"正面评价",background:"背景提及",negative:"负向",unknown:"未知"};
-let state = {target:null, run:null, ev:[]};
+let state = {target:null, run:null, ev:[], cands:[]};
 
 const $ = id => document.getElementById(id);
-const esc = s => (s||"").replace(/[&<>]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const clip = (s,n) => { s = String(s==null?"":s); return s.length>n ? s.slice(0,n)+"…" : s; };
 
 async function api(path, body){
   const r = await fetch(path, body ? {method:"POST", headers:{"Content-Type":"application/json"},
@@ -122,7 +231,7 @@ async function api(path, body){
 
 async function doResolve(){
   const q = $("q").value.trim();
-  $("cands").innerHTML = `<div class="hint" style="grid-column:1/-1">正在联网检索「${esc(q)}」…（首次查询需要 10–40 秒，之后走缓存）</div>`;
+  $("cands").innerHTML = `<div class="hint">正在联网检索「${esc(q)}」…（首次查询约 10–40 秒，之后走缓存）</div>`;
   $("confirm").innerHTML = "";
   const res = await api("/api/resolve", {query:q});
   if (res.kind === "resolved") { renderCandidates([res.target], res.hint); return; }
@@ -136,26 +245,28 @@ async function quickPick(){
 
 function renderCandidates(list, reason){
   const box = $("cands");
-  box.innerHTML = `<div class="hint" style="grid-column:1/-1">${esc(reason||"")}</div>` +
-    list.map(c=>{
+  state.cands = list || [];
+  box.innerHTML = `<div class="hint">${esc(reason||"")}</div>` +
+    state.cands.map((c,i)=>{
       const papers = (c.papers||[]).map(p =>
         `${esc(p.title||"")}${p.year?`（${p.year}`+(p.cites?`，${p.cites} 引`:``)+`）`:""}`
       ).join("；");
       const home = c.homepage
         ? `<br>主页：<a href="${esc(c.homepage)}" target="_blank" rel="noopener">${esc(c.homepage)}</a>`
         : "";
+      const actions = c.runnable
+        ? `<button data-act="choose" data-i="${i}">选择并配置参数</button>`
+        : ((c.s2_author_id || c.acl_person)
+            ? `<button class="ghost" data-act="collect" data-i="${i}">启动采集（约 5–20 分钟）</button>`
+            : `<button disabled>缺少消歧线索，无法自动采集</button>`);
       return `
       <div class="card">
         <b>${esc(c.name_cn || c.name_en)} ${c.name_en&&c.name_cn?`<span class="hint">(${esc(c.name_en)})</span>`:""}</b>
         <div class="meta">${esc(c.affiliation||"")}${home}<br>${esc(c.note||"")}</div>
         ${papers?`<div class="meta"><span class="hint">代表作：</span>${papers}</div>`:""}
         <span class="tag ${c.runnable?"":"no"}">${c.runnable?"已建库":"未采集"}</span>
-        <div style="margin-top:10px">
-          ${c.runnable
-            ? `<button onclick='choose(${JSON.stringify(c).replace(/'/g,"&#39;")})'>选择并开始</button>`
-            : ((c.s2_author_id || c.acl_person)
-                ? `<button onclick='startCollect(${JSON.stringify(c).replace(/'/g,"&#39;")})'>启动采集（约 5–20 分钟）</button>`
-                : `<button disabled>缺少消歧线索，无法自动采集</button>`)}
+        <div style="margin-top:9px">
+          ${actions}
         </div>
         ${c.runnable?"":`<div class="hint">${esc(c.reason || "需先采集种子清单后才能调研")}</div>`}
       </div>`;}).join("");
@@ -168,6 +279,7 @@ async function startCollect(c){
     `· 步骤：建目录 → 生成 target.py → 拉种子 → 跑 step1~step6\n` +
     `· 预计 5–20 分钟（S2 限流），完成后可开始调研\n\n继续？`);
   if (!ok) return;
+  $("emptyGuide").style.display = "none";
   $("runPanel").style.display = "block";
   $("resultPanel").style.display = "none";
   $("log").textContent = ""; $("stage").innerHTML = "";
@@ -181,14 +293,14 @@ async function startCollect(c){
   });
   es.addEventListener("done", async e => {
     es.close();
-    const status = String(e.data || "").replace(/^"|"$/g, "");   // 兼容旧格式（带引号的 JSON 字符串）
+    const status = String(e.data || "").replace(/^"|"$/g, "");
     if (status === "done") {
       $("runState").textContent = "采集完成，正在刷新目标列表…";
       await quickPick();
       $("confirm").innerHTML = "";
-      $("runState").textContent = "采集完成：现在可以对「" + (c.name_cn||c.name_en) + "」开始调研";
+      $("runState").textContent = "采集完成：可对「" + (c.name_cn||c.name_en) + "」开始调研";
     } else {
-      $("runState").textContent = "采集失败（详见下方日志）";
+      $("runState").textContent = "采集失败（详见日志）";
     }
   });
 }
@@ -196,72 +308,57 @@ async function startCollect(c){
 function choose(c){
   state.target = c;
   $("confirm").innerHTML = `
-    <div class="card" style="margin-top:12px;border-color:#b9c7dd">
-      <b>确认调研：${esc(c.name_cn||c.name_en)}</b>
-      <div class="meta">${esc(c.affiliation||"")}　项目目录：${esc(c.project||"")}</div>
+    <div class="card confirm-box">
+      <b>配置调研：${esc(c.name_cn||c.name_en)}</b>
+      <div class="meta">${esc(c.affiliation||"")}<br>项目路径：<code>${esc(c.project||"")}</code></div>
 
-      <div class="hint" style="margin-top:10px;font-weight:600">调查范围 · 时间与预算</div>
-      <div class="row" style="gap:14px;flex-wrap:wrap;margin:6px 0">
-        <label class="hint">开始年份
-          <input id="pFrom" type="number" min="1900" max="2100" value="2002" style="width:70px;margin-left:4px">
-        </label>
-        <label class="hint">结束年份
-          <input id="pTo" type="number" min="1900" max="2100" value="2026" style="width:70px;margin-left:4px">
-        </label>
-        <label class="hint">调用预算（篇，0=不限）
-          <input id="pBudget" type="number" min="0" max="5000" value="0" style="width:76px;margin-left:4px">
-        </label>
+      <div class="param-group">
+        <div class="param-label">时间区间与调用预算</div>
+        <div class="row" style="gap:10px">
+          <label class="hint">起 <input id="pFrom" type="number" min="1900" max="2100" value="2002" style="width:68px"></label>
+          <label class="hint">止 <input id="pTo" type="number" min="1900" max="2100" value="2026" style="width:68px"></label>
+          <label class="hint">预算 <input id="pBudget" type="number" min="0" max="5000" value="0" style="width:68px"></label>
+        </div>
       </div>
 
-      <div class="hint" style="margin-top:8px;font-weight:600">文献来源（Semantic Scholar 为必选）</div>
-      <div class="row" style="gap:14px;flex-wrap:wrap">
-        <label class="hint"><input type="checkbox" id="srcS2" checked disabled> Semantic Scholar</label>
-        <label class="hint"><input type="checkbox" id="srcOC" checked> OpenCitations</label>
-        <label class="hint"><input type="checkbox" id="srcCR" checked> Crossref</label>
-        <label class="hint"><input type="checkbox" id="srcOA" checked> 开放获取全文</label>
+      <div class="param-group">
+        <div class="param-label">文献来源（S2 必选）</div>
+        <div class="row" style="gap:10px">
+          <label class="hint"><input type="checkbox" id="srcS2" checked disabled> S2</label>
+          <label class="hint"><input type="checkbox" id="srcOC" checked> OpenCitations</label>
+          <label class="hint"><input type="checkbox" id="srcCR" checked> Crossref</label>
+          <label class="hint"><input type="checkbox" id="srcOA" checked> 开放获取全文</label>
+        </div>
       </div>
 
-      <div class="hint" style="margin-top:8px;font-weight:600">筛选规则（可多选，阈值可改）</div>
-      <div style="display:flex;flex-direction:column;gap:6px;margin:6px 0">
-        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
-          <input type="checkbox" id="r1" checked>
-          <span><b>R1 可信来源</b>：只保留导师官方论文清单与 Crossref 双重确认的论文；关掉后跳过 Crossref 回查，直接用解析出的 DOI。</span>
-        </label>
-        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
-          <input type="checkbox" id="r2" checked>
-          <span><b>R2 影响力门槛</b>：要求 S2 引用数 ≥
-            <input id="pMinCites" type="number" min="0" max="100000" value="60" style="width:66px">
-            次，保证有足够的后续引用可供核查；关掉则不设门槛。</span>
-        </label>
-        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
-          <input type="checkbox" id="r3" checked>
-          <span><b>R3 可核查性</b>：至少要有
-            <input id="pMinOA" type="number" min="0" max="10000" value="15" style="width:60px">
-            篇引用论文存在开放获取全文，否则正文核查无从谈起；关掉则不设门槛。</span>
-        </label>
-        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
-          <input type="checkbox" id="r4" checked>
-          <span><b>R4 去重</b>：同一主题的预印本与会议版只保留引用数最高的一版；关掉后重复版本可能同时入选。</span>
-        </label>
-        <label style="display:flex;gap:8px;align-items:baseline;font-size:13px">
-          <input type="checkbox" id="r5" checked>
-          <span><b>R5 上限</b>：按 S2 引用数降序取前
-            <input id="pTopK" type="number" min="1" max="30" value="12" style="width:56px">
-            篇作为代表作，其余仅作背景统计；关掉则不设上限。</span>
-        </label>
+      <div class="param-group">
+        <div class="param-label">筛选规则（R1–R5）</div>
+        <div class="rule-list">
+          <label><input type="checkbox" id="r1" checked><span><b>R1 可信来源</b>：官方清单与 Crossref 双重确认。</span></label>
+          <label><input type="checkbox" id="r2" checked><span><b>R2 引用门槛</b>：S2 引用 ≥ <input id="pMinCites" type="number" min="0" max="100000" value="60" style="width:60px;padding:3px 6px"></span></label>
+          <label><input type="checkbox" id="r3" checked><span><b>R3 可核查性</b>：OA 候选 ≥ <input id="pMinOA" type="number" min="0" max="10000" value="15" style="width:54px;padding:3px 6px"></span></label>
+          <label><input type="checkbox" id="r4" checked><span><b>R4 去重</b>：同主题预印本/会议版保留高引版。</span></label>
+          <label><input type="checkbox" id="r5" checked><span><b>R5 上限</b>：取前 <input id="pTopK" type="number" min="1" max="30" value="12" style="width:50px;padding:3px 6px"> 篇代表作。</span></label>
+        </div>
       </div>
 
-      <div class="hint" style="margin-top:8px">正文核查：每篇先查
-        <input id="pCap" type="number" min="1" max="100" value="12" style="width:56px"> 篇，
-        正向不足 <input id="pMinPos" type="number" min="1" max="50" value="4" style="width:56px"> 条则继续扩展，
-        且至少查 <input id="pMinCheck" type="number" min="1" max="200" value="12" style="width:60px"> 篇。
+      <div class="param-group">
+        <div class="param-label">正文核查扩展参数</div>
+        <div class="hint" style="margin-top:0">
+          每批 <input id="pCap" type="number" min="1" max="100" value="12" style="width:50px;padding:3px 6px"> 篇，
+          正向不足 <input id="pMinPos" type="number" min="1" max="50" value="4" style="width:46px;padding:3px 6px"> 条继续扩展，
+          至少核查 <input id="pMinCheck" type="number" min="1" max="200" value="12" style="width:50px;padding:3px 6px"> 篇。
+        </div>
       </div>
 
-      <div class="row" style="margin-top:10px">
-        <button onclick="startRun('${c.id}','rebuild')">开始运行（增量重建，约 1–3 分钟）</button>
-        <button class="ghost" onclick="startRun('${c.id}','full')">从头全量运行（较慢，10 分钟以上）</button>
+      <div class="row" style="margin-top:12px">
+        <button class="accent" style="flex:1" onclick="startRun('${c.id}','replay')">离线回放（--replay）</button>
       </div>
-      <div class="hint">范围参数只对本次运行生效；不勾“开放获取全文”将不做正文核查，证据表只剩数据库记录。</div>
+      <div class="row" style="margin-top:6px">
+        <button class="ghost" style="flex:1" onclick="startRun('${c.id}','rebuild')">增量重建（--rebuild）</button>
+        <button class="ghost" style="flex:1" onclick="startRun('${c.id}','full')">全量运行（--full）</button>
+      </div>
+      <div class="hint">离线回放不联网、不耗 API；演示改参建议在副本目录运行。</div>
     </div>`;
 }
 
@@ -282,6 +379,7 @@ async function startRun(id, mode){
     .filter(([el]) => ($(el)||{}).checked)
     .map(([, r]) => r).join(",");
 
+  $("emptyGuide").style.display = "none";
   $("runPanel").style.display = "block";
   $("resultPanel").style.display = "none";
   $("log").textContent = ""; $("stage").innerHTML = ""; $("runState").textContent = "启动中…";
@@ -294,7 +392,8 @@ async function startRun(id, mode){
   if (!res.ok){ $("runState").textContent = "启动失败：" + (res.error||""); return; }
   state.run = res.run_id;
   renderStage("");
-  $("runState").textContent = `运行中（${mode==="full"?"全量":"增量"}；${from}–${to} 年；代表作 ${topK} 篇；来源 ${sources}；规则 ${rules||"无"}）`;
+  const modeLbl = mode==="replay" ? "离线回放" : (mode==="full" ? "全量" : "增量");
+  $("runState").textContent = `${modeLbl} · ${from}–${to} · Top ${topK} · ${rules||"无规则"}`;
 
   const es = new EventSource("/api/stream?run=" + res.run_id);
   es.addEventListener("stage", e => { renderStage(JSON.parse(e.data)); });
@@ -307,13 +406,12 @@ async function startRun(id, mode){
   });
   es.addEventListener("done", async e => {
     es.close();
-    // 服务端现在发纯文本 done/failed；这里仍兼容旧的带引号格式
     const status = String(e.data || "").replace(/^"|"$/g, "");
     if (status === "done") {
       $("runState").textContent = "已完成";
       await loadReport(res.run_id);
     } else {
-      $("runState").textContent = "运行失败（详见下方日志）";
+      $("runState").textContent = "运行失败";
       $("log").textContent += "\n[提示] 进程返回非 0，请向上翻看最后几行日志定位失败步骤。\n";
     }
   });
@@ -324,20 +422,40 @@ function renderStage(cur){
 }
 
 async function loadReport(run){
-  const r = await api("/api/report?run=" + run);
-  if (!r.ok) return;
+  const r = await api("/api/report?run=" + encodeURIComponent(run));
+  if (!r.ok) {
+    $("runState").textContent = "产物读取失败";
+    $("log").textContent += `\n[提示] 无法读取运行产物：${r.error || "接口未返回报告"}\n`;
+    return;
+  }
   $("resultPanel").style.display = "block";
-  $("tab-report").innerHTML = `<div id="report">${r.report_html}</div>`;
+  state.reportData = r;
+  state.reportVer = "rev";
+  renderReportPane();
   $("tab-coverage").innerHTML = `<div id="report">${r.coverage_html}</div>`;
-  $("files").innerHTML = Object.keys(r.files||{}).map(n=>
-    `<a href="/files?target=${state.target.id}&name=${encodeURIComponent(n)}" target="_blank">${n}</a>`).join("");
+  $("files").innerHTML = `<span class="hint" style="margin:0">${esc(r.source_label||"")}</span>` + Object.keys(r.files||{}).map(n=>
+    `<a href="/files?target=${encodeURIComponent(state.target.id)}&name=${encodeURIComponent(n)}" target="_blank">${esc(n)}</a>`).join("") +
+    `<a href="/files?target=${encodeURIComponent(state.target.id)}&name=${encodeURIComponent("看板.html")}" target="_blank">交互看板（看板.html）</a>`;
   state.ev = r.evidence || [];
   initFilters(state.ev); renderEvidence();
   tab("report");
 }
 
+function renderReportPane(){
+  const r = state.reportData || {};
+  const v = state.reportVer || "rev";
+  const btns = [
+    `<button class="${v==='rev'?'on':''}" onclick="state.reportVer='rev';renderReportPane()">复核版报告</button>`,
+    r.report_auto_html ? `<button class="${v==='auto'?'on':''}" onclick="state.reportVer='auto';renderReportPane()">原始自动版</button>` : "",
+    r.diff_html ? `<button class="${v==='diff'?'on':''}" onclick="state.reportVer='diff';renderReportPane()">人工复核差异表</button>` : ""
+  ].filter(Boolean).join(" ");
+  const html = v === "auto" ? (r.report_auto_html || "<p>无自动版报告</p>") : (v === "diff" ? (r.diff_html || "<p>无差异表</p>") : (r.report_html || ""));
+  $("tab-report").innerHTML = `<div class="tabs" style="margin-bottom:12px">${btns}</div><div id="report">${html}</div>`;
+}
+
 function initFilters(rows){
   const role = $("fRole"), st = $("fStatus");
+  role.length = 1; st.length = 1;
   [...new Set(rows.map(x=>x["引用性质"]))].forEach(v=>role.add(new Option(ROLE_CN[v]||v, v)));
   [...new Set(rows.map(x=>x["核查状态"]))].forEach(v=>st.add(new Option(v, v)));
   role.onchange = renderEvidence; st.onchange = renderEvidence;
@@ -345,19 +463,24 @@ function initFilters(rows){
 }
 
 function renderEvidence(){
-  const role = $("fRole").value, st = $("fStatus").value, kw = $("fKw").value.toLowerCase();
+  const role = $("fRole").value, st = $("fStatus").value, kw = $("fKw").value.trim().toLowerCase();
+  const hay = x => [x["证据编号"],x["代表作"],x["引用论文"],x["引用年"],x["原文短引"],
+    x["核查状态"],x["位置(页)"],x["知名学者"],ROLE_CN[x["引用性质"]]||x["引用性质"]]
+    .filter(Boolean).join(" ").toLowerCase();
   const rows = state.ev.filter(x=>(!role||x["引用性质"]===role) && (!st||x["核查状态"]===st)
-    && (!kw || JSON.stringify(x).toLowerCase().includes(kw)));
+    && (!kw || hay(x).includes(kw)));
   const badge = r => POS.has(r)?"b-pos":(r==="negative"?"b-neg":(r==="unknown"?"b-unk":"b-bg"));
-  $("evBody").innerHTML = rows.map(x=>`<tr>
-    <td>${esc(x["证据编号"])}</td><td>${esc(x["代表作"])}</td>
-    <td>${esc((x["引用论文"]||"").slice(0,60))}<br><span class="hint">${esc(x["引用年"]||"")}</span></td>
-    <td><span class="badge ${badge(x["引用性质"])}">${ROLE_CN[x["引用性质"]]||x["引用性质"]}</span></td>
+  $("evBody").innerHTML = rows.length ? rows.map(x=>`<tr>
+    <td style="font-family:var(--font-mono);font-weight:600">${esc(x["证据编号"])}</td>
+    <td style="font-family:var(--font-mono);color:var(--cobalt)">${esc(x["代表作"])}</td>
+    <td><span title="${esc(x["引用论文"])}">${esc(clip(x["引用论文"],60))}</span><div class="hint" style="margin:2px 0 0">${esc(x["引用年"]||"")}</div></td>
+    <td><span class="badge ${badge(x["引用性质"])}">${esc(ROLE_CN[x["引用性质"]]||x["引用性质"])}</span></td>
     <td>${esc(x["核查状态"])}</td>
-    <td class="q">${esc((x["原文短引"]||"").slice(0,120))}</td>
-    <td>${esc(x["位置(页)"]||"")}</td>
-    <td>${esc(x["知名学者"]||"")}</td></tr>`).join("");
-  $("evCount").textContent = `显示 ${rows.length} / ${state.ev.length} 条`;
+    <td class="q" title="${esc(x["原文短引"])}">${esc(clip(x["原文短引"],120))}</td>
+    <td style="font-family:var(--font-mono)">${esc(x["位置(页)"]||"—")}</td>
+    <td>${esc(x["知名学者"]||"—")}</td></tr>`).join("")
+    : `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:26px 12px">当前条件下无匹配记录，可调整筛选项或清空检索关键词。</td></tr>`;
+  $("evCount").textContent = `显示 ${rows.length} / ${state.ev.length} 条记录`;
 }
 
 function tab(name){
@@ -368,6 +491,13 @@ function tab(name){
 }
 
 $("q").addEventListener("keydown", e=>{ if(e.key==="Enter") doResolve(); });
+$("cands").addEventListener("click", e=>{
+  const btn = e.target.closest("button[data-act]");
+  if(!btn) return;
+  const c = (state.cands||[])[Number(btn.dataset.i)];
+  if(!c) return;
+  if(btn.dataset.act==="choose") choose(c); else startCollect(c);
+});
 </script>
 </body>
 </html>

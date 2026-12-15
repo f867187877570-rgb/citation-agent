@@ -507,12 +507,15 @@ def start_run(target_id: str, mode: str = "rebuild", works=12, cap=12,
     budget = _int_param(budget, 0, 0, 5000)
     src = ",".join([x for x in str(sources).split(",") if x]) or "s2,oc,crossref,oa"
     rls = ",".join([x for x in str(rules).split(",") if x]) or "R1,R2,R3,R4,R5"
-    args = [sys.executable, "run_agent.py", "--rebuild" if mode == "rebuild" else "--full",
-            "--works", str(works), "--top-k", str(works), "--cap", str(cap),
-            "--min-pos", str(min_pos), "--min-check", str(min_check),
-            "--from", str(start_year), "--to", str(end_year),
-            "--sources", src, "--rules", rls,
-            "--min-cites", str(min_cites), "--min-oa", str(min_oa), "--budget", str(budget)]
+    if mode == "replay":
+        args = [sys.executable, "run_agent.py", "--replay"]
+    else:
+        args = [sys.executable, "run_agent.py", "--rebuild" if mode == "rebuild" else "--full",
+                "--works", str(works), "--top-k", str(works), "--cap", str(cap),
+                "--min-pos", str(min_pos), "--min-check", str(min_check),
+                "--from", str(start_year), "--to", str(end_year),
+                "--sources", src, "--rules", rls,
+                "--min-cites", str(min_cites), "--min-oa", str(min_oa), "--budget", str(budget)]
     return spawn(args, code, t, "run")
 
 

@@ -222,9 +222,13 @@ def write_run_meta():
 
 
 if __name__ == "__main__":
-    write_run_meta()
+    if "--replay" not in sys.argv:
+        write_run_meta()
     rules = set(param("rules", "R1,R2,R3,R4,R5").split(","))
     sources = set(param("sources", "s2,oc,crossref,oa").split(","))
+    if "--replay" in sys.argv:
+        # 离线回放：只用已有产物重生成报告（不联网、不动数据）
+        run("step11_survey_report.py")
     if "--full" in sys.argv:
         # 从零开始：清单 -> 核验 -> 多源采集 -> 代表作 -> 正文 -> 判定 -> 报告
         run("step1_parse_publications.py")
